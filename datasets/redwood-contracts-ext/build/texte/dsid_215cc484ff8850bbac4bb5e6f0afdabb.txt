@@ -1,0 +1,22 @@
+# GPU Capacity – Suppliers & Contracts
+
+Last updated: 2025-08-02 by Rafael Quintero
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Nimbusforge Compute, Inc. |
+| Contract | NFC-CRA-2025-0042 |
+| End of the reservation term | 2026-01-31 |
+| Reserved H100 SXM capacity | 256 × H100 SXM |
+| H100 SXM rate per GPU-hour | USD 2.18 |
+| Reserved B200 capacity | 128 × B200 |
+| B200 rate per GPU-hour | USD 3.62 |
+| Data center site of the reserved GPUs | NFC-PHX-1 |
+
+## Contacts
+- Owner: Rafael Quintero
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

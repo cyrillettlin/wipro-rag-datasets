@@ -1,0 +1,139 @@
+{
+  "family": "FAM-CUS-HALV",
+  "domain": "customer_contract",
+  "subject": "Halvorsen Freight AS's Dedicated pools contract with Redwood",
+  "contract_title": "Master Services Agreement",
+  "contract_type": "master_services_agreement",
+  "order_title": "Order Form",
+  "tz": "+0100",
+  "parties": [
+    {
+      "role": "Provider",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Odile Marchetti"
+    },
+    {
+      "role": "Customer",
+      "name": "Halvorsen Freight AS",
+      "short": "Halvorsen",
+      "signatory": "Henrik Solberg",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Hannah Lindqvist",
+    "finance": "Yuki Tanabe",
+    "ap": "Yuki Tanabe",
+    "legal": "Odile Marchetti",
+    "counterparty": "Henrik Solberg",
+    "counterparty_billing": "Henrik Solberg"
+  },
+  "attributes": {
+    "unit_price": {
+      "label": "Dedicated pools unit price per 1M tokens",
+      "noun": "unit price"
+    },
+    "commit": {
+      "label": "monthly committed spend",
+      "noun": "monthly commit"
+    },
+    "pools": {
+      "label": "number of Dedicated pools",
+      "noun": "pools"
+    },
+    "term_end": {
+      "label": "end of the initial MSA term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "law": {
+      "label": "governing law of the MSA",
+      "value": "the laws of the State of New York"
+    }
+  },
+  "clauses": [
+    "Pricing, quantities and regions are defined exclusively in Order Forms executed under this Agreement.",
+    "The Agreement renews automatically for successive periods of 12 months unless either party gives 90 days written notice.",
+    "Customer data processed through the services remains Customer's property and is not used to train models.",
+    "Invoices are issued monthly and are payable within 30 days.",
+    "Each party's liability is limited to the fees paid in the twelve months preceding the claim.",
+    "This Agreement is governed by the laws of the State of New York."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-08-12",
+      "doc_id": "RWC-MSA-2025-0731",
+      "version": "1.0",
+      "effective": "2025-09-01",
+      "set": {
+        "term_end": "2028-08-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "order",
+      "date": "2025-08-12",
+      "doc_id": "OF-RWC-MSA-2025-0731-01",
+      "number": 1,
+      "effective": "2025-09-01",
+      "set": {
+        "unit_price": "USD 0.42",
+        "commit": "USD 18,975",
+        "pools": "1 Dedicated pool"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "proposal",
+      "date": "2026-01-22",
+      "effective": "2026-03-01",
+      "proposes": {
+        "unit_price": "USD 0.38",
+        "commit": "USD 22,750"
+      },
+      "from": "owner"
+    },
+    {
+      "id": "E04",
+      "kind": "order",
+      "date": "2026-02-16",
+      "doc_id": "OF-RWC-MSA-2025-0731-02",
+      "number": 2,
+      "effective": "2026-03-01",
+      "supersedes": "E02",
+      "section": "Order Form OF-RWC-MSA-2025-0731-01 in its entirety",
+      "set": {
+        "unit_price": "USD 0.36",
+        "commit": "USD 25,350",
+        "pools": "2 Dedicated pools"
+      }
+    },
+    {
+      "id": "E05",
+      "kind": "crm",
+      "date": "2026-03-05",
+      "shows": {
+        "commit": "USD 24,350",
+        "unit_price": "USD 0.36"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Provider",
+    "prefix": "RWI",
+    "from": "2025-09",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "pools",
+      "unit_price",
+      "commit"
+    ],
+    "skip": [],
+    "digits": 5
+  }
+}

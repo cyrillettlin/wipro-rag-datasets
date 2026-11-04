@@ -1,0 +1,16 @@
+INVOICE
+
+Invoice no.: RWI-2026-00163
+Invoice date: 2026-01-03
+Service period: December 2025
+Contract: RWC-MSA-2025-0731
+
+Issued by: Redwood Inference, Inc.
+Bill to: Halvorsen Freight AS
+
+| Number of Dedicated pools | 1 Dedicated pool |
+| Dedicated pools unit price per 1M tokens | USD 0.42 |
+| Monthly committed spend | USD 18,975 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

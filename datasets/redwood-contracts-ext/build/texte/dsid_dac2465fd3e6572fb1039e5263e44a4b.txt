@@ -1,0 +1,35 @@
+MASTER SERVICES AGREEMENT
+
+Contract no.: RWC-MSA-2025-0731
+Version 1.0 – executed copy
+Date of signature: 2025-08-12
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Halvorsen Freight AS ("Customer")
+
+The parties enter into this Master Services Agreement on the following terms.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Governing law of the MSA | the laws of the State of New York |
+
+2. TERM
+2.1 This agreement takes effect on 2025-09-01 and ends on 2028-08-31.
+
+3. GENERAL TERMS
+3.1 Pricing, quantities and regions are defined exclusively in Order Forms executed under this Agreement.
+3.2 The Agreement renews automatically for successive periods of 12 months unless either party gives 90 days written notice.
+3.3 Customer data processed through the services remains Customer's property and is not used to train models.
+3.4 Invoices are issued monthly and are payable within 30 days.
+3.5 Each party's liability is limited to the fees paid in the twelve months preceding the claim.
+3.6 This Agreement is governed by the laws of the State of New York.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-08-12
+
+For Halvorsen Freight AS:
+Henrik Solberg, Head of Procurement    signed 2025-08-12

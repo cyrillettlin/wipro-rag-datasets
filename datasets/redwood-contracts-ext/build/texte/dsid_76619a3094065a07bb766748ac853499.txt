@@ -1,0 +1,13 @@
+description:
+FIN-2207 – invoice check, January 2026.
+
+Invoice LBI-RE-2026-00112 from Limmatblick Immobilien AG does not match the contract:
+- monthly net rent: invoice states CHF 58,434.00, contract value for this period is CHF 58,344.00 (LBI-IDX-2025-0388).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Limmatblick
+
+comments:
+2026-01-08 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2026-01-09 - Henrik Dahl (Finance Controller): Hold the difference until Limmatblick confirms in writing. Selin Aksoy, please follow up if there is no answer.

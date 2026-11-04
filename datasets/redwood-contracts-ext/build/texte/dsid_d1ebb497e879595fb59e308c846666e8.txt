@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Redwood's Nimbusforge GPU reservation at NFC-PHX-1? hearing rumours
+
+pat_eng: B200 rate per GPU-hour is going to be USD 3.95, saw it in an informal quote
+
+rafa_infra: please don't quote numbers from an informal quote. the signed documents count, finance has the final numbers
+
+dev_sr: ok :+1: unrelated, who owns the on-call rota for next week?
+
+rafa_infra: noted, I'll sort it out :+1:

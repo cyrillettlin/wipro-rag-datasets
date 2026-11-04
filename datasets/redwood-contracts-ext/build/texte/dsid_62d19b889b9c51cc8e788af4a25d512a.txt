@@ -1,0 +1,32 @@
+ORDER FORM No. 02
+to the Master Services Agreement RWC-MSA-2025-0731
+
+Order Form no.: OF-RWC-MSA-2025-0731-02
+Date of signature: 2026-02-16
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Halvorsen Freight AS ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-03-01 the following terms apply:
+
+| Dedicated pools unit price per 1M tokens | USD 0.36 (previously USD 0.42) |
+| Monthly committed spend | USD 25,350 (previously USD 18,975) |
+| Number of Dedicated pools | 2 Dedicated pools (previously 1 Dedicated pool) |
+
+1.2 This Order Form supersedes Order Form OF-RWC-MSA-2025-0731-01 in its entirety.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Order Form prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2026-02-16
+
+For Halvorsen Freight AS:
+Henrik Solberg, Head of Procurement    signed 2026-02-16

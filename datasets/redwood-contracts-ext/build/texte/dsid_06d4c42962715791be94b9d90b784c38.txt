@@ -1,0 +1,13 @@
+next_step:
+Quarterly check-in on pool utilisation and expansion plans.
+
+blockers:
+none
+
+timeline:
+2025-08-12: agreement RWC-MSA-2025-0731
+2025-08-12: order OF-RWC-MSA-2025-0731-01
+2026-02-16: order OF-RWC-MSA-2025-0731-02
+
+notes:
+Customer: Halvorsen Freight AS. Current commercial terms as noted by the account team: monthly committed spend USD 24,350; Dedicated pools unit price per 1M tokens USD 0.36.

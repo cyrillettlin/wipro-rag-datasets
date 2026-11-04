@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: LBI-RE-2026-00085
+Invoice date: 2026-05-26
+Service period: June 2026
+Contract: LBI-MV-2024-0117
+
+Issued by: Limmatblick Immobilien AG
+Bill to: Redwood Inference GmbH
+
+| Monthly net rent | CHF 58,344.00 |
+| Monthly service charge advance | CHF 6,300.00 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

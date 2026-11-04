@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "dsid_5d120d913da857549c687d58e3a4a72d",
+  "text_sha256": "03fa5319e4ad5125159870aab0fd01f227397762d1a0035654ba2ec888e7b923",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "draft_amendment",
+          "subject": "dsid_5d120d913da857549c687d58e3a4a72d",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 8,
+              "end": 13,
+              "text": "DRAFT"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "LBI-MV-2024-0117-N2",
+          "subject": "dsid_5d120d913da857549c687d58e3a4a72d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 164,
+              "end": 183,
+              "text": "LBI-MV-2024-0117-N2"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 0.3",
+          "subject": "dsid_5d120d913da857549c687d58e3a4a72d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 30,
+              "end": 41,
+              "text": "Version 0.3"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "expiration_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Limmatblick Immobilien AG",
+          "subject": "dsid_5d120d913da857549c687d58e3a4a72d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 194,
+              "end": 219,
+              "text": "Limmatblick Immobilien AG"
+            },
+            {
+              "start": 490,
+              "end": 515,
+              "text": "Limmatblick Immobilien AG"
+            }
+          ]
+        },
+        {
+          "raw_value": "Redwood Inference GmbH",
+          "subject": "dsid_5d120d913da857549c687d58e3a4a72d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 237,
+              "end": 259,
+              "text": "Redwood Inference GmbH"
+            },
+            {
+              "start": 570,
+              "end": 592,
+              "text": "Redwood Inference GmbH"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

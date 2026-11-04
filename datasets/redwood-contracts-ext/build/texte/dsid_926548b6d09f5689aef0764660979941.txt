@@ -1,0 +1,36 @@
+RENEWAL ORDER
+to the GPU Capacity Reservation Agreement NFC-CRA-2025-0042
+
+Renewal Order no.: NFC-CRA-2025-0042-R1
+Version 1.0 – executed copy
+Date of signature: 2026-01-12
+
+between
+
+Nimbusforge Compute, Inc. ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-02-01 the following terms apply:
+
+| Reserved H100 SXM capacity | 192 × H100 SXM (previously 256 × H100 SXM) |
+| H100 SXM rate per GPU-hour | USD 2.05 (previously USD 2.31) |
+| Reserved B200 capacity | 256 × B200 (previously 128 × B200) |
+| B200 rate per GPU-hour | USD 3.40 (previously USD 3.62) |
+
+1.2 This Renewal Order supersedes Schedule A.
+
+1.3 The term is extended and now ends on 2027-01-31 (agreed on 2026-01-12).
+
+2. OTHER PROVISIONS
+2.1 All provisions of the GPU Capacity Reservation Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Renewal Order prevails.
+
+SIGNATURES
+
+For Nimbusforge Compute, Inc.:
+Imogen Castell, Strategic Account Manager    signed 2026-01-12
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2026-01-12

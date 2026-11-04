@@ -1,0 +1,39 @@
+GPU CAPACITY RESERVATION AGREEMENT
+
+Contract no.: NFC-CRA-2025-0042
+Version 1.0 – executed copy
+Date of signature: 2025-01-20
+
+between
+
+Nimbusforge Compute, Inc. ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+This GPU Capacity Reservation Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Reserved H100 SXM capacity | 256 × H100 SXM |
+| H100 SXM rate per GPU-hour | USD 2.18 |
+| Data center site of the reserved GPUs | NFC-PHX-1 |
+
+2. TERM
+2.1 This agreement takes effect on 2025-02-01 and ends on 2026-01-31.
+
+3. GENERAL TERMS
+3.1 Reserved Capacity is single tenant. Supplier shall not schedule workloads of other customers on Customer's nodes.
+3.2 Customer may use the Reserved Capacity for any lawful inference or fine-tuning workload, including workloads of its own customers served through Dedicated pools.
+3.3 Fees are charged for all Reserved Capacity for every hour of the term, regardless of actual utilisation.
+3.4 Supplier targets a monthly availability of 99.5% per node. Service credits for shortfalls are Customer's sole remedy for unavailability.
+3.5 Scheduled maintenance must be announced at least five business days in advance.
+3.6 Supplier may pass through documented increases of its energy costs at the site with at least 30 days written notice.
+3.7 Quantities, GPU types, sites and rates may only be changed by a written document signed by both parties.
+3.8 Each party's aggregate liability is limited to the fees paid or payable in the twelve months preceding the claim.
+
+SIGNATURES
+
+For Nimbusforge Compute, Inc.:
+Imogen Castell, Strategic Account Manager    signed 2025-01-20
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-01-20

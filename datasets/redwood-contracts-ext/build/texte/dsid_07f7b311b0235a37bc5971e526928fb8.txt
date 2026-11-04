@@ -1,0 +1,13 @@
+description:
+FIN-2291 – invoice check, February 2026.
+
+Invoice NFC-INV-2026-0219 from Nimbusforge Compute, Inc. does not match the contract:
+- H100 SXM rate per GPU-hour: invoice states USD 2.31, contract value for this period is USD 2.05 (NFC-CRA-2025-0042-R1).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Nimbusforge
+
+comments:
+2026-03-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2026-03-05 - Henrik Dahl (Finance Controller): Hold the difference until Nimbusforge confirms in writing. Rafael Quintero, please follow up if there is no answer.

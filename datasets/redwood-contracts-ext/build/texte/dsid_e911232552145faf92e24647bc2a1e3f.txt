@@ -1,0 +1,17 @@
+INVOICE
+
+Invoice no.: NFC-INV-2026-0085
+Invoice date: 2026-07-03
+Service period: June 2026
+Contract: NFC-CRA-2025-0042
+
+Issued by: Nimbusforge Compute, Inc.
+Bill to: Redwood Inference, Inc.
+
+| Reserved H100 SXM capacity | 192 × H100 SXM |
+| H100 SXM rate per GPU-hour | USD 2.05 |
+| Reserved B200 capacity | 256 × B200 |
+| B200 rate per GPU-hour | USD 3.40 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

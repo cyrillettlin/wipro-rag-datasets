@@ -1,0 +1,206 @@
+{
+  "family": "FAM-LSE-ZRH",
+  "domain": "real_estate_lease",
+  "subject": "the Zurich office lease of Redwood Inference GmbH",
+  "contract_title": "Commercial Lease Agreement",
+  "contract_type": "lease_agreement",
+  "tz": "+0100",
+  "parties": [
+    {
+      "role": "Landlord",
+      "name": "Limmatblick Immobilien AG",
+      "short": "Limmatblick",
+      "signatory": "Corinne Vogt"
+    },
+    {
+      "role": "Tenant",
+      "name": "Redwood Inference GmbH",
+      "short": "Redwood",
+      "signatory": "Selin Aksoy"
+    }
+  ],
+  "people": {
+    "owner": "Selin Aksoy",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Corinne Vogt",
+    "counterparty_billing": "Moritz Hagen"
+  },
+  "attributes": {
+    "net_rent": {
+      "label": "monthly net rent",
+      "noun": "net rent"
+    },
+    "area": {
+      "label": "rented area",
+      "noun": "rented area"
+    },
+    "service_charge": {
+      "label": "monthly service charge advance",
+      "noun": "service charge advance"
+    },
+    "term_end": {
+      "label": "end of the fixed lease term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "deposit": {
+      "label": "bank guarantee securing the lease",
+      "value": "CHF 231,000.00"
+    },
+    "premises": {
+      "label": "address of the leased premises",
+      "value": "Limmatblick Campus, Building C, 8005 Zurich"
+    }
+  },
+  "clauses": [
+    "The premises are let exclusively for use as offices for software engineering and administration.",
+    "Server rooms with a significant IT load require separate written consent of the Landlord.",
+    "Minor repairs are borne by the Tenant; the Landlord is responsible for structure, roof, façade and base installations.",
+    "The net rent is linked to the Swiss Consumer Price Index at 100% and may be adjusted once a year with effect from 1 January with at least 30 days written notice.",
+    "Service charges are settled annually; the statement is issued within six months of the settlement date.",
+    "Amendments to this agreement are valid only in writing and signed by both parties.",
+    "Swiss law applies. Place of jurisdiction is Zurich."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2024-03-15",
+      "doc_id": "LBI-MV-2024-0117",
+      "version": "1.0",
+      "effective": "2024-07-01",
+      "set": {
+        "net_rent": "CHF 38,500.00",
+        "area": "1,240 m²",
+        "service_charge": "CHF 4,200.00",
+        "term_end": "2029-06-30"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "proposal",
+      "date": "2025-03-18",
+      "effective": "2025-07-01",
+      "proposes": {
+        "net_rent": "CHF 56,900.00",
+        "area": "1,850 m²"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "amendment",
+      "date": "2025-05-20",
+      "doc_id": "LBI-MV-2024-0117-N1",
+      "number": 1,
+      "effective": "2025-07-01",
+      "supersedes": "E01",
+      "section": "§3 and §5",
+      "set": {
+        "net_rent": "CHF 57,200.00",
+        "area": "1,850 m²",
+        "service_charge": "CHF 6,300.00"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "wiki",
+      "date": "2025-09-10",
+      "title": "Zurich Office – Facts & Contacts"
+    },
+    {
+      "id": "E05",
+      "kind": "notice",
+      "date": "2025-11-28",
+      "channel": "letter",
+      "doc_id": "LBI-IDX-2025-0388",
+      "effective": "2026-01-01",
+      "supersedes": "E03",
+      "reason": "the Swiss Consumer Price Index change of +2.0%",
+      "set": {
+        "net_rent": "CHF 58,344.00"
+      }
+    },
+    {
+      "id": "E06",
+      "kind": "invoice",
+      "date": "2026-01-06",
+      "doc_id": "LBI-RE-2026-00112",
+      "period": "2026-01",
+      "billed": {
+        "net_rent": "CHF 58,434.00"
+      }
+    },
+    {
+      "id": "E07",
+      "kind": "ticket",
+      "date": "2026-01-09",
+      "doc_id": "FIN-2207",
+      "invoice": "E06"
+    },
+    {
+      "id": "E08",
+      "kind": "correction",
+      "date": "2026-01-21",
+      "doc_id": "LBI-RE-2026-00112-K",
+      "invoice": "E06"
+    },
+    {
+      "id": "E09",
+      "kind": "draft",
+      "date": "2026-03-02",
+      "doc_id": "LBI-MV-2024-0117-N2",
+      "version": "0.3",
+      "effective": "2027-01-01",
+      "set": {
+        "net_rent": "CHF 60,000.00",
+        "term_end": "2032-06-30"
+      }
+    },
+    {
+      "id": "E10",
+      "kind": "amendment",
+      "date": "2026-04-14",
+      "doc_id": "LBI-MV-2024-0117-N2",
+      "number": 2,
+      "version": "1.0",
+      "effective": "2027-01-01",
+      "supersedes": "E01",
+      "section": "§4 (Term) and §5.1",
+      "set": {
+        "net_rent": "CHF 61,500.00",
+        "term_end": {
+          "value": "2032-06-30",
+          "from": "2026-04-14"
+        }
+      }
+    },
+    {
+      "id": "E11",
+      "kind": "chat",
+      "date": "2026-04-20",
+      "channel": "workplace-zrh",
+      "source": "the draft",
+      "mentions": {
+        "net_rent": "CHF 60,000.00"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Landlord",
+    "prefix": "LBI-RE",
+    "from": "2024-07",
+    "to": "2026-06",
+    "in_advance": true,
+    "lines": [
+      "net_rent",
+      "service_charge"
+    ],
+    "skip": [
+      "2026-01"
+    ],
+    "digits": 5
+  }
+}

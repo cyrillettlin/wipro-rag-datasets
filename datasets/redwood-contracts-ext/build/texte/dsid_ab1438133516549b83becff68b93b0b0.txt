@@ -1,0 +1,40 @@
+COMMERCIAL LEASE AGREEMENT
+
+Contract no.: LBI-MV-2024-0117
+Version 1.0 – executed copy
+Date of signature: 2024-03-15
+
+between
+
+Limmatblick Immobilien AG ("Landlord")
+and
+Redwood Inference GmbH ("Tenant")
+
+This Commercial Lease Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Monthly net rent | CHF 38,500.00 |
+| Rented area | 1,240 m² |
+| Monthly service charge advance | CHF 4,200.00 |
+| Bank guarantee securing the lease | CHF 231,000.00 |
+| Address of the leased premises | Limmatblick Campus, Building C, 8005 Zurich |
+
+2. TERM
+2.1 This agreement takes effect on 2024-07-01 and ends on 2029-06-30.
+
+3. GENERAL TERMS
+3.1 The premises are let exclusively for use as offices for software engineering and administration.
+3.2 Server rooms with a significant IT load require separate written consent of the Landlord.
+3.3 Minor repairs are borne by the Tenant; the Landlord is responsible for structure, roof, façade and base installations.
+3.4 The net rent is linked to the Swiss Consumer Price Index at 100% and may be adjusted once a year with effect from 1 January with at least 30 days written notice.
+3.5 Service charges are settled annually; the statement is issued within six months of the settlement date.
+3.6 Amendments to this agreement are valid only in writing and signed by both parties.
+3.7 Swiss law applies. Place of jurisdiction is Zurich.
+
+SIGNATURES
+
+For Limmatblick Immobilien AG:
+Corinne Vogt, Portfolio Manager    signed 2024-03-15
+
+For Redwood Inference GmbH:
+Selin Aksoy, Head of Workplace & Facilities    signed 2024-03-15

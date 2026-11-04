@@ -1,0 +1,28 @@
+Status: DRAFT – not binding – Version 0.2
+Comments by Odile Marchetti in [brackets]
+
+DRAFT AMENDMENT to the GPU Capacity Reservation Agreement NFC-CRA-2025-0042
+
+Draft no.: NFC-CRA-2025-0042-R1-A1
+
+between
+
+Nimbusforge Compute, Inc. ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+1. Proposed with effect from 2026-08-01:
+   - reserved B200 capacity: 320 × B200
+   - B200 rate per GPU-hour: USD 3.29
+   - end of the reservation term: 2027-07-31
+
+[OM: Not approved. Finance has not signed off. Do not circulate as agreed.]
+
+
+SIGNATURES
+
+For Nimbusforge Compute, Inc.:
+Imogen Castell, Strategic Account Manager    (not signed)
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    (not signed)
