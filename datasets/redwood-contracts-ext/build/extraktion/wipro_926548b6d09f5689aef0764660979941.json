@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_926548b6d09f5689aef0764660979941",
+  "text_sha256": "bf5b5c24fb3652371ea8984b324bd591129279a7f6a0d3d698cb081bc51d92fc",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "renewal_order",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 75,
+              "end": 88,
+              "text": "Renewal Order"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "NFC-CRA-2025-0042-R1",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 94,
+              "end": 114,
+              "text": "NFC-CRA-2025-0042-R1"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 1.0",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 115,
+              "end": 126,
+              "text": "Version 1.0"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2026-02-01",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 296,
+              "end": 306,
+              "text": "2026-02-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-01-31",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 688,
+              "end": 698,
+              "text": "2027-01-31"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Nimbusforge Compute, Inc.",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 183,
+              "end": 208,
+              "text": "Nimbusforge Compute, Inc."
+            },
+            {
+              "start": 915,
+              "end": 940,
+              "text": "Nimbusforge Compute, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 226,
+              "end": 249,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 1010,
+              "end": 1033,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 226,
+              "end": 249,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 1010,
+              "end": 1033,
+              "text": "Redwood Inference, Inc."
+            }
+          ],
+          "role": "customer"
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "supersedes Schedule A",
+          "subject": "wipro_926548b6d09f5689aef0764660979941",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 623,
+              "end": 644,
+              "text": "supersedes Schedule A"
+            }
+          ],
+          "target": "Schedule A",
+          "target_doc_id": "wipro_b054be8b1e535d408c22b41dfe66687a"
+        }
+      ]
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

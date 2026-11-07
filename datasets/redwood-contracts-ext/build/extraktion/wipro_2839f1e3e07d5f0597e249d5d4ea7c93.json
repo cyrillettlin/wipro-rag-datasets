@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+  "text_sha256": "af1884357b1d900fe9732a6c3647395c9b7de67e4c8c64d20af2b791d94d53cd",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "amendment",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 68,
+              "end": 77,
+              "text": "Amendment"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "LBI-MV-2024-0117-N2",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 83,
+              "end": 102,
+              "text": "LBI-MV-2024-0117-N2"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 1.0",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 103,
+              "end": 114,
+              "text": "Version 1.0"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-01-01",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 281,
+              "end": 291,
+              "text": "2027-01-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2032-06-30",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 483,
+              "end": 493,
+              "text": "2032-06-30"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Limmatblick Immobilien AG",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 171,
+              "end": 196,
+              "text": "Limmatblick Immobilien AG"
+            },
+            {
+              "start": 704,
+              "end": 729,
+              "text": "Limmatblick Immobilien AG"
+            }
+          ]
+        },
+        {
+          "raw_value": "Redwood Inference GmbH",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 214,
+              "end": 236,
+              "text": "Redwood Inference GmbH"
+            },
+            {
+              "start": 789,
+              "end": 811,
+              "text": "Redwood Inference GmbH"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "supersedes §4 (Term) and §5.1",
+          "subject": "wipro_2839f1e3e07d5f0597e249d5d4ea7c93",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 410,
+              "end": 439,
+              "text": "supersedes §4 (Term) and §5.1"
+            }
+          ],
+          "target": "§4 (Term) and §5.1",
+          "target_doc_id": "wipro_ab1438133516549b83becff68b93b0b0"
+        }
+      ]
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}
