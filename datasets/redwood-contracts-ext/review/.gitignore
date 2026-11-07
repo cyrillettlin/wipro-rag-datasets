@@ -1,0 +1,6 @@
+# Persönliche Prüfprotokolle und Archive (nicht versionieren)
+protocol.json
+protocol.archived.*.json
+protocol.json.tmp
+__pycache__/
+*.pyc

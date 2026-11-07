@@ -89,8 +89,20 @@ Geprüft werden die Regeln, nicht jedes einzelne Ergebnis:
 2. **Vorlagen lesen** (`scripts/build.py`, Abschnitt *templates*): ein Dokument pro Art, ≈ 30 Min.
 3. **Fragenlogik prüfen** (`questions_for`) und 10 zufällige Fragen gegen die Texte halten, ≈ 30 Min.
 
-Das Ergebnis mit Datum und Person in einem Protokoll festhalten. Einzelne Dokumente und Fragen
-werden nicht annotiert.
+Das Ergebnis mit Datum und Person in einem Protokoll festhalten. Die lokale Prüfoberfläche
+speichert dafür `review/protocol.json` mit Entscheiden zu den drei Zeitachsen, Vorlagen
+und zehn zufällig gezogenen Fragen. Einzelne Dokumente werden nicht annotiert.
+
+Für diese Prüfschritte gibt es eine lokale, visuelle Prüfoberfläche (nur Python-Stdlib,
+keine zusätzlichen Abhängigkeiten):
+
+```sh
+python3 review/server.py   # dann http://127.0.0.1:8765 öffnen
+```
+
+Sie zeigt Zeitachsen, Fragen mit Goldlabels und Dokumenttexte verknüpft an und erfasst
+die Bestätigung. Details in
+[review/README.md](review/README.md).
 
 ## Grenzen
 
