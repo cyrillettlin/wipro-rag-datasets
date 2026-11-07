@@ -2,6 +2,7 @@
   "family": "FAM-GPU-NFC",
   "domain": "gpu_capacity_reservation",
   "subject": "Redwood's Nimbusforge GPU reservation at NFC-PHX-1",
+  "reference_date": "2026-06-15",
   "contract_title": "GPU Capacity Reservation Agreement",
   "contract_type": "capacity_reservation_agreement",
   "tz": "-0700",

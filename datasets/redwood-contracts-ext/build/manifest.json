@@ -1,19 +1,19 @@
 {
   "dataset": "redwood-contracts-ext",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "generator": "template",
   "doc_id_namespace": "6f1d3c52-9a57-4c55-9a3e-2b8f0e4d7a10",
   "documents": 75,
-  "questions": 57,
+  "questions": 79,
   "questions_per_class": {
-    "T": 12,
-    "Z1": 15,
+    "Z1": 12,
+    "Z2": 45,
     "K": 5,
-    "Z2": 23,
-    "Z3": 2
+    "Z3": 15,
+    "W": 2
   },
   "sha256": {
-    "corpus.jsonl": "ff5fe05a2a175fad517d0b96c86d2bcfec5cd5c39eaed1126bd9e79a1aec7149",
-    "questions.jsonl": "51ec9055b52934078d4878243ee6584000e9dd9a2828498bbc9dc12a57b3f510"
+    "corpus.jsonl": "2f6eda321a82bc154362030145b51924e136fb6f9b5569485daabb2da1ff3251",
+    "questions.jsonl": "5bff11915c06103c9c74627c0dc0ff0e1ac6df56ec32e13b25c582e34b3b7c3f"
   }
 }
