@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "build_sha256": {
+    "corpus.jsonl": "2f6eda321a82bc154362030145b51924e136fb6f9b5569485daabb2da1ff3251",
+    "questions.jsonl": "5bff11915c06103c9c74627c0dc0ff0e1ac6df56ec32e13b25c582e34b3b7c3f"
+  },
+  "reviewer": "Bruno Milagre",
+  "families": {
+    "FAM-CUS-HALV": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:07:29.380Z"
+    },
+    "FAM-GPU-NFC": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:07:34.244Z"
+    },
+    "FAM-LSE-ZRH": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:07:40.329Z"
+    }
+  },
+  "templates": {
+    "status": "approved",
+    "note": "",
+    "updated_at": "2026-11-07T18:14:05.194Z"
+  },
+  "sample_ids": [
+    "Z2-CUS-HALV-08",
+    "Z1-LSE-ZRH-01",
+    "Z3-GPU-NFC-06",
+    "Z2-GPU-NFC-06",
+    "Z2-LSE-ZRH-05",
+    "Z2-GPU-NFC-07",
+    "Z3-LSE-ZRH-07",
+    "Z2-LSE-ZRH-18",
+    "Z2-LSE-ZRH-16",
+    "Z3-LSE-ZRH-06"
+  ],
+  "questions": {
+    "Z1-CUS-HALV-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:06:06.969Z"
+    },
+    "Z2-GPU-NFC-06": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:08:42.800Z"
+    },
+    "Z2-GPU-NFC-07": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:09:09.668Z"
+    },
+    "Z3-GPU-NFC-06": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:09:43.671Z"
+    },
+    "Z1-LSE-ZRH-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:10:19.107Z"
+    },
+    "Z2-CUS-HALV-08": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:11:21.892Z"
+    },
+    "Z2-LSE-ZRH-05": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:09.983Z"
+    },
+    "Z2-LSE-ZRH-06": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:17.976Z"
+    },
+    "Z2-LSE-ZRH-07": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:24.389Z"
+    },
+    "Z2-LSE-ZRH-08": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:28.083Z"
+    },
+    "Z2-LSE-ZRH-09": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:31.216Z"
+    },
+    "Z2-LSE-ZRH-10": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:33.916Z"
+    },
+    "Z2-LSE-ZRH-11": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:37.021Z"
+    },
+    "Z2-LSE-ZRH-13": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:47.656Z"
+    },
+    "Z2-LSE-ZRH-12": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:12:50.206Z"
+    },
+    "Z3-LSE-ZRH-06": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:02.770Z"
+    },
+    "Z3-LSE-ZRH-07": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:05.704Z"
+    },
+    "W-LSE-ZRH-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:10.681Z"
+    },
+    "K-LSE-ZRH-02": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:13.479Z"
+    },
+    "K-LSE-ZRH-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:15.276Z"
+    },
+    "Z3-LSE-ZRH-05": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:24.747Z"
+    },
+    "Z3-LSE-ZRH-04": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:27.326Z"
+    },
+    "Z3-LSE-ZRH-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:29.637Z"
+    },
+    "Z3-LSE-ZRH-02": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:32.640Z"
+    },
+    "Z3-LSE-ZRH-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:36.706Z"
+    },
+    "Z2-LSE-ZRH-18": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:39.659Z"
+    },
+    "Z2-LSE-ZRH-17": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:44.460Z"
+    },
+    "Z2-LSE-ZRH-16": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:48.286Z"
+    },
+    "Z2-LSE-ZRH-15": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-07T18:13:52.162Z"
+    }
+  },
+  "final": {
+    "reviewer": "Bruno Milagre",
+    "confirmed_at": "2026-11-07T18:14:20.887Z"
+  },
+  "updated_at": "2026-11-07T18:14:20+00:00"
+}
