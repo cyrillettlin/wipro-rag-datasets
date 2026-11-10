@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+  "text_sha256": "c1d28dc0849aeac5e112bd8888c32ad09b02bf44b9df2a83d0d62450af7d4f57",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "model_license_agreement",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 195,
+              "end": 218,
+              "text": "Model License Agreement"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "ORL-LIC-2025-04",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 39,
+              "end": 54,
+              "text": "ORL-LIC-2025-04"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 1.0",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 55,
+              "end": 66,
+              "text": "Version 1.0"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2025-06-01",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 536,
+              "end": 546,
+              "text": "2025-06-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-05-31",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 559,
+              "end": 569,
+              "text": "2027-05-31"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 152,
+              "end": 175,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 1181,
+              "end": 1204,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Orrery Labs",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 123,
+              "end": 134,
+              "text": "Orrery Labs"
+            },
+            {
+              "start": 347,
+              "end": 358,
+              "text": "Orrery Labs"
+            },
+            {
+              "start": 1108,
+              "end": 1119,
+              "text": "Orrery Labs"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Hosted API",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 683,
+              "end": 693,
+              "text": "Hosted API"
+            }
+          ]
+        },
+        {
+          "raw_value": "Dedicated pools",
+          "subject": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 698,
+              "end": 713,
+              "text": "Dedicated pools"
+            }
+          ]
+        }
+      ]
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

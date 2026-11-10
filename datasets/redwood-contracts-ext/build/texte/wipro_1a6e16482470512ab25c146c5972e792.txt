@@ -1,0 +1,13 @@
+description:
+FIN-2318 – invoice check, May 2026.
+
+Invoice FJH-INV-2026-0412 from Fjordhall Colocation AS does not match the contract:
+- power price per kW per month: invoice states NOK 1,520 per kW, contract value for this period is NOK 1,460 per kW (FJH-CSA-2026-0007).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Fjordhall
+
+comments:
+2026-06-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2026-06-05 - Henrik Dahl (Finance Controller): Hold the difference until Fjordhall confirms in writing. Rafael Quintero, please follow up if there is no answer.

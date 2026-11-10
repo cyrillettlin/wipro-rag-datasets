@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+  "text_sha256": "118ad63c26469e606c435cc3a2cbd3bbd83d921ca13902570bd9ce2c4955aab7",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "amendment",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 72,
+              "end": 81,
+              "text": "Amendment"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "CBL-IPT-2025-0033-A2",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 87,
+              "end": 107,
+              "text": "CBL-IPT-2025-0033-A2"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2026-07-01",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 261,
+              "end": 271,
+              "text": "2026-07-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2028-06-30",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 531,
+              "end": 541,
+              "text": "2028-06-30"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Cobaltline Networks, Inc.",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 148,
+              "end": 173,
+              "text": "Cobaltline Networks, Inc."
+            },
+            {
+              "start": 755,
+              "end": 780,
+              "text": "Cobaltline Networks, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 191,
+              "end": 214,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 838,
+              "end": 861,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 191,
+              "end": 214,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 838,
+              "end": 861,
+              "text": "Redwood Inference, Inc."
+            }
+          ],
+          "role": "customer"
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "supersedes Service Order 1",
+          "subject": "wipro_1ff29d8a58005cbc8faa29522bc7a111",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 461,
+              "end": 487,
+              "text": "supersedes Service Order 1"
+            }
+          ],
+          "target": "Service Order 1",
+          "target_doc_id": "wipro_02777f536af7502b8f055b4edebb32c7"
+        }
+      ]
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+INVOICE
+
+Invoice no.: NGD-INV-2025-0059
+Invoice date: 2025-05-03
+Service period: April 2025
+Contract: NGD-CSA-2024-0215
+
+Issued by: Northgate Data Centers
+Bill to: Redwood Inference, Inc.
+
+| Number of contracted racks | 12 racks |
+| Committed power | 360 kW |
+| Power price per kW per month | USD 176 per kW |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_56fd5f412d2e52abbab70c1fe57e9fdc",
+  "text_sha256": "aabe610cb3f6931aa750feb719c77356352aa82853a7ec11e015936ac4efec51",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "adjustment_notice",
+          "subject": "wipro_56fd5f412d2e52abbab70c1fe57e9fdc",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 167,
+              "end": 173,
+              "text": "notice"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_version": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2025-04-01",
+          "subject": "wipro_56fd5f412d2e52abbab70c1fe57e9fdc",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 420,
+              "end": 430,
+              "text": "2025-04-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "from USD 168 per kW to USD 176 per kW",
+          "subject": "wipro_56fd5f412d2e52abbab70c1fe57e9fdc",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 467,
+              "end": 504,
+              "text": "from USD 168 per kW to USD 176 per kW"
+            }
+          ],
+          "target": "power price per kW per month",
+          "target_doc_id": "wipro_e23547a89c345c35a0418decb1b87d68"
+        }
+      ]
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# GPU Servers – Arcfield Lease
+
+Last updated: 2026-01-19 by Rafael Quintero
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Arcfield Capital |
+| Contract | ARC-ELA-2025-0019 |
+| End of the lease term | 2029-01-31 |
+| Leased GPU servers | 24 × B200 servers |
+| Monthly lease rate | USD 109,440 |
+| Installation site of the leased servers | NGD-PDX-2 |
+| End-of-lease purchase option | purchase at fair market value at the end of the term |
+
+## Contacts
+- Owner: Rafael Quintero
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+  "text_sha256": "5557cea9f8551202d3302d24c0180522415c5d9fd3f199c6d661ae6aa340a6b9",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "equipment_lease_agreement",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 200,
+              "end": 225,
+              "text": "Equipment Lease Agreement"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "ARC-ELA-2025-0019",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 41,
+              "end": 58,
+              "text": "ARC-ELA-2025-0019"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 1.0",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 59,
+              "end": 70,
+              "text": "Version 1.0"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2025-03-01",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 594,
+              "end": 604,
+              "text": "2025-03-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2028-02-29",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 617,
+              "end": 627,
+              "text": "2028-02-29"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 159,
+              "end": 182,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 1164,
+              "end": 1187,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Arcfield Capital",
+          "subject": "wipro_cbfc34561bce5949ac0d41fca05e90c4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 127,
+              "end": 143,
+              "text": "Arcfield Capital"
+            },
+            {
+              "start": 1080,
+              "end": 1096,
+              "text": "Arcfield Capital"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

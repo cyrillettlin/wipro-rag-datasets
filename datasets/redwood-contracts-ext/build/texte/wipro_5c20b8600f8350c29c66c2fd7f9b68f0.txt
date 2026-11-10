@@ -1,0 +1,32 @@
+AMENDMENT No. 1
+to the Master Services Agreement RWC-MSA-2025-0219
+
+Amendment no.: RWC-MSA-2025-0219-A1
+Date of signature: 2025-09-15
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Tessellate Media ("Customer")
+
+1. CHANGES
+1.1 With effect from 2025-10-01 the following terms apply:
+
+| Promotional discount on usage | 15% discount on usage |
+
+1.3 The term is not affected and ends on 2027-03-31.
+
+1.4 The promotional discount on usage (15% discount on usage) applies until 2026-03-31 only. From 2026-04-01 the following applies: promotional discount on usage: list price (no discount).
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-09-15
+
+For Tessellate Media:
+Jonas Ekwueme, VP Engineering    signed 2025-09-15

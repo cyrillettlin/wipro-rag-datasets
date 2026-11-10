@@ -1,0 +1,21 @@
+# Customer Brief – Marigold Clinics
+
+Last updated: 2025-09-08 by Hannah Lindqvist
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Marigold Clinics |
+| Contract | RWC-MSA-2025-0688 |
+| End of the subscription term | 2027-07-31 |
+| Hosted API unit price per 1M tokens | USD 0.88 |
+| Monthly availability commitment | 99.9% |
+| Service credit for a missed availability commitment | 10% of the monthly fee |
+| Covered service | Hosted API (dedicated endpoint) |
+
+## Contacts
+- Owner: Hannah Lindqvist
+- Finance: Yuki Tanabe
+- Legal: Odile Marchetti

@@ -1,0 +1,32 @@
+AMENDMENT No. 2
+to the Model License Agreement ORL-LIC-2025-04
+
+Amendment no.: ORL-LIC-2025-04-A2
+Date of signature: 2026-03-17
+
+between
+
+Orrery Labs ("Licensor")
+and
+Redwood Inference, Inc. ("Licensee")
+
+1. CHANGES
+1.1 With effect from 2026-04-01 the following terms apply:
+
+| Licensed deployment regions | United States and European Union (previously United States only) |
+
+1.2 This Amendment No. 2 supersedes Clause 2 (Territory).
+
+1.3 The term is not affected and ends on 2027-05-31.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Model License Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 2 prevails.
+
+SIGNATURES
+
+For Orrery Labs:
+Felix Amundsen, Partnerships Lead    signed 2026-03-17
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2026-03-17

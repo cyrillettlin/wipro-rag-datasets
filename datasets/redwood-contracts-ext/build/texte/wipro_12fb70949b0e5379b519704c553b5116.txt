@@ -1,0 +1,31 @@
+ORDER FORM No. 02
+to the Master Services Agreement RWC-MSA-2025-0219
+
+Order Form no.: OF-RWC-MSA-2025-0219-02
+Date of signature: 2026-05-11
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Tessellate Media ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-07-01 the following terms apply:
+
+| Dedicated pools unit price per 1M tokens | USD 0.49 (previously USD 0.51) |
+| Number of Dedicated pools | 4 Dedicated pools (previously 3 Dedicated pools) |
+
+1.2 This Order Form supersedes Order Form OF-RWC-MSA-2025-0219-01 in its entirety.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Order Form prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2026-05-11
+
+For Tessellate Media:
+Jonas Ekwueme, VP Engineering    signed 2026-05-11

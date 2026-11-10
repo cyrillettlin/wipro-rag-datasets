@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: RWI-2025-00433
+Invoice date: 2025-03-03
+Service period: February 2025
+Contract: RWC-MSA-2025-0102
+
+Issued by: Redwood Inference, Inc.
+Bill to: Brindlewood Insurance
+
+| Hosted API unit price per 1M tokens | USD 0.92 |
+| Monthly committed spend | USD 12,400 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

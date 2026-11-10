@@ -1,0 +1,33 @@
+AMENDMENT No. 1
+to the Colocation Services Agreement NGD-CSA-2024-0215
+
+Amendment no.: NGD-CSA-2024-0215-A1
+Date of signature: 2025-06-05
+
+between
+
+Northgate Data Centers ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+1. CHANGES
+1.1 With effect from 2025-07-01 the following terms apply:
+
+| Number of contracted racks | 16 racks (previously 12 racks) |
+| Committed power | 480 kW (previously 360 kW) |
+
+1.2 This Amendment No. 1 supersedes Schedule B (Racks and Power).
+
+1.3 The term is not affected and ends on 2027-09-30.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Colocation Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Northgate Data Centers:
+Sabine Roth, Account Director    signed 2025-06-05
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-06-05

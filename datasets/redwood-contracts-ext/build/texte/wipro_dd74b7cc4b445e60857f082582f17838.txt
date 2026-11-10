@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Redwood's Orrery Labs model license? hearing rumours
+
+pat_eng: licensed deployment regions is going to be United States, European Union and United Kingdom, saw it in the partner newsletter
+
+ines_partners: please don't quote numbers from the partner newsletter. the signed documents count, finance has the final numbers
+
+dev_sr: fair. different topic – is the team offsite still on for next month?
+
+ines_partners: will check and post here later

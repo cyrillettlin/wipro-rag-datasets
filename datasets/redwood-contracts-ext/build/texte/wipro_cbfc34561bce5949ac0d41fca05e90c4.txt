@@ -1,0 +1,37 @@
+EQUIPMENT LEASE AGREEMENT
+
+Contract no.: ARC-ELA-2025-0019
+Version 1.0 – executed copy
+Date of signature: 2025-02-03
+
+between
+
+Arcfield Capital ("Lessor")
+and
+Redwood Inference, Inc. ("Lessee")
+
+This Equipment Lease Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Leased GPU servers | 48 × L40S servers |
+| Monthly lease rate | USD 61,920 |
+| Installation site of the leased servers | NGD-PDX-2 |
+| End-of-lease purchase option | purchase at fair market value at the end of the term |
+
+2. TERM
+2.1 This agreement takes effect on 2025-03-01 and ends on 2028-02-29.
+
+3. GENERAL TERMS
+3.1 Lessor remains the owner of the Equipment. Lessee may not sublease or relocate the Equipment without written consent.
+3.2 Lease payments are due monthly in advance.
+3.3 Lessee insures the Equipment at replacement value and names Lessor as loss payee.
+3.4 Equipment may only be exchanged or added by a written amendment signed by both parties.
+3.5 This agreement is governed by the laws of the State of New York.
+
+SIGNATURES
+
+For Arcfield Capital:
+Ottoline Brask, Lease Portfolio Manager    signed 2025-02-03
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-02-03

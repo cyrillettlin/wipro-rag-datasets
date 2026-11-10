@@ -1,0 +1,21 @@
+# Customer Brief – Brindlewood Insurance
+
+Last updated: 2025-07-02 by Hannah Lindqvist
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Brindlewood Insurance |
+| Contract | RWC-MSA-2025-0102 |
+| End of the subscription term | 2026-01-31 |
+| Hosted API unit price per 1M tokens | USD 0.92 |
+| Monthly committed spend | USD 12,400 |
+| Data residency region | European Union (eu-west) |
+| Support level | Enterprise Support (24/7) |
+
+## Contacts
+- Owner: Hannah Lindqvist
+- Finance: Yuki Tanabe
+- Legal: Odile Marchetti

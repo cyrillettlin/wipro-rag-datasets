@@ -1,0 +1,143 @@
+{
+  "family": "FAM-COL-FJH",
+  "domain": "colocation",
+  "subject": "Redwood's Fjordhall colocation contract",
+  "reference_date": "2026-06-15",
+  "contract_title": "Colocation Services Agreement",
+  "contract_type": "colocation_agreement",
+  "tz": "+0200",
+  "predecessor": {
+    "family": "FAM-GPU-KLD",
+    "event": "E01",
+    "topic": "Redwood's Nordic inference capacity"
+  },
+  "parties": [
+    {
+      "role": "Supplier",
+      "name": "Fjordhall Colocation AS",
+      "short": "Fjordhall",
+      "signatory": "Leonie Frei"
+    },
+    {
+      "role": "Customer",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Rafael Quintero",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Rafael Quintero",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Leonie Frei",
+    "counterparty_billing": "Leonie Frei"
+  },
+  "attributes": {
+    "racks": {
+      "label": "number of contracted racks",
+      "noun": "racks"
+    },
+    "committed_power": {
+      "label": "committed power",
+      "noun": "committed power"
+    },
+    "power_price": {
+      "label": "power price per kW per month",
+      "noun": "power price"
+    },
+    "term_end": {
+      "label": "end of the colocation term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "site": {
+      "label": "colocation site",
+      "value": "FJH-OSL-3"
+    }
+  },
+  "clauses": [
+    "Supplier provides space, power, cooling and physical security for Customer-owned or Customer-leased equipment.",
+    "Power is billed on the committed power, regardless of actual draw.",
+    "Supplier targets 99.99% power availability per rack. Service credits are Customer's sole remedy.",
+    "Remote hands are billed per started half hour at the rates in Schedule 2.",
+    "Racks and committed power may only be changed by a written document signed by both parties.",
+    "This agreement is governed by the laws of Norway."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2026-03-10",
+      "doc_id": "FJH-CSA-2026-0007",
+      "version": "1.0",
+      "effective": "2026-04-01",
+      "set": {
+        "racks": "6 racks",
+        "committed_power": "180 kW",
+        "power_price": "NOK 1,460 per kW",
+        "term_end": "2029-03-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "proposal",
+      "date": "2026-04-20",
+      "effective": "2026-07-01",
+      "proposes": {
+        "racks": "10 racks",
+        "committed_power": "300 kW"
+      },
+      "from": "owner"
+    },
+    {
+      "id": "E03",
+      "kind": "amendment",
+      "date": "2026-05-12",
+      "doc_id": "FJH-CSA-2026-0007-A1",
+      "number": 1,
+      "effective": "2026-07-01",
+      "supersedes": "E01",
+      "section": "Schedule 1 (Racks and Power)",
+      "set": {
+        "racks": "8 racks",
+        "committed_power": "240 kW"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "invoice",
+      "date": "2026-06-03",
+      "doc_id": "FJH-INV-2026-0412",
+      "period": "2026-05",
+      "billed": {
+        "power_price": "NOK 1,520 per kW"
+      }
+    },
+    {
+      "id": "E05",
+      "kind": "ticket",
+      "date": "2026-06-05",
+      "doc_id": "FIN-2318",
+      "invoice": "E04"
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Supplier",
+    "prefix": "FJH-INV",
+    "from": "2026-04",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "racks",
+      "committed_power",
+      "power_price"
+    ],
+    "skip": [
+      "2026-05"
+    ],
+    "digits": 4
+  }
+}

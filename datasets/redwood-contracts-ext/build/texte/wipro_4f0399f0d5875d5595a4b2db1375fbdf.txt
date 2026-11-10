@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Corvina Bank's Dedicated pools contract with Redwood? hearing rumours
+
+pat_eng: unit price per 1M tokens of the EU-West Dedicated pool is going to be USD 0.39, saw it in the renewal deck
+
+hannah_ae: please don't quote numbers from the renewal deck. the signed documents count, finance has the final numbers
+
+dev_sr: fair. different topic – is the team offsite still on for next month?
+
+hannah_ae: noted, I'll sort it out :+1:

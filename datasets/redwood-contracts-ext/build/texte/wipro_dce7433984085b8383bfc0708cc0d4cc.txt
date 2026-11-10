@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Redwood's Cobaltline IP transit contract? hearing rumours
+
+pat_eng: price per Mbps per month is going to be USD 0.21 per Mbps, saw it in a vendor webinar
+
+rafa_infra: please don't quote numbers from a vendor webinar. the signed documents count, finance has the final numbers
+
+dev_sr: ok :+1: unrelated, who owns the on-call rota for next week?
+
+rafa_infra: will check and post here later

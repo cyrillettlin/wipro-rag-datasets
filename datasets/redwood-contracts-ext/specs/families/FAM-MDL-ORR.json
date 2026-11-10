@@ -1,0 +1,164 @@
+{
+  "family": "FAM-MDL-ORR",
+  "domain": "model_license",
+  "subject": "Redwood's Orrery Labs model license",
+  "reference_date": "2026-06-15",
+  "contract_title": "Model License Agreement",
+  "contract_type": "model_license_agreement",
+  "tz": "-0800",
+  "parties": [
+    {
+      "role": "Licensor",
+      "name": "Orrery Labs",
+      "short": "Orrery",
+      "signatory": "Felix Amundsen"
+    },
+    {
+      "role": "Licensee",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Odile Marchetti"
+    }
+  ],
+  "people": {
+    "owner": "Ines Valdecasas",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Felix Amundsen",
+    "counterparty_billing": "Felix Amundsen"
+  },
+  "attributes": {
+    "revenue_share": {
+      "label": "revenue share payable to Orrery Labs",
+      "noun": "revenue share"
+    },
+    "regions": {
+      "label": "licensed deployment regions",
+      "noun": "regions"
+    },
+    "term_end": {
+      "label": "end of the license term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "models": {
+      "label": "licensed models",
+      "value": "Orrery-34B and Orrery-34B-Instruct"
+    }
+  },
+  "clauses": [
+    "Licensor grants Licensee a non-exclusive licence to serve the Licensed Models through the Hosted API and Dedicated pools.",
+    "Licensee may not fine-tune the Licensed Models for third parties without prior written consent.",
+    "The revenue share is calculated on net revenue from the Licensed Models and invoiced monthly in arrears.",
+    "Deployment outside the licensed regions requires a written addendum signed by both parties.",
+    "This agreement is governed by the laws of the State of California."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-05-08",
+      "doc_id": "ORL-LIC-2025-04",
+      "version": "1.0",
+      "effective": "2025-06-01",
+      "set": {
+        "revenue_share": "12% of net revenue",
+        "regions": "United States only",
+        "term_end": "2027-05-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "proposal",
+      "date": "2025-10-14",
+      "effective": "2026-01-01",
+      "proposes": {
+        "revenue_share": "8% of net revenue"
+      },
+      "from": "owner"
+    },
+    {
+      "id": "E03",
+      "kind": "amendment",
+      "date": "2025-12-09",
+      "doc_id": "ORL-LIC-2025-04-A1",
+      "number": 1,
+      "effective": "2026-01-01",
+      "supersedes": "E01",
+      "section": "Clause 4.1 (Revenue Share)",
+      "set": {
+        "revenue_share": "9% of net revenue"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "wiki",
+      "date": "2026-01-14",
+      "title": "Third-party Models – Orrery License"
+    },
+    {
+      "id": "E05",
+      "kind": "invoice",
+      "date": "2026-02-03",
+      "doc_id": "ORL-INV-2026-0141",
+      "period": "2026-01",
+      "billed": {
+        "revenue_share": "12% of net revenue"
+      }
+    },
+    {
+      "id": "E06",
+      "kind": "ticket",
+      "date": "2026-02-05",
+      "doc_id": "FIN-2283",
+      "invoice": "E05"
+    },
+    {
+      "id": "E07",
+      "kind": "correction",
+      "date": "2026-02-20",
+      "doc_id": "ORL-INV-2026-0141-C",
+      "invoice": "E05",
+      "label": "corrected invoice"
+    },
+    {
+      "id": "E08",
+      "kind": "amendment",
+      "date": "2026-03-17",
+      "doc_id": "ORL-LIC-2025-04-A2",
+      "number": 2,
+      "effective": "2026-04-01",
+      "supersedes": "E01",
+      "section": "Clause 2 (Territory)",
+      "set": {
+        "regions": "United States and European Union"
+      }
+    },
+    {
+      "id": "E09",
+      "kind": "chat",
+      "date": "2026-04-08",
+      "channel": "model-partnerships",
+      "source": "the partner newsletter",
+      "mentions": {
+        "regions": "United States, European Union and United Kingdom"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Licensor",
+    "prefix": "ORL-INV",
+    "from": "2025-06",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "revenue_share"
+    ],
+    "skip": [
+      "2026-01"
+    ],
+    "digits": 4
+  }
+}

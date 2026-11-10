@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Brindlewood Insurance's Hosted API contract with Redwood? hearing rumours
+
+pat_eng: data residency region is going to be Switzerland (eu-central), saw it in a customer call
+
+hannah_ae: please don't quote numbers from a customer call. the signed documents count, finance has the final numbers
+
+dev_sr: fair. different topic – is the team offsite still on for next month?
+
+hannah_ae: noted, I'll sort it out :+1:

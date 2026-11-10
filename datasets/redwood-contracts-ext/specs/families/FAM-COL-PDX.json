@@ -1,0 +1,181 @@
+{
+  "family": "FAM-COL-PDX",
+  "domain": "colocation",
+  "subject": "Redwood's Northgate colocation contract",
+  "reference_date": "2026-06-15",
+  "contract_title": "Colocation Services Agreement",
+  "contract_type": "colocation_agreement",
+  "tz": "-0800",
+  "parties": [
+    {
+      "role": "Supplier",
+      "name": "Northgate Data Centers",
+      "short": "Northgate",
+      "signatory": "Sabine Roth"
+    },
+    {
+      "role": "Customer",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Rafael Quintero",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Rafael Quintero",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Sabine Roth",
+    "counterparty_billing": "Sabine Roth"
+  },
+  "attributes": {
+    "racks": {
+      "label": "number of contracted racks",
+      "noun": "racks"
+    },
+    "committed_power": {
+      "label": "committed power",
+      "noun": "committed power"
+    },
+    "power_price": {
+      "label": "power price per kW per month",
+      "noun": "power price"
+    },
+    "term_end": {
+      "label": "end of the colocation term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "site": {
+      "label": "colocation site",
+      "value": "NGD-PDX-2"
+    },
+    "cross_connects": {
+      "label": "number of included cross-connects",
+      "value": "4 included cross-connects"
+    }
+  },
+  "clauses": [
+    "Supplier provides space, power, cooling and physical security for Customer-owned or Customer-leased equipment.",
+    "Power is billed on the committed power, regardless of actual draw.",
+    "Supplier may pass through documented increases of its power costs with at least 30 days written notice (clause 5).",
+    "Supplier targets 99.99% power availability per rack. Service credits are Customer's sole remedy.",
+    "Racks and committed power may only be changed by a written document signed by both parties.",
+    "This agreement is governed by the laws of the State of Oregon."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2024-09-16",
+      "doc_id": "NGD-CSA-2024-0215",
+      "version": "1.0",
+      "effective": "2024-10-01",
+      "set": {
+        "racks": "12 racks",
+        "committed_power": "360 kW",
+        "power_price": "USD 168 per kW",
+        "term_end": "2027-09-30"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "notice",
+      "date": "2025-02-20",
+      "channel": "gmail",
+      "effective": "2025-04-01",
+      "supersedes": "E01",
+      "reason": "the regional utility tariff increase passed through under clause 5",
+      "set": {
+        "power_price": "USD 176 per kW"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "amendment",
+      "date": "2025-06-05",
+      "doc_id": "NGD-CSA-2024-0215-A1",
+      "number": 1,
+      "effective": "2025-07-01",
+      "supersedes": "E01",
+      "section": "Schedule B (Racks and Power)",
+      "set": {
+        "racks": "16 racks",
+        "committed_power": "480 kW"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "wiki",
+      "date": "2025-07-21",
+      "title": "Colocation – Northgate Hillsboro"
+    },
+    {
+      "id": "E05",
+      "kind": "notice",
+      "date": "2025-12-01",
+      "channel": "letter",
+      "place": "Hillsboro",
+      "doc_id": "NGD-PRC-2025-0061",
+      "effective": "2026-01-01",
+      "supersedes": "E02",
+      "reason": "the annual power cost review under clause 5",
+      "set": {
+        "power_price": "USD 184 per kW"
+      }
+    },
+    {
+      "id": "E06",
+      "kind": "invoice",
+      "date": "2026-02-03",
+      "doc_id": "NGD-INV-2026-0318",
+      "period": "2026-01",
+      "billed": {
+        "power_price": "USD 176 per kW"
+      }
+    },
+    {
+      "id": "E07",
+      "kind": "ticket",
+      "date": "2026-02-05",
+      "doc_id": "FIN-2279",
+      "invoice": "E06"
+    },
+    {
+      "id": "E08",
+      "kind": "correction",
+      "date": "2026-02-24",
+      "doc_id": "NGD-INV-2026-0318-C",
+      "invoice": "E06",
+      "label": "corrected invoice"
+    },
+    {
+      "id": "E09",
+      "kind": "chat",
+      "date": "2026-03-09",
+      "channel": "infra-capacity",
+      "source": "a Northgate sales deck",
+      "mentions": {
+        "racks": "20 racks"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Supplier",
+    "prefix": "NGD-INV",
+    "from": "2024-10",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "racks",
+      "committed_power",
+      "power_price"
+    ],
+    "skip": [
+      "2026-01"
+    ],
+    "digits": 4
+  }
+}

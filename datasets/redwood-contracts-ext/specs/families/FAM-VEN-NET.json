@@ -1,0 +1,163 @@
+{
+  "family": "FAM-VEN-NET",
+  "domain": "network_transit",
+  "subject": "Redwood's Cobaltline IP transit contract",
+  "reference_date": "2026-06-15",
+  "contract_title": "IP Transit Services Agreement",
+  "contract_type": "ip_transit_agreement",
+  "tz": "-0800",
+  "parties": [
+    {
+      "role": "Supplier",
+      "name": "Cobaltline Networks, Inc.",
+      "short": "Cobaltline",
+      "signatory": "Ravi Thorsby"
+    },
+    {
+      "role": "Customer",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Rafael Quintero",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Rafael Quintero",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Ravi Thorsby",
+    "counterparty_billing": "Ravi Thorsby"
+  },
+  "attributes": {
+    "commit_bw": {
+      "label": "committed bandwidth",
+      "noun": "bandwidth commit"
+    },
+    "price_mbps": {
+      "label": "price per Mbps per month",
+      "noun": "price per Mbps"
+    },
+    "term_end": {
+      "label": "end of the transit term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "handoff": {
+      "label": "network handoff location",
+      "value": "NGD-PDX-2 meet-me room"
+    }
+  },
+  "clauses": [
+    "Supplier provides IP transit on redundant 100G ports at the handoff location.",
+    "Customer pays the committed bandwidth each month; usage above the commit is billed at the 95th percentile at the same price per Mbps.",
+    "Supplier targets 99.99% network availability. Service credits are Customer's sole remedy.",
+    "Commit and price may only be changed by a written document signed by both parties.",
+    "This agreement is governed by the laws of the State of Washington."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-01-27",
+      "doc_id": "CBL-IPT-2025-0033",
+      "version": "1.0",
+      "effective": "2025-02-01",
+      "set": {
+        "commit_bw": "10 Gbps",
+        "price_mbps": "USD 0.32 per Mbps",
+        "term_end": "2027-01-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "amendment",
+      "date": "2025-08-11",
+      "doc_id": "CBL-IPT-2025-0033-A1",
+      "number": 1,
+      "effective": "2025-09-01",
+      "supersedes": "E01",
+      "section": "Service Order 1",
+      "set": {
+        "commit_bw": "20 Gbps",
+        "price_mbps": "USD 0.27 per Mbps"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "chat",
+      "date": "2025-10-02",
+      "channel": "network-ops",
+      "source": "a vendor webinar",
+      "mentions": {
+        "price_mbps": "USD 0.21 per Mbps"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "invoice",
+      "date": "2025-11-03",
+      "doc_id": "CBL-INV-2025-0907",
+      "period": "2025-10",
+      "billed": {
+        "commit_bw": "10 Gbps",
+        "price_mbps": "USD 0.32 per Mbps"
+      }
+    },
+    {
+      "id": "E05",
+      "kind": "ticket",
+      "date": "2025-11-05",
+      "doc_id": "FIN-2251",
+      "invoice": "E04"
+    },
+    {
+      "id": "E06",
+      "kind": "correction",
+      "date": "2025-11-19",
+      "doc_id": "CBL-CN-2025-0072",
+      "invoice": "E04",
+      "label": "credit note"
+    },
+    {
+      "id": "E07",
+      "kind": "wiki",
+      "date": "2026-01-12",
+      "title": "Network – IP Transit Providers"
+    },
+    {
+      "id": "E08",
+      "kind": "amendment",
+      "date": "2026-05-18",
+      "doc_id": "CBL-IPT-2025-0033-A2",
+      "number": 2,
+      "effective": "2026-07-01",
+      "supersedes": "E02",
+      "section": "Service Order 1",
+      "set": {
+        "commit_bw": "40 Gbps",
+        "price_mbps": "USD 0.22 per Mbps",
+        "term_end": {
+          "value": "2028-06-30",
+          "from": "2026-05-18"
+        }
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Supplier",
+    "prefix": "CBL-INV",
+    "from": "2025-02",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "commit_bw",
+      "price_mbps"
+    ],
+    "skip": [
+      "2025-10"
+    ],
+    "digits": 4
+  }
+}

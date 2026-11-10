@@ -1,0 +1,174 @@
+{
+  "family": "FAM-CUS-CORV",
+  "domain": "customer_contract",
+  "subject": "Corvina Bank's Dedicated pools contract with Redwood",
+  "reference_date": "2026-06-15",
+  "contract_title": "Master Services Agreement",
+  "contract_type": "master_services_agreement",
+  "order_title": "Order Form",
+  "tz": "-0500",
+  "parties": [
+    {
+      "role": "Provider",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Odile Marchetti"
+    },
+    {
+      "role": "Customer",
+      "name": "Corvina Bank",
+      "short": "Corvina",
+      "signatory": "Mateo Ilardi",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Hannah Lindqvist",
+    "finance": "Yuki Tanabe",
+    "ap": "Yuki Tanabe",
+    "legal": "Odile Marchetti",
+    "counterparty": "Mateo Ilardi",
+    "counterparty_billing": "Mateo Ilardi"
+  },
+  "attributes": {
+    "eu_price": {
+      "label": "unit price per 1M tokens of the EU-West Dedicated pool",
+      "noun": "EU-West unit price",
+      "concept": "unit_price",
+      "parallel_to": "us_price"
+    },
+    "eu_commit": {
+      "label": "monthly committed spend of the EU-West Dedicated pool",
+      "noun": "EU-West commit",
+      "concept": "commit",
+      "parallel_to": "us_commit"
+    },
+    "us_price": {
+      "label": "unit price per 1M tokens of the US-East Dedicated pool",
+      "noun": "US-East unit price",
+      "concept": "unit_price",
+      "parallel_to": "eu_price"
+    },
+    "us_commit": {
+      "label": "monthly committed spend of the US-East Dedicated pool",
+      "noun": "US-East commit",
+      "concept": "commit",
+      "parallel_to": "eu_commit"
+    },
+    "term_end": {
+      "label": "end of the initial MSA term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "law": {
+      "label": "governing law of the MSA",
+      "value": "the laws of the State of Delaware"
+    }
+  },
+  "clauses": [
+    "Pricing, quantities and regions are defined exclusively in Order Forms executed under this Agreement.",
+    "Several Order Forms may be in force at the same time; each Order Form applies only to the pool it names.",
+    "Customer data processed through the services remains Customer's property and is not used to train models.",
+    "Invoices are issued monthly and are payable within 30 days.",
+    "This Agreement is governed by the laws of the State of Delaware."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-06-02",
+      "doc_id": "RWC-MSA-2025-0614",
+      "version": "1.0",
+      "effective": "2025-07-01",
+      "set": {
+        "term_end": "2028-06-30"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "order",
+      "date": "2025-06-02",
+      "doc_id": "OF-RWC-MSA-2025-0614-01",
+      "number": 1,
+      "effective": "2025-07-01",
+      "remark": "This Order Form applies to the EU-West Dedicated pool only.",
+      "set": {
+        "eu_price": "USD 0.47",
+        "eu_commit": "USD 31,200"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "order",
+      "date": "2025-10-06",
+      "doc_id": "OF-RWC-MSA-2025-0614-02",
+      "number": 2,
+      "effective": "2025-11-01",
+      "remark": "This Order Form adds the US-East Dedicated pool. Order Form OF-RWC-MSA-2025-0614-01 for the EU-West pool remains in force unchanged.",
+      "set": {
+        "us_price": "USD 0.44",
+        "us_commit": "USD 14,850"
+      }
+    },
+    {
+      "id": "E04",
+      "kind": "crm",
+      "date": "2025-12-01",
+      "shows": {
+        "eu_price": "USD 0.44"
+      }
+    },
+    {
+      "id": "E05",
+      "kind": "order",
+      "date": "2026-02-09",
+      "doc_id": "OF-RWC-MSA-2025-0614-03",
+      "number": 3,
+      "effective": "2026-03-01",
+      "supersedes": "E02",
+      "section": "Order Form OF-RWC-MSA-2025-0614-01 (EU-West pool) in its entirety; Order Form OF-RWC-MSA-2025-0614-02 (US-East pool) is not affected",
+      "set": {
+        "eu_price": "USD 0.43",
+        "eu_commit": "USD 36,400"
+      }
+    },
+    {
+      "id": "E06",
+      "kind": "proposal",
+      "date": "2026-04-14",
+      "effective": "2026-07-01",
+      "proposes": {
+        "us_price": "USD 0.40",
+        "us_commit": "USD 19,800"
+      },
+      "from": "owner"
+    },
+    {
+      "id": "E07",
+      "kind": "chat",
+      "date": "2026-05-04",
+      "channel": "sales-fsi",
+      "source": "the renewal deck",
+      "mentions": {
+        "eu_price": "USD 0.39"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Provider",
+    "prefix": "RWI",
+    "offset": 200,
+    "from": "2025-07",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "eu_price",
+      "eu_commit",
+      "us_price",
+      "us_commit"
+    ],
+    "skip": [],
+    "digits": 5
+  }
+}

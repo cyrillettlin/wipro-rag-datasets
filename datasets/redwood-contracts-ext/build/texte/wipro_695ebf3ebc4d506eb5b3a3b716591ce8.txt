@@ -1,0 +1,20 @@
+# Third-party Models – Orrery License
+
+Last updated: 2026-01-14 by Ines Valdecasas
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Orrery Labs |
+| Contract | ORL-LIC-2025-04 |
+| End of the license term | 2027-05-31 |
+| Revenue share payable to Orrery Labs | 9% of net revenue |
+| Licensed deployment regions | United States only |
+| Licensed models | Orrery-34B and Orrery-34B-Instruct |
+
+## Contacts
+- Owner: Ines Valdecasas
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

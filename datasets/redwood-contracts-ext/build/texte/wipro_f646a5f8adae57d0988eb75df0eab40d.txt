@@ -1,0 +1,22 @@
+# Colocation – Northgate Hillsboro
+
+Last updated: 2025-07-21 by Rafael Quintero
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Northgate Data Centers |
+| Contract | NGD-CSA-2024-0215 |
+| End of the colocation term | 2027-09-30 |
+| Number of contracted racks | 16 racks |
+| Committed power | 480 kW |
+| Power price per kW per month | USD 176 per kW |
+| Colocation site | NGD-PDX-2 |
+| Number of included cross-connects | 4 included cross-connects |
+
+## Contacts
+- Owner: Rafael Quintero
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

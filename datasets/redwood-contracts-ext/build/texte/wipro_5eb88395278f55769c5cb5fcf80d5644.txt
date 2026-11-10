@@ -1,0 +1,37 @@
+MASTER SERVICES AGREEMENT
+
+Contract no.: RWC-MSA-2025-0102
+Version 1.0 – executed copy
+Date of signature: 2025-01-13
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Brindlewood Insurance ("Customer")
+
+The parties enter into this Master Services Agreement on the following terms.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Hosted API unit price per 1M tokens | USD 0.92 |
+| Monthly committed spend | USD 12,400 |
+| Data residency region | United States (us-east) |
+| Support level | Enterprise Support (24/7) |
+
+2. TERM
+2.1 This agreement takes effect on 2025-02-01 and ends on 2026-01-31.
+
+3. GENERAL TERMS
+3.1 Redwood processes Customer data only in the data residency region stated in this Agreement or its addenda.
+3.2 Customer data is not used to train models.
+3.3 Unused committed spend expires at the end of each month.
+3.4 Invoices are issued monthly and are payable within 30 days.
+3.5 This Agreement is governed by the laws of the State of New York.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-01-13
+
+For Brindlewood Insurance:
+Wren Halloway, IT Procurement Manager    signed 2025-01-13

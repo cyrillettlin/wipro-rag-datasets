@@ -1,0 +1,36 @@
+IP TRANSIT SERVICES AGREEMENT
+
+Contract no.: CBL-IPT-2025-0033
+Version 1.0 – executed copy
+Date of signature: 2025-01-27
+
+between
+
+Cobaltline Networks, Inc. ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+The parties enter into this IP Transit Services Agreement on the following terms.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Committed bandwidth | 10 Gbps |
+| Price per Mbps per month | USD 0.32 per Mbps |
+| Network handoff location | NGD-PDX-2 meet-me room |
+
+2. TERM
+2.1 This agreement takes effect on 2025-02-01 and ends on 2027-01-31.
+
+3. GENERAL TERMS
+3.1 Supplier provides IP transit on redundant 100G ports at the handoff location.
+3.2 Customer pays the committed bandwidth each month; usage above the commit is billed at the 95th percentile at the same price per Mbps.
+3.3 Supplier targets 99.99% network availability. Service credits are Customer's sole remedy.
+3.4 Commit and price may only be changed by a written document signed by both parties.
+3.5 This agreement is governed by the laws of the State of Washington.
+
+SIGNATURES
+
+For Cobaltline Networks, Inc.:
+Ravi Thorsby, Account Manager    signed 2025-01-27
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-01-27

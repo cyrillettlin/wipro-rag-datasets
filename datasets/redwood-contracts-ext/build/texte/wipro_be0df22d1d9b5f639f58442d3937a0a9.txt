@@ -1,0 +1,33 @@
+AMENDMENT No. 1
+to the GPU Capacity Reservation Agreement KLD-RSV-2025-03
+
+Amendment no.: KLD-RSV-2025-03-A1
+Date of signature: 2025-08-18
+
+between
+
+Kaldera Cloud Oy ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+1. CHANGES
+1.1 With effect from 2025-09-01 the following terms apply:
+
+| Reserved H100 SXM capacity | 160 × H100 SXM (previously 96 × H100 SXM) |
+| H100 SXM rate per GPU-hour | EUR 1.89 (previously EUR 1.94) |
+
+1.2 This Amendment No. 1 supersedes Annex 1 (Reserved Capacity and Rates).
+
+1.3 The term is not affected and ends on 2027-03-31.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the GPU Capacity Reservation Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Kaldera Cloud Oy:
+Aino Lehtovaara, Account Executive    signed 2025-08-18
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-08-18

@@ -1,0 +1,157 @@
+{
+  "family": "FAM-CUS-BRIN",
+  "domain": "customer_contract",
+  "subject": "Brindlewood Insurance's Hosted API contract with Redwood",
+  "reference_date": "2026-06-15",
+  "contract_title": "Master Services Agreement",
+  "contract_type": "master_services_agreement",
+  "tz": "-0500",
+  "parties": [
+    {
+      "role": "Provider",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Odile Marchetti"
+    },
+    {
+      "role": "Customer",
+      "name": "Brindlewood Insurance",
+      "short": "Brindlewood",
+      "signatory": "Wren Halloway",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Hannah Lindqvist",
+    "finance": "Yuki Tanabe",
+    "ap": "Yuki Tanabe",
+    "legal": "Odile Marchetti",
+    "counterparty": "Wren Halloway",
+    "counterparty_billing": "Wren Halloway"
+  },
+  "attributes": {
+    "unit_price": {
+      "label": "Hosted API unit price per 1M tokens",
+      "noun": "unit price"
+    },
+    "commit": {
+      "label": "monthly committed spend",
+      "noun": "monthly commit"
+    },
+    "residency": {
+      "label": "data residency region",
+      "noun": "data residency"
+    },
+    "term_end": {
+      "label": "end of the subscription term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "support": {
+      "label": "support level",
+      "value": "Enterprise Support (24/7)"
+    }
+  },
+  "clauses": [
+    "Redwood processes Customer data only in the data residency region stated in this Agreement or its addenda.",
+    "Customer data is not used to train models.",
+    "Unused committed spend expires at the end of each month.",
+    "Invoices are issued monthly and are payable within 30 days.",
+    "This Agreement is governed by the laws of the State of New York."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-01-13",
+      "doc_id": "RWC-MSA-2025-0102",
+      "version": "1.0",
+      "effective": "2025-02-01",
+      "set": {
+        "unit_price": "USD 0.92",
+        "commit": "USD 12,400",
+        "residency": "United States (us-east)",
+        "term_end": "2026-01-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "amendment",
+      "date": "2025-04-22",
+      "doc_id": "RWC-MSA-2025-0102-A1",
+      "number": 1,
+      "effective": "2025-06-01",
+      "supersedes": "E01",
+      "section": "Section 7 (Data Location)",
+      "set": {
+        "residency": "European Union (eu-west)"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "wiki",
+      "date": "2025-07-02",
+      "title": "Customer Brief – Brindlewood Insurance"
+    },
+    {
+      "id": "E04",
+      "kind": "proposal",
+      "date": "2025-11-04",
+      "effective": "2026-02-01",
+      "proposes": {
+        "unit_price": "USD 0.99",
+        "commit": "USD 13,500"
+      },
+      "from": "owner"
+    },
+    {
+      "id": "E05",
+      "kind": "renewal",
+      "date": "2025-12-15",
+      "doc_id": "RWC-MSA-2025-0102-R1",
+      "version": "1.0",
+      "effective": "2026-02-01",
+      "supersedes": "E01",
+      "section": "Schedule 1 (Pricing)",
+      "set": {
+        "unit_price": "USD 1.04",
+        "commit": "USD 13,900",
+        "term_end": "2027-01-31"
+      }
+    },
+    {
+      "id": "E06",
+      "kind": "crm",
+      "date": "2026-02-20",
+      "shows": {
+        "unit_price": "USD 0.92",
+        "residency": "European Union (eu-west)"
+      }
+    },
+    {
+      "id": "E07",
+      "kind": "chat",
+      "date": "2026-03-11",
+      "channel": "sales-insurance",
+      "source": "a customer call",
+      "mentions": {
+        "residency": "Switzerland (eu-central)"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Provider",
+    "prefix": "RWI",
+    "offset": 400,
+    "from": "2025-02",
+    "to": "2026-06",
+    "in_advance": false,
+    "lines": [
+      "unit_price",
+      "commit"
+    ],
+    "skip": [],
+    "digits": 5
+  }
+}

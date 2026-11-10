@@ -1,0 +1,13 @@
+description:
+FIN-2264 – invoice check, November 2025.
+
+Invoice KLD-INV-2025-1187 from Kaldera Cloud Oy does not match the contract:
+- H100 SXM rate per GPU-hour: invoice states EUR 1.94, contract value for this period is EUR 1.89 (KLD-RSV-2025-03-A1).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Kaldera
+
+comments:
+2025-12-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2025-12-05 - Henrik Dahl (Finance Controller): Hold the difference until Kaldera confirms in writing. Rafael Quintero, please follow up if there is no answer.

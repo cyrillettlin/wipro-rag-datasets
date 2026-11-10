@@ -1,0 +1,27 @@
+Status: DRAFT – not binding – Version 0.4
+Comments by Odile Marchetti in [brackets]
+
+DRAFT AMENDMENT to the Equipment Lease Agreement ARC-ELA-2025-0019
+
+Draft no.: ARC-ELA-2025-0019-A1
+
+between
+
+Arcfield Capital ("Lessor")
+and
+Redwood Inference, Inc. ("Lessee")
+
+1. Proposed with effect from 2026-01-01:
+   - leased GPU servers: 24 × B200 servers
+   - monthly lease rate: USD 112,800
+
+[OM: Not approved. Finance has not signed off. Do not circulate as agreed.]
+
+
+SIGNATURES
+
+For Arcfield Capital:
+Ottoline Brask, Lease Portfolio Manager    (not signed)
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    (not signed)

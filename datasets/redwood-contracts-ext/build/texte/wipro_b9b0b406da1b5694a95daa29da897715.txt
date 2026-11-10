@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: KLD-INV-2026-0046
+Invoice date: 2026-04-03
+Service period: March 2026
+Contract: KLD-RSV-2025-03
+
+Issued by: Kaldera Cloud Oy
+Bill to: Redwood Inference, Inc.
+
+| Reserved H100 SXM capacity | 160 × H100 SXM |
+| H100 SXM rate per GPU-hour | EUR 1.89 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

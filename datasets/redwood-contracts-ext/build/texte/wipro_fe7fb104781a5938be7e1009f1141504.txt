@@ -1,0 +1,21 @@
+# GPU Capacity – Kaldera Helsinki
+
+Last updated: 2025-10-06 by Rafael Quintero
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Kaldera Cloud Oy |
+| Contract | KLD-RSV-2025-03 |
+| End of the reservation term | 2027-03-31 |
+| Reserved H100 SXM capacity | 160 × H100 SXM |
+| H100 SXM rate per GPU-hour | EUR 1.89 |
+| Data center site of the reserved GPUs | KLD-HEL-1 |
+| Notice period for early termination | 90 days written notice |
+
+## Contacts
+- Owner: Rafael Quintero
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

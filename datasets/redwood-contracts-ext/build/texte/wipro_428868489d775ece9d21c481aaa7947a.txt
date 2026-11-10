@@ -1,0 +1,33 @@
+AMENDMENT No. 1
+to the Colocation Services Agreement FJH-CSA-2026-0007
+
+Amendment no.: FJH-CSA-2026-0007-A1
+Date of signature: 2026-05-12
+
+between
+
+Fjordhall Colocation AS ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-07-01 the following terms apply:
+
+| Number of contracted racks | 8 racks (previously 6 racks) |
+| Committed power | 240 kW (previously 180 kW) |
+
+1.2 This Amendment No. 1 supersedes Schedule 1 (Racks and Power).
+
+1.3 The term is not affected and ends on 2029-03-31.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Colocation Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Fjordhall Colocation AS:
+Leonie Frei, Customer Success    signed 2026-05-12
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2026-05-12
