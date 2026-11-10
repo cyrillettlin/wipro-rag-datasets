@@ -1,0 +1,31 @@
+ORDER FORM No. 01
+to the Master Services Agreement RWC-MSA-2025-0614
+
+Order Form no.: OF-RWC-MSA-2025-0614-01
+Date of signature: 2025-06-02
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Corvina Bank ("Customer")
+
+1. CHANGES
+1.1 With effect from 2025-07-01 the following terms apply:
+
+| Unit price per 1M tokens of the EU-West Dedicated pool | USD 0.47 |
+| Monthly committed spend of the EU-West Dedicated pool | USD 31,200 |
+
+1.2 This Order Form applies to the EU-West Dedicated pool only.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Order Form prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-06-02
+
+For Corvina Bank:
+Mateo Ilardi, Head of AI Platforms    signed 2025-06-02

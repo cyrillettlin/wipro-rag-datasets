@@ -1,0 +1,32 @@
+AMENDMENT No. 1
+to the Model License Agreement ORL-LIC-2025-04
+
+Amendment no.: ORL-LIC-2025-04-A1
+Date of signature: 2025-12-09
+
+between
+
+Orrery Labs ("Licensor")
+and
+Redwood Inference, Inc. ("Licensee")
+
+1. CHANGES
+1.1 With effect from 2026-01-01 the following terms apply:
+
+| Revenue share payable to Orrery Labs | 9% of net revenue (previously 12% of net revenue) |
+
+1.2 This Amendment No. 1 supersedes Clause 4.1 (Revenue Share).
+
+1.3 The term is not affected and ends on 2027-05-31.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Model License Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Orrery Labs:
+Felix Amundsen, Partnerships Lead    signed 2025-12-09
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-12-09

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_fa076c416dc35180baa11b685feb4f63",
+  "text_sha256": "3b3fd1ed4d0ba4decdbb59940288d006ba56ddc7ae27661f8d9fd63787e72f39",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "wiki_page",
+          "subject": "wipro_fa076c416dc35180baa11b685feb4f63",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 32,
+              "end": 44,
+              "text": "Last updated"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_version": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "expiration_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Arcfield Capital",
+          "subject": "wipro_fa076c416dc35180baa11b685feb4f63",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 215,
+              "end": 231,
+              "text": "Arcfield Capital"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

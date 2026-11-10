@@ -1,0 +1,12 @@
+next_step:
+Quarterly check-in on pool utilisation and expansion plans.
+
+blockers:
+none
+
+timeline:
+2025-07-07: agreement RWC-MSA-2025-0688
+2026-01-19: amendment RWC-MSA-2025-0688-SLA1
+
+notes:
+Customer: Marigold Clinics. Current commercial terms as noted by the account team: monthly availability commitment 99.9%.

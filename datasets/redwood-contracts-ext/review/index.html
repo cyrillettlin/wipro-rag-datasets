@@ -1278,12 +1278,13 @@ const KIND_COLORS = {
   ticket: "#8a3f5a", correction: "#1a6b48", wiki: "#6a5840", chat: "#7a5f70",
   crm: "#744038"
 };
-const KLASSE_ORDER = ["Z1", "Z2", "Z3", "W", "K"];
+const KLASSE_ORDER = ["Z1", "Z2", "Z3", "W", "F", "K"];
 const KLASSE_COLORS = {
   Z1: "#0a6570",
   Z2: "#6a4f8a",
   Z3: "#2f6f74",
   W: "#91580f",
+  F: "#744038",
   K: "#3f6b4a"
 };
 const KLASSE_DESC = {
@@ -1291,6 +1292,7 @@ const KLASSE_DESC = {
   Z2: "Explizite Stichtagsfrage (innerhalb einer Gültigkeit oder am Wechsel)",
   Z3: "Noch nicht wirksame Version — im Voraus unterschrieben oder nur Entwurf",
   W: "Ungeklärter Rechnung-vs.-Vertrag-Widerspruch am Stichtag",
+  F: "Fachliche Abgrenzung: ähnliches Dokument einer anderen Entität derselben Domäne darf nicht verwendet werden",
   K: "Einfacher Fakt ohne Versionen (Kontrolle)"
 };
 const ROLE_LABEL = { muss: "Muss", darf: "Darf", darf_nicht: "Darf nicht", relevant: "relevant" };
@@ -1675,7 +1677,7 @@ function renderHowto() {
     ["Geschäftsszenario", "Eine konstruierte Geschäftsbeziehung (Parteien, Vertrag, Zeitachse; im Build «Familie»). Hier z. B. Halvorsen Freight und Dedicated-Pools."],
     ["Dokument vs. Ereignis", "Ein Ereignis auf der Zeitachse ist der fachliche Schritt (Bestellung, Angebot). Das Dokument ist der generierte Text dazu."],
     ["Drei Daten", "Ausstellungs-/Unterschriftsdatum = wann unterzeichnet. Wirksamkeitsdatum = ab wann der Wert gilt. Fragestichtag = «Stand welches Datum?» in der Frage."],
-    ["Klassen Z1–W–K", "Z1 ohne Datum am Referenzdatum 2026-06-15; Z2 mit explizitem Stichtag; Z3 noch nicht wirksame Version/Entwurf; W ungeklärter Rechnungs-Widerspruch; K Kontrolle."],
+    ["Klassen Z1–W–F–K", "Z1 ohne Datum am Referenzdatum 2026-06-15; Z2 mit explizitem Stichtag; Z3 noch nicht wirksame Version/Entwurf; W ungeklärter Rechnungs-Widerspruch; F ähnliches Dokument einer anderen Entität (fachlich); K Kontrolle."],
     ["Verbindlich vs. Entwurf", "Vertrag/Bestellung/Nachtrag setzen Werte. Angebot, Entwurf, CRM oder Chat sind Vorschlag oder Gerücht — nicht «gültig ab» ohne Einschränkung."],
     ["Muss / Darf / Darf-nicht", "Muss = massgeblicher Beleg für die Antwort. Darf = darf mitgelesen werden. Darf-nicht = Störer (abgelöst, Entwurf, falscher CRM-Wert)."],
     ["Ablösung", "Ein neueres Dokument ersetzt ein älteres ganz oder nur in Abschnitten. Teilablösung ≠ ganzer Vertrag ungültig. Klicke den Bezug in der Zeitachse."]
@@ -1954,7 +1956,7 @@ function renderProtocol() {
       ? "Die Prüfung ist abgeschlossen und im Protokoll festgehalten."
       : (ready
         ? "Alle Prüfschritte sind bestätigt. Du kannst die Prüfung jetzt abschliessen."
-        : "Für den Abschluss: Name speichern, drei Zeitachsen und Vorlagen bestätigen sowie zehn gezogene Fragen gegen die Texte prüfen und bestätigen."));
+        : "Für den Abschluss: Name speichern, alle Zeitachsen und Vorlagen bestätigen sowie zehn gezogene Fragen gegen die Texte prüfen und bestätigen."));
   $("#finalConfirmation").textContent = (!stale && REVIEW.final.confirmed_at)
     ? `Bestätigt von ${REVIEW.final.reviewer} am ${new Date(REVIEW.final.confirmed_at).toLocaleString("de-CH")}.`
     : "Noch nicht abgeschlossen.";

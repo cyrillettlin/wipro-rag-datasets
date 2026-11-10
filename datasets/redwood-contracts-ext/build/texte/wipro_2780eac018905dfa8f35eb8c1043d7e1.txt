@@ -1,0 +1,13 @@
+next_step:
+Quarterly check-in on pool utilisation and expansion plans.
+
+blockers:
+none
+
+timeline:
+2025-01-13: agreement RWC-MSA-2025-0102
+2025-04-22: amendment RWC-MSA-2025-0102-A1
+2025-12-15: renewal RWC-MSA-2025-0102-R1
+
+notes:
+Customer: Brindlewood Insurance. Current commercial terms as noted by the account team: Hosted API unit price per 1M tokens USD 0.92; data residency region European Union (eu-west).

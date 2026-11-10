@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9",
+  "text_sha256": "f0275a459268668734ef630e123a0b5106ce36642786146c61b1218be4f143d0",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "email_thread",
+          "subject": "wipro_db38e111d5fa568a82a0d8b238f068a9",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 296,
+              "end": 306,
+              "text": "indicative"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_version": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "expiration_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Corvina Bank",
+          "subject": "wipro_db38e111d5fa568a82a0d8b238f068a9",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 163,
+              "end": 175,
+              "text": "Corvina Bank"
+            },
+            {
+              "start": 749,
+              "end": 761,
+              "text": "Corvina Bank"
+            },
+            {
+              "start": 1185,
+              "end": 1197,
+              "text": "Corvina Bank"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Dedicated pools",
+          "subject": "wipro_db38e111d5fa568a82a0d8b238f068a9",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 178,
+              "end": 193,
+              "text": "Dedicated pools"
+            },
+            {
+              "start": 764,
+              "end": 779,
+              "text": "Dedicated pools"
+            },
+            {
+              "start": 1200,
+              "end": 1215,
+              "text": "Dedicated pools"
+            }
+          ]
+        }
+      ]
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

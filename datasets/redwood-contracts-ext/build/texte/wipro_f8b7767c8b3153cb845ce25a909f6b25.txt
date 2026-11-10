@@ -1,0 +1,34 @@
+AMENDMENT No. 1
+to the Master Services Agreement RWC-MSA-2025-0688
+
+Amendment no.: RWC-MSA-2025-0688-SLA1
+Version 1.0 – executed copy
+Date of signature: 2026-01-19
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Marigold Clinics ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-02-01 the following terms apply:
+
+| Monthly availability commitment | 99.95% (previously 99.9%) |
+| Service credit for a missed availability commitment | 15% of the monthly fee (previously 10% of the monthly fee) |
+
+1.2 This Amendment No. 1 supersedes Schedule 2 (Service Levels).
+
+1.3 The term is not affected and ends on 2027-07-31.
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2026-01-19
+
+For Marigold Clinics:
+Signe Paavola, Director of Clinical IT    signed 2026-01-19

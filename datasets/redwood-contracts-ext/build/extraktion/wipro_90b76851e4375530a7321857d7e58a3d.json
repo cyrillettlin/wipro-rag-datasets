@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_90b76851e4375530a7321857d7e58a3d",
+  "text_sha256": "4c84986f1f83d67772f817ced2110fc09bdbca0ad448f95644a9eabf45f94853",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "master_services_agreement",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 204,
+              "end": 229,
+              "text": "Master Services Agreement"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "RWC-MSA-2025-0688",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 41,
+              "end": 58,
+              "text": "RWC-MSA-2025-0688"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Version 1.0",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 59,
+              "end": 70,
+              "text": "Version 1.0"
+            }
+          ]
+        }
+      ]
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2025-08-01",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 605,
+              "end": 615,
+              "text": "2025-08-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-07-31",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 628,
+              "end": 638,
+              "text": "2027-07-31"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 127,
+              "end": 150,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 1122,
+              "end": 1145,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Marigold Clinics",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 168,
+              "end": 184,
+              "text": "Marigold Clinics"
+            },
+            {
+              "start": 1224,
+              "end": 1240,
+              "text": "Marigold Clinics"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Marigold Clinics",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 168,
+              "end": 184,
+              "text": "Marigold Clinics"
+            },
+            {
+              "start": 1224,
+              "end": 1240,
+              "text": "Marigold Clinics"
+            }
+          ],
+          "role": "customer"
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Hosted API",
+          "subject": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 333,
+              "end": 343,
+              "text": "Hosted API"
+            },
+            {
+              "start": 527,
+              "end": 537,
+              "text": "Hosted API"
+            }
+          ]
+        }
+      ]
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

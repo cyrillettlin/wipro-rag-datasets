@@ -1,0 +1,38 @@
+GPU CAPACITY RESERVATION AGREEMENT
+
+Contract no.: KLD-RSV-2025-03
+Version 1.0 – executed copy
+Date of signature: 2025-03-24
+
+between
+
+Kaldera Cloud Oy ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+The parties enter into this GPU Capacity Reservation Agreement on the following terms.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Reserved H100 SXM capacity | 96 × H100 SXM |
+| H100 SXM rate per GPU-hour | EUR 1.94 |
+| Data center site of the reserved GPUs | KLD-HEL-1 |
+| Notice period for early termination | 90 days written notice |
+
+2. TERM
+2.1 This agreement takes effect on 2025-04-01 and ends on 2027-03-31.
+
+3. GENERAL TERMS
+3.1 Reserved Capacity is single tenant and located in Supplier's data center in Helsinki, Finland.
+3.2 Fees are charged in EUR for all Reserved Capacity for every hour of the term, regardless of actual utilisation.
+3.3 Supplier targets a monthly availability of 99.5% per node. Service credits are Customer's sole remedy for unavailability.
+3.4 Either party may terminate this agreement early with 90 days written notice. Fees remain payable until the end of the notice period.
+3.5 Quantities and rates may only be changed by a written document signed by both parties.
+3.6 This agreement is governed by the laws of Finland.
+
+SIGNATURES
+
+For Kaldera Cloud Oy:
+Aino Lehtovaara, Account Executive    signed 2025-03-24
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-03-24

@@ -1,0 +1,14 @@
+INVOICE
+
+Invoice no.: ARC-INV-2026-0233
+Invoice date: 2026-01-26
+Service period: February 2026
+Contract: ARC-ELA-2025-0019
+
+Issued by: Arcfield Capital
+Bill to: Redwood Inference, Inc.
+
+| Monthly lease rate | USD 112,800 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

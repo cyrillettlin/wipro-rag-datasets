@@ -1,0 +1,34 @@
+RENEWAL ORDER
+to the Master Services Agreement RWC-MSA-2025-0102
+
+Renewal Order no.: RWC-MSA-2025-0102-R1
+Version 1.0 – executed copy
+Date of signature: 2025-12-15
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Brindlewood Insurance ("Customer")
+
+1. CHANGES
+1.1 With effect from 2026-02-01 the following terms apply:
+
+| Hosted API unit price per 1M tokens | USD 1.04 (previously USD 0.92) |
+| Monthly committed spend | USD 13,900 (previously USD 12,400) |
+
+1.2 This Renewal Order supersedes Schedule 1 (Pricing).
+
+1.3 The term is extended and now ends on 2027-01-31 (agreed on 2025-12-15).
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Master Services Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Renewal Order prevails.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-12-15
+
+For Brindlewood Insurance:
+Wren Halloway, IT Procurement Manager    signed 2025-12-15

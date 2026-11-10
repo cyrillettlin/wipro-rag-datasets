@@ -1,0 +1,14 @@
+description:
+FIN-2251 – invoice check, October 2025.
+
+Invoice CBL-INV-2025-0907 from Cobaltline Networks, Inc. does not match the contract:
+- committed bandwidth: invoice states 10 Gbps, contract value for this period is 20 Gbps (CBL-IPT-2025-0033-A1).
+- price per Mbps per month: invoice states USD 0.32 per Mbps, contract value for this period is USD 0.27 per Mbps (CBL-IPT-2025-0033-A1).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Cobaltline
+
+comments:
+2025-11-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2025-11-05 - Henrik Dahl (Finance Controller): Hold the difference until Cobaltline confirms in writing. Rafael Quintero, please follow up if there is no answer.

@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: CBL-INV-2025-0059
+Invoice date: 2025-05-03
+Service period: April 2025
+Contract: CBL-IPT-2025-0033
+
+Issued by: Cobaltline Networks, Inc.
+Bill to: Redwood Inference, Inc.
+
+| Committed bandwidth | 10 Gbps |
+| Price per Mbps per month | USD 0.32 per Mbps |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

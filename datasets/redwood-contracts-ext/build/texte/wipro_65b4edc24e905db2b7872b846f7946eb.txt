@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: RWI-2025-00311
+Invoice date: 2025-09-03
+Service period: August 2025
+Contract: RWC-MSA-2025-0614
+
+Issued by: Redwood Inference, Inc.
+Bill to: Corvina Bank
+
+| Unit price per 1M tokens of the EU-West Dedicated pool | USD 0.47 |
+| Monthly committed spend of the EU-West Dedicated pool | USD 31,200 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

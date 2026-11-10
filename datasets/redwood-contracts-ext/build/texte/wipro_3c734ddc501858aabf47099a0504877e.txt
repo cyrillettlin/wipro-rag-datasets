@@ -1,0 +1,34 @@
+MASTER SERVICES AGREEMENT
+
+Contract no.: RWC-MSA-2025-0219
+Version 1.0 – executed copy
+Date of signature: 2025-03-03
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Tessellate Media ("Customer")
+
+This Master Services Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Governing law of the MSA | the laws of the State of California |
+
+2. TERM
+2.1 This agreement takes effect on 2025-04-01 and ends on 2027-03-31.
+
+3. GENERAL TERMS
+3.1 Pricing, quantities and regions are defined exclusively in Order Forms and amendments executed under this Agreement.
+3.2 Promotional discounts apply only for the period stated in the signed document and end automatically.
+3.3 Customer data processed through the services remains Customer's property and is not used to train models.
+3.4 Invoices are issued monthly and are payable within 30 days.
+3.5 This Agreement is governed by the laws of the State of California.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-03-03
+
+For Tessellate Media:
+Jonas Ekwueme, VP Engineering    signed 2025-03-03

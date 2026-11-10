@@ -1,0 +1,36 @@
+MODEL LICENSE AGREEMENT
+
+Contract no.: ORL-LIC-2025-04
+Version 1.0 – executed copy
+Date of signature: 2025-05-08
+
+between
+
+Orrery Labs ("Licensor")
+and
+Redwood Inference, Inc. ("Licensee")
+
+This Model License Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Revenue share payable to Orrery Labs | 12% of net revenue |
+| Licensed deployment regions | United States only |
+| Licensed models | Orrery-34B and Orrery-34B-Instruct |
+
+2. TERM
+2.1 This agreement takes effect on 2025-06-01 and ends on 2027-05-31.
+
+3. GENERAL TERMS
+3.1 Licensor grants Licensee a non-exclusive licence to serve the Licensed Models through the Hosted API and Dedicated pools.
+3.2 Licensee may not fine-tune the Licensed Models for third parties without prior written consent.
+3.3 The revenue share is calculated on net revenue from the Licensed Models and invoiced monthly in arrears.
+3.4 Deployment outside the licensed regions requires a written addendum signed by both parties.
+3.5 This agreement is governed by the laws of the State of California.
+
+SIGNATURES
+
+For Orrery Labs:
+Felix Amundsen, Partnerships Lead    signed 2025-05-08
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-05-08

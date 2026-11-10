@@ -1,0 +1,14 @@
+INVOICE
+
+Invoice no.: FJH-INV-2026-0412
+Invoice date: 2026-06-03
+Service period: May 2026
+Contract: FJH-CSA-2026-0007
+
+Issued by: Fjordhall Colocation AS
+Bill to: Redwood Inference, Inc.
+
+| Power price per kW per month | NOK 1,520 per kW |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

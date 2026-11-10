@@ -21,7 +21,8 @@
     {"name": "Hannah Lindqvist", "role": "Enterprise Account Executive", "email": "hannah.lindqvist@redwoodinference.com", "slack": "hannah_ae"},
     {"name": "Yuki Tanabe", "role": "Billing Operations Lead", "email": "yuki.tanabe@redwoodinference.com", "slack": "yuki_billing"},
     {"name": "Callum Pierce", "role": "Office Manager London", "email": "callum.pierce@redwoodinference.com", "slack": "callum_ldn"},
-    {"name": "Grace Whitfield", "role": "Workplace Coordinator San Francisco", "email": "grace.whitfield@redwoodinference.com", "slack": "grace_sf"}
+    {"name": "Grace Whitfield", "role": "Workplace Coordinator San Francisco", "email": "grace.whitfield@redwoodinference.com", "slack": "grace_sf"},
+    {"name": "Ines Valdecasas", "role": "Model Partnerships Manager", "email": "ines.valdecasas@redwoodinference.com", "slack": "ines_partners"}
   ],
   "sites": [
     {"code": "ZRH", "tenant": "Redwood Inference GmbH", "address": "Limmatblick Campus, Building C, 8005 Zurich, Switzerland", "landlord": "Limmatblick Immobilien AG", "currency": "CHF"},
@@ -38,18 +39,19 @@
     {"name": "Fjordhall Colocation AS", "role": "colocation supplier", "contacts": [{"name": "Leonie Frei", "role": "Customer Success", "email": "leonie.frei@fjordhall.no"}]},
     {"name": "CleanSpan Facility Services", "role": "cleaning supplier", "contacts": []},
     {"name": "Sentinel Ridge Security", "role": "security supplier", "contacts": []},
-    {"name": "Arcfield Capital", "role": "hardware lessor", "contacts": []},
+    {"name": "Arcfield Capital", "role": "hardware lessor", "contacts": [{"name": "Ottoline Brask", "role": "Lease Portfolio Manager", "email": "ottoline.brask@arcfieldcapital.com"}]},
     {"name": "Nimbusforge Compute, Inc.", "short_name": "Nimbusforge", "role": "GPU capacity supplier", "sites": ["NFC-PHX-1 (Phoenix)", "NFC-DAL-2 (Dallas)"], "contacts": [{"name": "Imogen Castell", "role": "Strategic Account Manager", "email": "imogen.castell@nimbusforge.com"}, {"name": "Darius Vehko", "role": "Billing Specialist", "email": "billing@nimbusforge.com"}]},
-    {"name": "Kaldera Cloud Oy", "short_name": "Kaldera", "role": "GPU capacity supplier", "sites": ["KLD-HEL-1 (Helsinki)"], "contacts": [{"name": "Aino Lehtovaara", "role": "Account Executive", "email": "aino.lehtovaara@kalderacloud.fi"}]},
+    {"name": "Kaldera Cloud Oy", "short_name": "Kaldera", "role": "GPU capacity supplier", "sites": ["KLD-HEL-1 (Helsinki)"], "contacts": [{"name": "Aino Lehtovaara", "role": "Account Executive", "email": "aino.lehtovaara@kalderacloud.fi"}, {"name": "Kerttu Salmela", "role": "Billing Coordinator", "email": "laskutus@kalderacloud.fi"}]},
     {"name": "Orrery Labs", "role": "third-party model licensor", "models": ["Orrery-34B", "Orrery-34B-Instruct"], "contacts": [{"name": "Felix Amundsen", "role": "Partnerships Lead", "email": "felix@orrerylabs.ai"}]},
     {"name": "Halvorsen Freight AS", "role": "customer", "contacts": [{"name": "Henrik Solberg", "role": "Head of Procurement", "email": "h.solberg@halvorsenfreight.no"}]},
-    {"name": "Brindlewood Insurance", "role": "customer", "contacts": []},
+    {"name": "Brindlewood Insurance", "role": "customer", "contacts": [{"name": "Wren Halloway", "role": "IT Procurement Manager", "email": "wren.halloway@brindlewood-insurance.com"}]},
     {"name": "Okapi Learning", "role": "customer", "contacts": []},
-    {"name": "Corvina Bank", "role": "customer", "contacts": []},
-    {"name": "Tessellate Media", "role": "customer", "contacts": []},
-    {"name": "Marigold Clinics", "role": "customer", "contacts": []},
+    {"name": "Corvina Bank", "role": "customer", "contacts": [{"name": "Mateo Ilardi", "role": "Head of AI Platforms", "email": "mateo.ilardi@corvinabank.com"}]},
+    {"name": "Tessellate Media", "role": "customer", "contacts": [{"name": "Jonas Ekwueme", "role": "VP Engineering", "email": "jonas.ekwueme@tessellatemedia.com"}]},
+    {"name": "Marigold Clinics", "role": "customer", "contacts": [{"name": "Signe Paavola", "role": "Director of Clinical IT", "email": "signe.paavola@marigoldclinics.org"}]},
     {"name": "Saltmarsh Robotics", "role": "customer", "contacts": []},
-    {"name": "Larchmont Legal LLP", "role": "customer", "contacts": []}
+    {"name": "Larchmont Legal LLP", "role": "customer", "contacts": []},
+    {"name": "Cobaltline Networks, Inc.", "role": "IP transit supplier", "contacts": [{"name": "Ravi Thorsby", "role": "Account Manager", "email": "ravi.thorsby@cobaltline.net"}]}
   ],
   "redwood_products_allowed": ["Hosted API", "Dedicated pools", "Optimize toolkit"],
   "hardware_allowed": ["H100 SXM", "B200", "L40S"],
@@ -67,7 +69,13 @@
     "customer_msa": "RWC-MSA-<YYYY>-<NNNN>",
     "customer_order_form": "OF-<MSA number>-<NN>",
     "redwood_invoice": "RWI-<YYYY>-<NNNNN>",
-    "finance_ticket": "FIN-<NNNN>"
+    "finance_ticket": "FIN-<NNNN>",
+    "kaldera": "KLD-RSV-<YYYY>-<NN>, invoices KLD-INV-<YYYY>-<NNNN>, credit notes KLD-CN-<YYYY>-<NNNN>, termination KLD-TRM-<YYYY>-<NN>",
+    "colocation": "NGD-CSA-<YYYY>-<NNNN> (Northgate), FJH-CSA-<YYYY>-<NNNN> (Fjordhall); invoices NGD-INV / FJH-INV",
+    "equipment_lease": "ARC-ELA-<YYYY>-<NNNN>, invoices ARC-INV-<YYYY>-<NNNN>, credit notes ARC-CN-<YYYY>-<NNNN>",
+    "model_license_invoice": "ORL-INV-<YYYY>-<NNNN>",
+    "ip_transit": "CBL-IPT-<YYYY>-<NNNN>, invoices CBL-INV-<YYYY>-<NNNN>, credit notes CBL-CN-<YYYY>-<NNNN>",
+    "redwood_invoice_ranges": "RWI numbers: Halvorsen from 20, Corvina from 200, Brindlewood from 400, Tessellate from 600, Marigold from 800"
   },
   "style_rules": [
     "Write in English, like the rest of the Redwood corpus.",

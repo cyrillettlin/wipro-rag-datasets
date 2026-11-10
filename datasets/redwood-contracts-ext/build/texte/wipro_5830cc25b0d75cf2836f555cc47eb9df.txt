@@ -1,0 +1,13 @@
+next_step:
+Quarterly check-in on pool utilisation and expansion plans.
+
+blockers:
+none
+
+timeline:
+2025-06-02: agreement RWC-MSA-2025-0614
+2025-06-02: order OF-RWC-MSA-2025-0614-01
+2025-10-06: order OF-RWC-MSA-2025-0614-02
+
+notes:
+Customer: Corvina Bank. Current commercial terms as noted by the account team: unit price per 1M tokens of the EU-West Dedicated pool USD 0.44.

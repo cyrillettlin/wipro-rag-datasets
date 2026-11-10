@@ -1,0 +1,14 @@
+INVOICE
+
+Invoice no.: ORL-INV-2025-0150
+Invoice date: 2025-12-03
+Service period: November 2025
+Contract: ORL-LIC-2025-04
+
+Issued by: Orrery Labs
+Bill to: Redwood Inference, Inc.
+
+| Revenue share payable to Orrery Labs | 12% of net revenue |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

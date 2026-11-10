@@ -1,0 +1,14 @@
+INVOICE
+
+Invoice no.: RWI-2025-00911
+Invoice date: 2025-09-03
+Service period: August 2025
+Contract: RWC-MSA-2025-0688
+
+Issued by: Redwood Inference, Inc.
+Bill to: Marigold Clinics
+
+| Hosted API unit price per 1M tokens | USD 0.88 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

@@ -1,0 +1,21 @@
+# Customer Brief – Tessellate Media
+
+Last updated: 2025-11-03 by Hannah Lindqvist
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Tessellate Media |
+| Contract | RWC-MSA-2025-0219 |
+| End of the initial MSA term | 2027-03-31 |
+| Dedicated pools unit price per 1M tokens | USD 0.51 |
+| Number of Dedicated pools | 3 Dedicated pools |
+| Promotional discount on usage | 15% discount on usage |
+| Governing law of the MSA | the laws of the State of California |
+
+## Contacts
+- Owner: Hannah Lindqvist
+- Finance: Yuki Tanabe
+- Legal: Odile Marchetti

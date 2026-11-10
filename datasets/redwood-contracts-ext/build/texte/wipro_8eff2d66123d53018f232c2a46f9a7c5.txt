@@ -1,0 +1,27 @@
+Status: DRAFT – not binding – Version 0.2
+Comments by Odile Marchetti in [brackets]
+
+DRAFT AMENDMENT to the Master Services Agreement RWC-MSA-2025-0688
+
+Draft no.: RWC-MSA-2025-0688-SLA1
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Marigold Clinics ("Customer")
+
+1. Proposed with effect from 2026-02-01:
+   - monthly availability commitment: 99.99%
+   - service credit for a missed availability commitment: 25% of the monthly fee
+
+[OM: Not approved. Finance has not signed off. Do not circulate as agreed.]
+
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    (not signed)
+
+For Marigold Clinics:
+Signe Paavola, Director of Clinical IT    (not signed)

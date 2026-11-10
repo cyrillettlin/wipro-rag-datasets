@@ -1,0 +1,9 @@
+dev_sr: anyone know what happens with Redwood's Kaldera GPU reservation in Helsinki? hearing rumours
+
+pat_eng: end of the reservation term is going to be 2026-12-31, saw it in a Kaldera sales call
+
+rafa_infra: please don't quote numbers from a Kaldera sales call. the signed documents count, finance has the final numbers
+
+dev_sr: got it. also, the shared calendar is double-booking the big meeting room again
+
+rafa_infra: will check and post here later

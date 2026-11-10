@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_12fb70949b0e5379b519704c553b5116",
+  "text_sha256": "9f3180f490cbd2ddb07662f4a430a08b3e11cefdc9a095c04fe310c3abe91807",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "order_form",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "classification",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 70,
+              "end": 80,
+              "text": "Order Form"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "OF-RWC-MSA-2025-0219-02",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 86,
+              "end": 109,
+              "text": "OF-RWC-MSA-2025-0219-02"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2026-07-01",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 254,
+              "end": 264,
+              "text": "2026-07-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "not_stated",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 150,
+              "end": 173,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 716,
+              "end": 739,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Tessellate Media",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 191,
+              "end": 207,
+              "text": "Tessellate Media"
+            },
+            {
+              "start": 818,
+              "end": 834,
+              "text": "Tessellate Media"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Tessellate Media",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 191,
+              "end": 207,
+              "text": "Tessellate Media"
+            },
+            {
+              "start": 818,
+              "end": 834,
+              "text": "Tessellate Media"
+            }
+          ],
+          "role": "customer"
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Dedicated pools",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 295,
+              "end": 310,
+              "text": "Dedicated pools"
+            },
+            {
+              "start": 383,
+              "end": 398,
+              "text": "Dedicated pools"
+            },
+            {
+              "start": 403,
+              "end": 418,
+              "text": "Dedicated pools"
+            },
+            {
+              "start": 433,
+              "end": 448,
+              "text": "Dedicated pools"
+            }
+          ]
+        }
+      ]
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "supersedes Order Form OF-RWC-MSA-2025-0219-01 in its entirety",
+          "subject": "wipro_12fb70949b0e5379b519704c553b5116",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 473,
+              "end": 534,
+              "text": "supersedes Order Form OF-RWC-MSA-2025-0219-01 in its entirety"
+            }
+          ],
+          "target": "Order Form OF-RWC-MSA-2025-0219-01 in its entirety",
+          "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+        }
+      ]
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

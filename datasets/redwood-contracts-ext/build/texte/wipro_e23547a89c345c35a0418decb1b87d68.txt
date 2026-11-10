@@ -1,0 +1,39 @@
+COLOCATION SERVICES AGREEMENT
+
+Contract no.: NGD-CSA-2024-0215
+Version 1.0 – executed copy
+Date of signature: 2024-09-16
+
+between
+
+Northgate Data Centers ("Supplier")
+and
+Redwood Inference, Inc. ("Customer")
+
+The parties enter into this Colocation Services Agreement on the following terms.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Number of contracted racks | 12 racks |
+| Committed power | 360 kW |
+| Power price per kW per month | USD 168 per kW |
+| Colocation site | NGD-PDX-2 |
+| Number of included cross-connects | 4 included cross-connects |
+
+2. TERM
+2.1 This agreement takes effect on 2024-10-01 and ends on 2027-09-30.
+
+3. GENERAL TERMS
+3.1 Supplier provides space, power, cooling and physical security for Customer-owned or Customer-leased equipment.
+3.2 Power is billed on the committed power, regardless of actual draw.
+3.3 Supplier may pass through documented increases of its power costs with at least 30 days written notice (clause 5).
+3.4 Supplier targets 99.99% power availability per rack. Service credits are Customer's sole remedy.
+3.5 Racks and committed power may only be changed by a written document signed by both parties.
+3.6 This agreement is governed by the laws of the State of Oregon.
+
+SIGNATURES
+
+For Northgate Data Centers:
+Sabine Roth, Account Director    signed 2024-09-16
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2024-09-16

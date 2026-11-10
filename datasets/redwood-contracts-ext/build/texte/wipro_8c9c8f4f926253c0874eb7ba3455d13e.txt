@@ -1,0 +1,13 @@
+description:
+FIN-2279 – invoice check, January 2026.
+
+Invoice NGD-INV-2026-0318 from Northgate Data Centers does not match the contract:
+- power price per kW per month: invoice states USD 176 per kW, contract value for this period is USD 184 per kW (NGD-PRC-2025-0061).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Northgate
+
+comments:
+2026-02-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2026-02-05 - Henrik Dahl (Finance Controller): Hold the difference until Northgate confirms in writing. Rafael Quintero, please follow up if there is no answer.

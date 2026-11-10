@@ -1,0 +1,16 @@
+INVOICE
+
+Invoice no.: RWI-2025-00737
+Invoice date: 2025-11-03
+Service period: October 2025
+Contract: RWC-MSA-2025-0219
+
+Issued by: Redwood Inference, Inc.
+Bill to: Tessellate Media
+
+| Number of Dedicated pools | 3 Dedicated pools |
+| Dedicated pools unit price per 1M tokens | USD 0.51 |
+| Promotional discount on usage | 15% discount on usage |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

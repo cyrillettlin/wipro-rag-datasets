@@ -115,7 +115,7 @@ belegt sind (höchstens drei). Antwortliterale stehen unter
 Das Prüfprotokoll beginnt mit **So prüfst du**, danach fünf nummerierte Schritte:
 
 1. **Prüfende Person** – Namen eintragen und speichern.
-2. **Zeitachsen** – jedes der drei Geschäftsszenarien lesen (Sprunglinks im Protokoll oder
+2. **Zeitachsen** – jedes Geschäftsszenario (13 Familien) lesen (Sprunglinks im Protokoll oder
    Tab *Geschäftsszenarien & Zeitachsen*). Status `Bestätigt`, `Offen` oder `Befund` setzen;
    bei Unsicherheit offen lassen oder Befund speichern.
 3. **Vorlagen & Fragenlogik** – Vorlagen und Fragenlogik prüfen (lokale Hilfe im Schritt);

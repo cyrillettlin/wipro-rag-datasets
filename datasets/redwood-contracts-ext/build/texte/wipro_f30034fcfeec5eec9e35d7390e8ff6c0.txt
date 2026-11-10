@@ -1,0 +1,15 @@
+INVOICE
+
+Invoice no.: ARC-INV-2025-0020
+Invoice date: 2025-12-26
+Service period: January 2026
+Contract: ARC-ELA-2025-0019
+
+Issued by: Arcfield Capital
+Bill to: Redwood Inference, Inc.
+
+| Leased GPU servers | 24 × B200 servers |
+| Monthly lease rate | USD 109,440 |
+
+Payment terms: 30 days net.
+Please quote the invoice number with your payment.

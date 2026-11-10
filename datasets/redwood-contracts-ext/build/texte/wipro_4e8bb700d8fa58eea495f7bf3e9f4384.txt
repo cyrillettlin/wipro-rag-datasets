@@ -1,0 +1,20 @@
+# Network – IP Transit Providers
+
+Last updated: 2026-01-12 by Rafael Quintero
+
+Quick reference. This page is a summary; the signed documents are authoritative.
+
+## Overview
+| Item | Value |
+|---|---|
+| Counterparty | Cobaltline Networks, Inc. |
+| Contract | CBL-IPT-2025-0033 |
+| End of the transit term | 2027-01-31 |
+| Committed bandwidth | 20 Gbps |
+| Price per Mbps per month | USD 0.27 per Mbps |
+| Network handoff location | NGD-PDX-2 meet-me room |
+
+## Contacts
+- Owner: Rafael Quintero
+- Finance: Henrik Dahl
+- Legal: Odile Marchetti

@@ -1,0 +1,37 @@
+MASTER SERVICES AGREEMENT
+
+Contract no.: RWC-MSA-2025-0688
+Version 1.0 – executed copy
+Date of signature: 2025-07-07
+
+between
+
+Redwood Inference, Inc. ("Provider")
+and
+Marigold Clinics ("Customer")
+
+This Master Services Agreement sets out the terms on which the parties work together.
+
+1. SUBJECT AND COMMERCIAL TERMS (Schedule A)
+| Hosted API unit price per 1M tokens | USD 0.88 |
+| Monthly availability commitment | 99.9% |
+| Service credit for a missed availability commitment | 10% of the monthly fee |
+| Covered service | Hosted API (dedicated endpoint) |
+
+2. TERM
+2.1 This agreement takes effect on 2025-08-01 and ends on 2027-07-31.
+
+3. GENERAL TERMS
+3.1 Service levels, measurement and service credits are defined in Schedule 2 (Service Levels).
+3.2 Availability is measured per calendar month, excluding scheduled maintenance announced five business days in advance.
+3.3 Service credits are Customer's sole remedy for missed service levels and are deducted from the next invoice.
+3.4 Customer data is not used to train models.
+3.5 This Agreement is governed by the laws of the State of Colorado.
+
+SIGNATURES
+
+For Redwood Inference, Inc.:
+Odile Marchetti, Senior Legal Counsel (Commercial)    signed 2025-07-07
+
+For Marigold Clinics:
+Signe Paavola, Director of Clinical IT    signed 2025-07-07

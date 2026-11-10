@@ -1,0 +1,34 @@
+AMENDMENT No. 1
+to the Equipment Lease Agreement ARC-ELA-2025-0019
+
+Amendment no.: ARC-ELA-2025-0019-A1
+Version 1.0 – executed copy
+Date of signature: 2025-11-24
+
+between
+
+Arcfield Capital ("Lessor")
+and
+Redwood Inference, Inc. ("Lessee")
+
+1. CHANGES
+1.1 With effect from 2026-01-01 the following terms apply:
+
+| Leased GPU servers | 24 × B200 servers (previously 48 × L40S servers) |
+| Monthly lease rate | USD 109,440 (previously USD 61,920) |
+
+1.2 This Amendment No. 1 supersedes Equipment Schedule 1.
+
+1.3 The term is extended and now ends on 2029-01-31 (agreed on 2025-11-24).
+
+2. OTHER PROVISIONS
+2.1 All provisions of the Equipment Lease Agreement not expressly changed remain in force.
+2.2 In case of conflict, this Amendment No. 1 prevails.
+
+SIGNATURES
+
+For Arcfield Capital:
+Ottoline Brask, Lease Portfolio Manager    signed 2025-11-24
+
+For Redwood Inference, Inc.:
+Rafael Quintero, Infrastructure Capacity Lead (colocation & power)    signed 2025-11-24

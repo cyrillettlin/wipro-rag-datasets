@@ -1,0 +1,163 @@
+{
+  "family": "FAM-GPU-KLD",
+  "domain": "gpu_capacity_reservation",
+  "subject": "Redwood's Kaldera GPU reservation in Helsinki",
+  "reference_date": "2026-06-15",
+  "contract_title": "GPU Capacity Reservation Agreement",
+  "contract_type": "capacity_reservation_agreement",
+  "tz": "+0200",
+  "parties": [
+    {
+      "role": "Supplier",
+      "name": "Kaldera Cloud Oy",
+      "short": "Kaldera",
+      "signatory": "Aino Lehtovaara"
+    },
+    {
+      "role": "Customer",
+      "name": "Redwood Inference, Inc.",
+      "short": "Redwood",
+      "signatory": "Rafael Quintero",
+      "customer": true
+    }
+  ],
+  "people": {
+    "owner": "Rafael Quintero",
+    "finance": "Henrik Dahl",
+    "ap": "Tobias Keller",
+    "legal": "Odile Marchetti",
+    "counterparty": "Aino Lehtovaara",
+    "counterparty_billing": "Kerttu Salmela"
+  },
+  "attributes": {
+    "h100_qty": {
+      "label": "reserved H100 SXM capacity",
+      "noun": "H100 SXM GPUs"
+    },
+    "h100_rate": {
+      "label": "H100 SXM rate per GPU-hour",
+      "noun": "H100 rate"
+    },
+    "term_end": {
+      "label": "end of the reservation term",
+      "noun": "term end"
+    }
+  },
+  "static": {
+    "site": {
+      "label": "data center site of the reserved GPUs",
+      "value": "KLD-HEL-1"
+    },
+    "notice": {
+      "label": "notice period for early termination",
+      "value": "90 days written notice"
+    }
+  },
+  "clauses": [
+    "Reserved Capacity is single tenant and located in Supplier's data center in Helsinki, Finland.",
+    "Fees are charged in EUR for all Reserved Capacity for every hour of the term, regardless of actual utilisation.",
+    "Supplier targets a monthly availability of 99.5% per node. Service credits are Customer's sole remedy for unavailability.",
+    "Either party may terminate this agreement early with 90 days written notice. Fees remain payable until the end of the notice period.",
+    "Quantities and rates may only be changed by a written document signed by both parties.",
+    "This agreement is governed by the laws of Finland."
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "kind": "agreement",
+      "date": "2025-03-24",
+      "doc_id": "KLD-RSV-2025-03",
+      "version": "1.0",
+      "effective": "2025-04-01",
+      "set": {
+        "h100_qty": "96 × H100 SXM",
+        "h100_rate": "EUR 1.94",
+        "term_end": "2027-03-31"
+      }
+    },
+    {
+      "id": "E02",
+      "kind": "amendment",
+      "date": "2025-08-18",
+      "doc_id": "KLD-RSV-2025-03-A1",
+      "number": 1,
+      "effective": "2025-09-01",
+      "supersedes": "E01",
+      "section": "Annex 1 (Reserved Capacity and Rates)",
+      "set": {
+        "h100_qty": "160 × H100 SXM",
+        "h100_rate": "EUR 1.89"
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "wiki",
+      "date": "2025-10-06",
+      "title": "GPU Capacity – Kaldera Helsinki"
+    },
+    {
+      "id": "E04",
+      "kind": "invoice",
+      "date": "2025-12-03",
+      "doc_id": "KLD-INV-2025-1187",
+      "period": "2025-11",
+      "billed": {
+        "h100_rate": "EUR 1.94"
+      }
+    },
+    {
+      "id": "E05",
+      "kind": "ticket",
+      "date": "2025-12-05",
+      "doc_id": "FIN-2264",
+      "invoice": "E04"
+    },
+    {
+      "id": "E06",
+      "kind": "correction",
+      "date": "2025-12-16",
+      "doc_id": "KLD-CN-2025-0094",
+      "invoice": "E04",
+      "label": "credit note"
+    },
+    {
+      "id": "E07",
+      "kind": "notice",
+      "date": "2026-01-28",
+      "channel": "letter",
+      "place": "Helsinki",
+      "doc_id": "KLD-TRM-2026-01",
+      "effective": "2026-01-28",
+      "supersedes": "E01",
+      "reason": "clause 7 (early termination with 90 days written notice) and the planned closure of the H100 SXM pool at KLD-HEL-1",
+      "set": {
+        "term_end": "2026-04-30"
+      }
+    },
+    {
+      "id": "E08",
+      "kind": "chat",
+      "date": "2026-02-10",
+      "channel": "capacity-planning",
+      "source": "a Kaldera sales call",
+      "mentions": {
+        "term_end": "2026-12-31"
+      }
+    }
+  ],
+  "monthly_invoices": {
+    "issuer": "Supplier",
+    "prefix": "KLD-INV",
+    "from": "2025-04",
+    "to": "2026-04",
+    "in_advance": false,
+    "lines": [
+      "h100_qty",
+      "h100_rate"
+    ],
+    "skip": [
+      "2025-11"
+    ],
+    "digits": 4
+  }
+}

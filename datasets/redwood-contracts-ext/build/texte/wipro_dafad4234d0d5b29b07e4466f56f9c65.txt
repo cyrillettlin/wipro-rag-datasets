@@ -1,0 +1,13 @@
+description:
+FIN-2283 – invoice check, January 2026.
+
+Invoice ORL-INV-2026-0141 from Orrery Labs does not match the contract:
+- revenue share payable to Orrery Labs: invoice states 12% of net revenue, contract value for this period is 9% of net revenue (ORL-LIC-2025-04-A1).
+
+It is unclear whether the invoice or our records are wrong. No difference is paid until clarified.
+
+status: Waiting for Orrery
+
+comments:
+2026-02-04 - Tobias Keller (Accounts Payable Specialist): Created ticket, attached invoice and contract.
+2026-02-05 - Henrik Dahl (Finance Controller): Hold the difference until Orrery confirms in writing. Ines Valdecasas, please follow up if there is no answer.
