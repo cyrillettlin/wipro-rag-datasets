@@ -106,8 +106,9 @@ Geprüft werden die Regeln, nicht jedes einzelne Ergebnis:
 
 Das Ergebnis mit Datum und Person in einem Protokoll festhalten. Die lokale Prüfoberfläche
 speichert dafür `review/protocol.json` mit Entscheiden zu allen Zeitachsen, Vorlagen
-und zehn zufällig gezogenen Fragen. Die Prüfung vom 2026-11-07 ([reviews/2026-11-07](reviews/2026-11-07/README.md))
-gilt für v0.3.0; v0.4.0 braucht eine neue Prüfrunde für die zehn neuen Familien und die neuen Vorlagenteile. Einzelne Dokumente werden nicht annotiert.
+und zehn zufällig gezogenen Fragen. Die Prüfung vom 2026-11-10 ([reviews/2026-11-10](reviews/2026-11-10/README.md))
+gilt für v0.4.0 (13 Familien, Vorlagen und Fragenlogik bestätigt, 17 Fragen einschliesslich Stichprobe, keine Befunde);
+die Prüfung vom 2026-11-07 ([reviews/2026-11-07](reviews/2026-11-07/README.md)) für v0.3.0. Einzelne Dokumente werden nicht annotiert.
 
 Für diese Prüfschritte gibt es eine lokale, visuelle Prüfoberfläche (nur Python-Stdlib,
 keine zusätzlichen Abhängigkeiten):

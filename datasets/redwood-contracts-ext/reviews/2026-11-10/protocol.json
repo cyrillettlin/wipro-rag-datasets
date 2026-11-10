@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "build_sha256": {
+    "corpus.jsonl": "451ac736079bcd47c3cdb988a8145ba3c993be990e8b2170da5252babab10476",
+    "questions.jsonl": "8c8431a737f1d4c918829d9445af736264e5f5a1a53be4fc6a456ea927120a3f"
+  },
+  "reviewer": "Cyrill Ettlin",
+  "families": {
+    "FAM-COL-FJH": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T13:48:00.100Z"
+    },
+    "FAM-COL-PDX": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T13:51:55.631Z"
+    },
+    "FAM-CUS-BRIN": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T13:54:34.737Z"
+    },
+    "FAM-CUS-CORV": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T13:56:22.528Z"
+    },
+    "FAM-CUS-HALV": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T13:58:04.577Z"
+    },
+    "FAM-CUS-TESS": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:00:21.009Z"
+    },
+    "FAM-GPU-ARC": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:02:04.695Z"
+    },
+    "FAM-GPU-KLD": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:04:42.337Z"
+    },
+    "FAM-GPU-NFC": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:06:00.835Z"
+    },
+    "FAM-LSE-ZRH": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:06:23.619Z"
+    },
+    "FAM-MDL-ORR": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:08:03.135Z"
+    },
+    "FAM-SLA-MARI": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:09:17.303Z"
+    },
+    "FAM-VEN-NET": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:11:18.257Z"
+    }
+  },
+  "templates": {
+    "status": "approved",
+    "note": "",
+    "updated_at": "2026-11-10T14:39:04.688Z"
+  },
+  "sample_ids": [
+    "F-GPU-NFC-03",
+    "Z2-SLA-MARI-03",
+    "F-CUS-CORV-03",
+    "Z1-GPU-ARC-01",
+    "K-SLA-MARI-02",
+    "Z2-CUS-TESS-11",
+    "F-CUS-CORV-04",
+    "W-VEN-NET-02",
+    "Z3-CUS-CORV-01",
+    "Z2-GPU-NFC-17"
+  ],
+  "questions": {
+    "F-GPU-NFC-02": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:15:17.094Z"
+    },
+    "F-COL-PDX-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:17:00.620Z"
+    },
+    "F-CUS-CORV-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:18:39.739Z"
+    },
+    "Z2-COL-FJH-10": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:19:52.830Z"
+    },
+    "Z1-COL-FJH-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:21:25.320Z"
+    },
+    "K-CUS-CORV-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:22:54.090Z"
+    },
+    "Z1-CUS-TESS-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:26:56.115Z"
+    },
+    "F-GPU-NFC-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:31:02.591Z"
+    },
+    "Z2-SLA-MARI-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:32:06.847Z"
+    },
+    "F-CUS-CORV-03": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:33:19.963Z"
+    },
+    "Z1-GPU-ARC-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:33:45.822Z"
+    },
+    "K-SLA-MARI-02": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:34:11.766Z"
+    },
+    "Z2-CUS-TESS-11": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:34:41.868Z"
+    },
+    "F-CUS-CORV-04": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:35:35.385Z"
+    },
+    "W-VEN-NET-02": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:36:36.874Z"
+    },
+    "Z3-CUS-CORV-01": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:37:01.573Z"
+    },
+    "Z2-GPU-NFC-17": {
+      "status": "approved",
+      "note": "",
+      "updated_at": "2026-11-10T14:38:48.729Z"
+    }
+  },
+  "final": {
+    "reviewer": "Cyrill Ettlin",
+    "confirmed_at": "2026-11-10T14:39:14.827Z"
+  },
+  "updated_at": "2026-11-10T14:39:14+00:00"
+}
