@@ -1,0 +1,9 @@
+# Always LF in the working tree, also on Windows with core.autocrlf=true.
+# The build is byte-exact: SHA-256 in manifest.json and the review protocol, and the
+# character offsets in build/extraktion/ refer to texts with LF line endings.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.gz binary
