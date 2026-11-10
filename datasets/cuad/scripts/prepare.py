@@ -8,7 +8,9 @@ below (download: see ../README.md). The file hash is checked before anything is 
 Output in <out-dir> (not part of the repository, CC BY 4.0):
     corpus.jsonl            doc_id, text, title, source_uri, source_metadata (WIPRO export format)
     texte/<doc_id>.txt      contract text, byte-exact as in CUAD (offsets refer to it)
-    extraktion/<doc_id>.json  schema 1.0.0; five fields from CUAD, all others "unreviewed"
+    extraktion/<doc_id>.json  schema 1.0.0; three fields from CUAD (E25), all others "unreviewed"
+
+Only the fixed selection of 10 development and 50 test contracts is written (E25).
     manifest.json           source revision and hash, counts per field and split, output hashes
 
 Python standard library only. Deterministic: same input gives byte-identical output.
@@ -27,7 +29,7 @@ REVISION = "a3c393f5d103fd0c516374e4fdff676c8176dcb1"
 SOURCE_PATH = "CUAD_v1/CUAD_v1.json"
 SOURCE_SHA256 = "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae"
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, f"https://huggingface.co/datasets/{REPO}")
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 # Must match the field list of annotation schema 1.0.0 (wipro-polyrag: src/wipro/schemas/extraction-v1.json).
 ALL_FIELDS = [
@@ -41,17 +43,19 @@ ALL_FIELDS = [
     "last_modified_date", "referenced_record_identifier",
 ]
 
-# CUAD category -> schema field. Only these five are converted.
+# CUAD category -> schema field (E25). Document Name and Agreement Date are deliberately not mapped:
+# a contract name is not a document type, and an agreement date is not a publication date.
 MAPPING = {
-    "Document Name": "contract_name",
     "Parties": "organization_name",
-    "Agreement Date": "issue_date",
     "Effective Date": "effective_date",
     "Expiration Date": "expiration_date",
 }
 
-# Share of contracts in the development split (prompt and threshold tuning); the rest is test.
-DEV_PERCENT = 20
+# Fixed selection (E25): the contracts with the smallest SHA-256 of SELECTION_DOMAIN + title.
+# The first DEV_COUNT are development (prompt and threshold tuning), the next TEST_COUNT are test.
+SELECTION_DOMAIN = b"wipro-cuad-e25-v1\0"
+DEV_COUNT = 10
+TEST_COUNT = 50
 
 
 def sha256_file(path: Path) -> str:
@@ -62,19 +66,20 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def split_for(title: str) -> str:
-    bucket = int(hashlib.blake2b(title.encode("utf-8"), digest_size=8).hexdigest(), 16) % 100
-    return "development" if bucket < DEV_PERCENT else "test"
+def select(titles: list[str]) -> dict[str, str]:
+    """title -> split for the selected contracts; ties broken by title."""
+    ranked = sorted(titles, key=lambda t: (hashlib.sha256(SELECTION_DOMAIN + t.encode("utf-8")).hexdigest(), t))
+    chosen = ranked[:DEV_COUNT + TEST_COUNT]
+    return {t: "development" if i < DEV_COUNT else "test" for i, t in enumerate(chosen)}
 
 
-def convert(contract: dict) -> tuple[dict, str, dict]:
+def convert(contract: dict, split: str) -> tuple[dict, str, dict]:
     title = contract["title"]
     para = contract["paragraphs"]
     if len(para) != 1:
         raise ValueError(f"{title}: expected one paragraph, got {len(para)}")
     text = para[0]["context"]
     doc_id = "cuad_" + uuid.uuid5(NAMESPACE, title).hex
-    split = split_for(title)
 
     fields = {f: {"review_status": "unreviewed", "values": []} for f in ALL_FIELDS}
     for qa in para[0]["qas"]:
@@ -129,9 +134,16 @@ def main() -> None:
         sys.exit(f"{args.source}: SHA-256 {digest} does not match the pinned revision ({SOURCE_SHA256})")
     data = json.loads(args.source.read_text(encoding="utf-8"))["data"]
 
+    titles = [c["title"] for c in data]
+    if len(set(titles)) != len(titles):
+        sys.exit("CUAD titles are not unique")
+    split_of = select(titles)
+
     rows, extr, texts = [], {}, {}
     for contract in data:
-        row, text, ann = convert(contract)
+        if contract["title"] not in split_of:
+            continue
+        row, text, ann = convert(contract, split_of[contract["title"]])
         if row["doc_id"] in extr:
             raise ValueError(f"duplicate doc_id for {row['title']}")
         rows.append(row)
@@ -139,6 +151,9 @@ def main() -> None:
         texts[row["doc_id"]] = text
     rows.sort(key=lambda r: r["doc_id"])
 
+    for sub in ("texte", "extraktion"):  # remove files of an earlier run
+        for old in (args.out / sub).glob("*"):
+            old.unlink()
     write(args.out / "corpus.jsonl", "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
     for did, text in texts.items():
         # texts are written byte-exact: newline="" keeps CUAD's own line endings
@@ -160,7 +175,11 @@ def main() -> None:
         "dataset": "cuad", "version": VERSION,
         "source": {"repo": REPO, "revision": REVISION, "path": SOURCE_PATH, "sha256": SOURCE_SHA256},
         "license": "CC BY 4.0", "schema_version": "1.0.0", "mapping": MAPPING,
-        "split_rule": f"blake2b-64(title) mod 100 < {DEV_PERCENT} -> development",
+        "selection": {"method": "lowest-sha256", "domain": SELECTION_DOMAIN.decode("utf-8").rstrip("\0") + "\\0",
+                      "tie_breaker": "title lexicographic", "source_contracts": len(titles),
+                      "development": DEV_COUNT, "test": TEST_COUNT,
+                      "contracts": [{"doc_id": r["doc_id"], "title": r["title"],
+                                     "split": r["source_metadata"]["split"]} for r in rows]},
         "documents": len(rows), "counts": counts,
         "output_sha256": {"corpus.jsonl": sha256_file(args.out / "corpus.jsonl")},
     }
