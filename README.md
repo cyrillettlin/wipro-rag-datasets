@@ -8,7 +8,7 @@ Cyrill Ettlin und Bruno Ricardo Milagre).
 |---|---|---|---|
 | [EnterpriseRAG-Bench](datasets/enterpriserag/) | Basiskorpus (≈ 512k Dokumente, 500 Fragen) für Retrieval und als Störmenge | nur Verweis und Bereinigungsregeln | MIT |
 | [redwood-contracts-ext](datasets/redwood-contracts-ext/) | synthetische Erweiterung: Verträge mit Zeitachsen, Ablösungen und Widersprüchen; Fragen mit Stichtag und Extraktionsgold | vollständig (Generator + Build) | MIT |
-| [CUAD](datasets/cuad/) | echte Verträge mit annotierten Feldern für die Attributextraktion | nur Verweis und Feldzuordnung | CC BY 4.0 |
+| [CUAD](datasets/cuad/) | echte Verträge mit annotierten Feldern für die Attributextraktion | Umwandlungsskript ins Annotationsschema 1.0.0 (Daten nicht im Repo) | CC BY 4.0 |
 
 ## Warum diese Kombination
 

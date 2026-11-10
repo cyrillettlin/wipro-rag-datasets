@@ -1,0 +1,8 @@
+{
+  "decision": "E23/E32, extended for v0.4.0 on 2026-11-10",
+  "rule": "Families listed under development are used to tune prompts, labels and thresholds; all other families are test. Questions and extraction gold inherit the split of their family.",
+  "development": [
+    "FAM-GPU-NFC",
+    "FAM-GPU-KLD"
+  ]
+}

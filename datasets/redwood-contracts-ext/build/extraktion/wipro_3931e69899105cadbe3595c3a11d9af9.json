@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "doc_id": "wipro_3931e69899105cadbe3595c3a11d9af9",
   "text_sha256": "d83d6f50dd835053b134f5756c40cbb3b79f114142ae8a72865ec283e5192c68",
-  "split": "test",
+  "split": "development",
   "gold_origin": "deterministic_template",
   "fields": {
     "document_title": {
