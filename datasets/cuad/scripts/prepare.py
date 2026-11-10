@@ -181,6 +181,10 @@ def main() -> None:
                       "contracts": [{"doc_id": r["doc_id"], "title": r["title"],
                                      "split": r["source_metadata"]["split"]} for r in rows]},
         "documents": len(rows), "counts": counts,
+        "evaluation": {"decision": "E34 (2026-11-10)", "granularity": "span",
+                       "normalized_values": False,
+                       "hit": "at least 50% of the predicted characters inside a gold span of the same field",
+                       "organization_name_name_match": "NFKC, collapsed whitespace, lowercase; recall per distinct name"},
         "output_sha256": {"corpus.jsonl": sha256_file(args.out / "corpus.jsonl")},
     }
     write(args.out / "manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
