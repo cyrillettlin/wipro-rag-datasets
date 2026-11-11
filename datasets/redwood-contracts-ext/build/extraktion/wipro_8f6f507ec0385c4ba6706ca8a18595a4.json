@@ -109,8 +109,23 @@
       "values": []
     },
     "customer_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Brindlewood Insurance",
+          "subject": "wipro_8f6f507ec0385c4ba6706ca8a18595a4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 160,
+              "end": 181,
+              "text": "Brindlewood Insurance"
+            }
+          ],
+          "role": "customer"
+        }
+      ]
     },
     "supplier_name": {
       "review_status": "unreviewed",

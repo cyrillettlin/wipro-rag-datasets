@@ -117,8 +117,22 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "B200",
+          "subject": "wipro_2a6a13bc98c756ef8a973729c5cdb5dd",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 209,
+              "end": 213,
+              "text": "B200"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

@@ -92,24 +92,6 @@
       "review_status": "present",
       "values": [
         {
-          "raw_value": "Redwood Inference, Inc.",
-          "subject": "wipro_428868489d775ece9d21c481aaa7947a",
-          "origin": "text",
-          "assertion_status": "stated",
-          "evidence": [
-            {
-              "start": 189,
-              "end": 212,
-              "text": "Redwood Inference, Inc."
-            },
-            {
-              "start": 800,
-              "end": 823,
-              "text": "Redwood Inference, Inc."
-            }
-          ]
-        },
-        {
           "raw_value": "Fjordhall Colocation AS",
           "subject": "wipro_428868489d775ece9d21c481aaa7947a",
           "origin": "text",
@@ -124,6 +106,24 @@
               "start": 719,
               "end": 742,
               "text": "Fjordhall Colocation AS"
+            }
+          ]
+        },
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_428868489d775ece9d21c481aaa7947a",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 189,
+              "end": 212,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 800,
+              "end": 823,
+              "text": "Redwood Inference, Inc."
             }
           ]
         }

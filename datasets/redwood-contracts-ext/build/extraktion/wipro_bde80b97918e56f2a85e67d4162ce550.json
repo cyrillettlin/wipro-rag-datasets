@@ -109,16 +109,55 @@
       "values": []
     },
     "customer_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_bde80b97918e56f2a85e67d4162ce550",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 167,
+              "end": 190,
+              "text": "Redwood Inference, Inc."
+            }
+          ],
+          "role": "customer"
+        }
+      ]
     },
     "supplier_name": {
       "review_status": "unreviewed",
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "H100 SXM",
+          "subject": "wipro_bde80b97918e56f2a85e67d4162ce550",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 203,
+              "end": 211,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 229,
+              "end": 237,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 242,
+              "end": 250,
+              "text": "H100 SXM"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

@@ -90,8 +90,55 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "H100 SXM",
+          "subject": "wipro_215cc484ff8850bbac4bb5e6f0afdabb",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 340,
+              "end": 348,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 366,
+              "end": 374,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 379,
+              "end": 387,
+              "text": "H100 SXM"
+            }
+          ]
+        },
+        {
+          "raw_value": "B200",
+          "subject": "wipro_215cc484ff8850bbac4bb5e6f0afdabb",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 430,
+              "end": 434,
+              "text": "B200"
+            },
+            {
+              "start": 452,
+              "end": 456,
+              "text": "B200"
+            },
+            {
+              "start": 461,
+              "end": 465,
+              "text": "B200"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

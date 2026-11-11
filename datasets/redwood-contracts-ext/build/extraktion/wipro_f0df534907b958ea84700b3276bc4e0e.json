@@ -109,16 +109,78 @@
       "values": []
     },
     "customer_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_f0df534907b958ea84700b3276bc4e0e",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 171,
+              "end": 194,
+              "text": "Redwood Inference, Inc."
+            }
+          ],
+          "role": "customer"
+        }
+      ]
     },
     "supplier_name": {
       "review_status": "unreviewed",
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "H100 SXM",
+          "subject": "wipro_f0df534907b958ea84700b3276bc4e0e",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 207,
+              "end": 215,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 233,
+              "end": 241,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 246,
+              "end": 254,
+              "text": "H100 SXM"
+            }
+          ]
+        },
+        {
+          "raw_value": "B200",
+          "subject": "wipro_f0df534907b958ea84700b3276bc4e0e",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 297,
+              "end": 301,
+              "text": "B200"
+            },
+            {
+              "start": 319,
+              "end": 323,
+              "text": "B200"
+            },
+            {
+              "start": 328,
+              "end": 332,
+              "text": "B200"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

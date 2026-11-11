@@ -162,8 +162,32 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "B200",
+          "subject": "wipro_b054be8b1e535d408c22b41dfe66687a",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 316,
+              "end": 320,
+              "text": "B200"
+            },
+            {
+              "start": 338,
+              "end": 342,
+              "text": "B200"
+            },
+            {
+              "start": 347,
+              "end": 351,
+              "text": "B200"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",
