@@ -109,8 +109,23 @@
       "values": []
     },
     "customer_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_8a25702ea6975d9791f18dc0e1a4e5ba",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 163,
+              "end": 186,
+              "text": "Redwood Inference, Inc."
+            }
+          ],
+          "role": "customer"
+        }
+      ]
     },
     "supplier_name": {
       "review_status": "unreviewed",

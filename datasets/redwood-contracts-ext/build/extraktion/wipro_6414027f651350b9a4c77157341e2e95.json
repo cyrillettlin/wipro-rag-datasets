@@ -109,8 +109,23 @@
       "values": []
     },
     "customer_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Tessellate Media",
+          "subject": "wipro_6414027f651350b9a4c77157341e2e95",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 166,
+              "end": 182,
+              "text": "Tessellate Media"
+            }
+          ],
+          "role": "customer"
+        }
+      ]
     },
     "supplier_name": {
       "review_status": "unreviewed",

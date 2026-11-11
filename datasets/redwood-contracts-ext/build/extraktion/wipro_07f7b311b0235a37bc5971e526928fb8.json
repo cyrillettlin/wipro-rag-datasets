@@ -122,8 +122,22 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "H100 SXM",
+          "subject": "wipro_07f7b311b0235a37bc5971e526928fb8",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 143,
+              "end": 151,
+              "text": "H100 SXM"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

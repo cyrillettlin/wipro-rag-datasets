@@ -117,8 +117,22 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "L40S",
+          "subject": "wipro_04ece5164bb150628bd812d62c038337",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 213,
+              "end": 217,
+              "text": "L40S"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

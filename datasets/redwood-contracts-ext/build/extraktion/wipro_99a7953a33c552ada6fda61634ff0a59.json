@@ -205,6 +205,29 @@
               "text": "Dedicated pools"
             }
           ]
+        },
+        {
+          "raw_value": "H100 SXM",
+          "subject": "wipro_99a7953a33c552ada6fda61634ff0a59",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 369,
+              "end": 377,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 395,
+              "end": 403,
+              "text": "H100 SXM"
+            },
+            {
+              "start": 408,
+              "end": 416,
+              "text": "H100 SXM"
+            }
+          ]
         }
       ]
     },

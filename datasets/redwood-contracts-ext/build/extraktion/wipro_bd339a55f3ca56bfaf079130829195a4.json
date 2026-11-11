@@ -171,8 +171,35 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "B200",
+          "subject": "wipro_bd339a55f3ca56bfaf079130829195a4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 339,
+              "end": 343,
+              "text": "B200"
+            }
+          ]
+        },
+        {
+          "raw_value": "L40S",
+          "subject": "wipro_bd339a55f3ca56bfaf079130829195a4",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 369,
+              "end": 373,
+              "text": "L40S"
+            }
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",
