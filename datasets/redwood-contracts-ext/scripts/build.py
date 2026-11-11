@@ -21,7 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = "redwood-contracts-ext"
-VERSION = "0.4.0"
+VERSION = "0.4.1"
+# Texts unchanged since 0.4.0 (0.4.1 only corrects extraction gold); the corpus keeps this version
+# so that corpus.jsonl and the search corpus E24-v2 stay byte-identical.
+CORPUS_VERSION = "0.4.0"
 NAMESPACE = uuid.UUID("6f1d3c52-9a57-4c55-9a3e-2b8f0e4d7a10")
 BINDING = {"agreement", "order", "amendment", "renewal", "notice"}
 
@@ -407,6 +410,10 @@ def t_invoice(fam: Family, key: str, inv_id: str, date: str, period: str, values
           *table(value_rows(fam, values)), "", "Payment terms: 30 days net.", "Please quote the invoice number with your payment.")
     d.fact("document_type", "Invoice", label="invoice", origin="classification")
     d.fact("document_identifier", inv_id)
+    # v0.4.1: "Bill to" names the customer explicitly (schema: belegte Kundenrolle). Same role
+    # flag as parties_block, so lessees, tenants and licensees stay without customer_name.
+    if other.get("customer"):
+        d.fact("customer_name", other["name"], role="customer")
     d.claims.update(values)
     return d
 
@@ -805,7 +812,7 @@ def extraction(did: str, d: Doc, key2did: dict, ev2key: dict, org_names: list, p
         fields[f["field"]]["values"].append(v)
         fields[f["field"]]["review_status"] = "present"
     taken = []
-    for name in sorted(set(org_names), key=len, reverse=True):
+    for name in sorted(set(org_names), key=lambda n: (-len(n), n)):  # stable order (v0.4.1)
         ev = []
         for o in occurrences(text, name):
             if not any(o["start"] < e and s < o["end"] for s, e in taken):
@@ -855,7 +862,8 @@ def main() -> None:
     org_names = [world["company"]["name"]] + [s["name"] for s in world["company"]["subsidiaries"]]
     org_names += [c["name"] for c in world["counterparties"]]
     org_names += [c["short_name"] for c in world["counterparties"] if c.get("short_name")]
-    products = world["redwood_products_allowed"]
+    # v0.4.1: product_name covers named hardware too (schema: "Software, Hardware, Plattform").
+    products = world["redwood_products_allowed"] + world["hardware_allowed"]
 
     corpus, questions, texte, extr, errs, literals = [], [], {}, {}, [], set()
     tk_dir = {}
@@ -885,7 +893,7 @@ def main() -> None:
             did = key2did[d.key]
             corpus.append({"doc_id": did, "text": d.text, "title": d.title, "source_uri": None,
                            "source_metadata": {"source_type": d.source_type, "wipro_provenance": {
-                               "dataset": DATASET, "version": VERSION, "synthetic": True, "generator": "template",
+                               "dataset": DATASET, "version": CORPUS_VERSION, "synthetic": True, "generator": "template",
                                "family": fam.name, "key": d.key, "kind": d.kind, "issue_date": d.issue_date}}})
             texte[did] = d.text
             extr[did] = extraction(did, d, key2did, ev2key, org_names, products, split_of[fam.name])
