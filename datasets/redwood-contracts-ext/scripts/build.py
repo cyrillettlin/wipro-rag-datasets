@@ -21,8 +21,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = "redwood-contracts-ext"
-VERSION = "0.4.1"
-# Texts unchanged since 0.4.0 (0.4.1 only corrects extraction gold); the corpus keeps this version
+VERSION = "0.5.0"
+# Texts unchanged since 0.4.0 (0.4.1 corrects extraction gold, 0.5.0 changes the dev/test split);
+# the corpus keeps this version
 # so that corpus.jsonl and the search corpus E24-v2 stay byte-identical.
 CORPUS_VERSION = "0.4.0"
 NAMESPACE = uuid.UUID("6f1d3c52-9a57-4c55-9a3e-2b8f0e4d7a10")

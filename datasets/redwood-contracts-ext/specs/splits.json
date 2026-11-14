@@ -1,8 +1,12 @@
 {
-  "decision": "E23/E32, extended for v0.4.0 on 2026-11-10",
+  "decision": "E23/E32, extended for v0.4.0 on 2026-11-10; made representative for v0.5.0 on 2026-11-14",
   "rule": "Families listed under development are used to tune prompts, labels and thresholds; all other families are test. Questions and extraction gold inherit the split of their family.",
+  "rationale": "Until v0.4.1 development held only GPU supplier families (customer always Redwood, hardware products). v0.5.0 keeps those two (already used for tuning) and adds one external-customer family with Dedicated pools (HALV), one with Hosted API and an SLA (MARI) and one licence family without a customer role (ORR).",
   "development": [
     "FAM-GPU-NFC",
-    "FAM-GPU-KLD"
+    "FAM-GPU-KLD",
+    "FAM-CUS-HALV",
+    "FAM-SLA-MARI",
+    "FAM-MDL-ORR"
   ]
 }
