@@ -146,10 +146,18 @@
               "text": "Dedicated pools"
             },
             {
+              "start": 219,
+              "end": 233,
+              "text": "Dedicated pool"
+            },
+            {
               "start": 238,
               "end": 253,
               "text": "Dedicated pools"
             }
+          ],
+          "aliases": [
+            "Dedicated pool"
           ]
         }
       ]

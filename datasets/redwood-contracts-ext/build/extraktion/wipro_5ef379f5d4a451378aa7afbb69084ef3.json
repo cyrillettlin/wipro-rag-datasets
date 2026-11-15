@@ -132,8 +132,40 @@
       "values": []
     },
     "product_name": {
-      "review_status": "not_stated",
-      "values": []
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Dedicated pools",
+          "subject": "wipro_5ef379f5d4a451378aa7afbb69084ef3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 216,
+              "end": 230,
+              "text": "Dedicated pool"
+            },
+            {
+              "start": 285,
+              "end": 299,
+              "text": "Dedicated pool"
+            },
+            {
+              "start": 357,
+              "end": 371,
+              "text": "Dedicated pool"
+            },
+            {
+              "start": 426,
+              "end": 440,
+              "text": "Dedicated pool"
+            }
+          ],
+          "aliases": [
+            "Dedicated pool"
+          ]
+        }
+      ]
     },
     "service_name": {
       "review_status": "unreviewed",

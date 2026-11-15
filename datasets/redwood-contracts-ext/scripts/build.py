@@ -21,11 +21,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = "redwood-contracts-ext"
-VERSION = "0.5.0"
-# Texts unchanged since 0.4.0 (0.4.1 corrects extraction gold, 0.5.0 changes the dev/test split);
+VERSION = "0.5.1"
+# Texts unchanged since 0.4.0 (0.4.1 corrects extraction gold, 0.5.0 changes the dev/test split,
+# 0.5.1 applies the product annotation rule product-v2);
 # the corpus keeps this version
 # so that corpus.jsonl and the search corpus E24-v2 stay byte-identical.
 CORPUS_VERSION = "0.4.0"
+# Annotation rule product-v2 (v0.5.1): the value is the canonical product name from world.json;
+# every mention in singular or plural is evidence, and the other forms are accepted values
+# (`aliases`). Quantities ("48 ×"), generic words ("servers") and region prefixes ("EU-West")
+# are not part of the value; a region instance ("EU-West Dedicated pool") is evidence for the
+# product word only.
+PRODUCT_FORMS = {"Dedicated pools": ["Dedicated pools", "Dedicated pool"]}
 NAMESPACE = uuid.UUID("6f1d3c52-9a57-4c55-9a3e-2b8f0e4d7a10")
 BINDING = {"agreement", "order", "amendment", "renewal", "notice"}
 
@@ -823,11 +830,20 @@ def extraction(did: str, d: Doc, key2did: dict, ev2key: dict, org_names: list, p
             fields["organization_name"]["values"].append({"raw_value": name, "subject": did, "origin": "text",
                                                           "assertion_status": "stated", "evidence": ev})
             fields["organization_name"]["review_status"] = "present"
-    for p in products:
-        ev = occurrences(text, p)
+    for p in products:  # annotation rule product-v2 (v0.5.1)
+        forms = sorted(PRODUCT_FORMS.get(p, [p]), key=lambda f: (-len(f), f))
+        ev, spans = [], []
+        for form in forms:  # longest form first; a singular inside a plural is not counted twice
+            for o in occurrences(text, form):
+                if not any(o["start"] < e and s < o["end"] for s, e in spans):
+                    spans.append((o["start"], o["end"]))
+                    ev.append(o)
         if ev:
-            fields["product_name"]["values"].append({"raw_value": p, "subject": did, "origin": "text",
-                                                     "assertion_status": "stated", "evidence": ev})
+            v = {"raw_value": p, "subject": did, "origin": "text", "assertion_status": "stated",
+                 "evidence": sorted(ev, key=lambda o: o["start"])}
+            if len(forms) > 1:
+                v["aliases"] = [f for f in PRODUCT_FORMS[p] if f != p]
+            fields["product_name"]["values"].append(v)
             fields["product_name"]["review_status"] = "present"
     return {"schema_version": "1.0.0", "doc_id": did, "text_sha256": hashlib.sha256(text.encode()).hexdigest(),
             "split": split, "gold_origin": "deterministic_template", "fields": fields}

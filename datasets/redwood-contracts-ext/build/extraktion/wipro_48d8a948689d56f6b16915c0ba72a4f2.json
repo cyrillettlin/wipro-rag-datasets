@@ -179,7 +179,15 @@
               "start": 406,
               "end": 421,
               "text": "Dedicated pools"
+            },
+            {
+              "start": 426,
+              "end": 440,
+              "text": "Dedicated pool"
             }
+          ],
+          "aliases": [
+            "Dedicated pool"
           ]
         }
       ]
