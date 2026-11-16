@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "doc_id": "wipro_23cd560ec585576488a5322044e37300",
   "text_sha256": "18169e15be1751270e6272ad5321a1391f7732a9a6c3d4b4b9a13066aaef22d4",
-  "split": "test",
+  "split": "development",
   "gold_origin": "deterministic_template",
   "fields": {
     "document_title": {
@@ -155,6 +155,9 @@
               "end": 251,
               "text": "Dedicated pools"
             }
+          ],
+          "aliases": [
+            "Dedicated pool"
           ]
         }
       ]
