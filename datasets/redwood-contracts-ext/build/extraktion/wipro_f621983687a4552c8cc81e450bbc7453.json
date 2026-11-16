@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_f621983687a4552c8cc81e450bbc7453",
+  "text_sha256": "ce14c61ca13f3293a5e5b257c2fc63780fab63376b387f8e8127e9e9383c3843",
+  "split": "development",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Replacement Agreement",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 21,
+              "text": "Replacement Agreement"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "RW-VALE-REPLACE-3",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 43,
+              "end": 60,
+              "text": "RW-VALE-REPLACE-3"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-07-01",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 229,
+              "end": 239,
+              "text": "2027-07-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 95,
+              "end": 118,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 402,
+              "end": 425,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 886,
+              "end": 909,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Vale Observatory",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 129,
+              "end": 145,
+              "text": "Vale Observatory"
+            },
+            {
+              "start": 465,
+              "end": 481,
+              "text": "Vale Observatory"
+            },
+            {
+              "start": 972,
+              "end": 988,
+              "text": "Vale Observatory"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Vale Observatory",
+          "subject": "wipro_f621983687a4552c8cc81e450bbc7453",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 129,
+              "end": 145,
+              "text": "Vale Observatory"
+            },
+            {
+              "start": 465,
+              "end": 481,
+              "text": "Vale Observatory"
+            },
+            {
+              "start": 972,
+              "end": 988,
+              "text": "Vale Observatory"
+            }
+          ]
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

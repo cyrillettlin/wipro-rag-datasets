@@ -1,0 +1,10 @@
+Archive Index
+Document identifier: RW-IBIS-INDEX
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Ibis Archive
+
+Subject: archive retrieval
+
+Archive reference only: RW-IBIS-BASE-2027, Clause 4 (retrieval latency) and Annex R. This index records the location of the executed archive retrieval agreement in the joint contract register. It records no agreement to change or replace any obligation and is not a contractual instrument.

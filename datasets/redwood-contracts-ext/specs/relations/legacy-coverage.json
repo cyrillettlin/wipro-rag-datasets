@@ -1,0 +1,1579 @@
+{
+  "schema_version": "1.0.0",
+  "documents": {
+    "wipro_c2c2785ab7005bae93f9be01065bb634": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e2d708b6d7b15212b717415f046e9b7e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_428868489d775ece9d21c481aaa7947a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3cb89b9d2696563f807257910faec881": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1a6e16482470512ab25c146c5972e792": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_726cd5a13a445a0685ab361701e0aabd": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c5f498ce10585afc9c2d4b470231f622": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e23547a89c345c35a0418decb1b87d68": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_56fd5f412d2e52abbab70c1fe57e9fdc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8a34b2489e8554b987b0140cf0436a93": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f646a5f8adae57d0988eb75df0eab40d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c54f8f7df3295e1483736dcc83f99408": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_632e822f434b51e085e75cfc633e9ed0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8c9c8f4f926253c0874eb7ba3455d13e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_49b5a0d869b65db9bbae237c6369f6f8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c6a5f8af1acd517982530e8a3006db72": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_cf53fc13f3545067acf3f668bf03619d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d961a30e995155759f208fd21303f309": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a46f970ef99e5dde9b83b4c885345d95": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b719bc3070875cd9b7ce9fe00df6b9c0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_78fccdd2948752dba583cc925fcf30ba": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_976cd876f06a574dba06b606d88125b9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1fdc763b01e25b238b67fe63988d95fa": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_7ab8a50077e15ee59384590e290a3aa4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_08b678c856e05ce19c2ac9abe370b773": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8a25702ea6975d9791f18dc0e1a4e5ba": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_519f4cd4392556b6bd62e382df4c73f6": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_91a4c838aad65b198bb17bd0204573af": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c0f5ca2160fc5afbbb7b156deb4e35b7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a60c019737f059bc99403b4b7774eaf1": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8264a3b8bc9a5f3bbb4865bd229a5df5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0fb97f326ebc5a9a86e6fdc0f6a82658": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_83069a85d4c05fd2869588640aa9dddf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c858ac57eb4f531b86f6fddae4fc770e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f7a25dabafc5574786e3c4c17f5175ae": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a8decb9abc385831afebfee1ebcaa35b": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5eb88395278f55769c5cb5fcf80d5644": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c6a1158dbb2d51378f93b01f1c1d5ed6": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d205f34887c15cb08c0cefabaf7387d7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ca87b82655345232b607fc1373664718": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f3ee13d034a35617b0ea8ca198a68f29": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_2780eac018905dfa8f35eb8c1043d7e1": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_67b3c00def255ac7965c050e7e4b2f22": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_97d77735d8e45c7bb6439314e64bbc28": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_792413d37b5659399285e7b5a7d58ac7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_454b88aed11550adb886796a1652302b": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6df7b916889859fc8ed95e28d1f61ce7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b2aa661a05fa5bc3948993871efb9cb9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_490ec5b59f4158ca9845318469b35493": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e4a7ac31c5f45eec8cbd6de00891adb3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_4a01cfaa7bc1531d98517f5f97edb2d3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5baa8095949950ad869e6a5d17479e11": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_044975c9f93055e88cfceeda215717ae": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_4fcddd50ad7d56508c471aed87202f9d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_98b4358493f751e4b1b345415f202dfc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8f6f507ec0385c4ba6706ca8a18595a4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_57e31979a9a459f4b47aa1db355406c1": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0bc4e429ec4154cf8856246bd783a7f4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_34a985e8d6d955b0b27df275b4903a45": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_490bac7a5e16548f854748fb5673ec56": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5830cc25b0d75cf2836f555cc47eb9df": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3e25bab4b2b25761bc26760763790a50": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_db38e111d5fa568a82a0d8b238f068a9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_4f0399f0d5875d5595a4b2db1375fbdf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_93c47dfa6099533ca3ce7b5db4c22c6a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_65b4edc24e905db2b7872b846f7946eb": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f7ab2f7d11725099aa918c8305a1a7f5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b93d359bb97358d7855fc9bff2c566c4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8fbdab88bd2d5ff48f8bfe3d65467196": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6f485f7e95ae5772a6c25c21730a18bd": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5093e47a1feb5b3d924086e2102c3177": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d4b2fca4dfda51379548b0c53c1f1320": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6e0193cd19375d80a1d5140f2747ef3c": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_927023ff09c5574b9051ab1a27f52a42": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5ef379f5d4a451378aa7afbb69084ef3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_18e465b248e45470844170fa719d29ad": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_dac2465fd3e6572fb1039e5263e44a4b": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_48d8a948689d56f6b16915c0ba72a4f2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3ff86f0f77ef558dbe013ed0e98d80cb": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_62d19b889b9c51cc8e788af4a25d512a": {
+      "status": "positive",
+      "review_note": "Text reviewed 2026-11-16: explicit replacement of the identified document/scope. Continuation concerns other scopes or the separate MSA, not the replaced target document.",
+      "relations": [
+        {
+          "relation_id": "rel_4a69f8672e41ca3b13efeb6d",
+          "type": "SUPERSEDES",
+          "direction": "source_to_affected_target",
+          "target_reference": "OF-RWC-MSA-2025-0731-01",
+          "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2",
+          "target_is_external": false,
+          "scope": {
+            "kind": "document",
+            "label": "in its entirety"
+          },
+          "effective_date": "2026-03-01",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 766,
+              "text": "ORDER FORM No. 02\nto the Master Services Agreement RWC-MSA-2025-0731\n\nOrder Form no.: OF-RWC-MSA-2025-0731-02\nDate of signature: 2026-02-16\n\nbetween\n\nRedwood Inference, Inc. (\"Provider\")\nand\nHalvorsen Freight AS (\"Customer\")\n\n1. CHANGES\n1.1 With effect from 2026-03-01 the following terms apply:\n\n| Dedicated pools unit price per 1M tokens | USD 0.36 (previously USD 0.42) |\n| Monthly committed spend | USD 25,350 (previously USD 18,975) |\n| Number of Dedicated pools | 2 Dedicated pools (previously 1 Dedicated pool) |\n\n1.2 This Order Form supersedes Order Form OF-RWC-MSA-2025-0731-01 in its entirety.\n\n2. OTHER PROVISIONS\n2.1 All provisions of the Master Services Agreement not expressly changed remain in force.\n2.2 In case of conflict, this Order Form prevails."
+            }
+          ],
+          "target_evidence": [
+            {
+              "start": 563,
+              "end": 586,
+              "text": "OF-RWC-MSA-2025-0731-01"
+            }
+          ],
+          "scope_evidence": [
+            {
+              "start": 587,
+              "end": 602,
+              "text": "in its entirety"
+            }
+          ],
+          "date_evidence": [
+            {
+              "start": 258,
+              "end": 268,
+              "text": "2026-03-01"
+            }
+          ]
+        }
+      ]
+    },
+    "wipro_06d4c42962715791be94b9d90b784c38": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ece84383e50b5a81994a210b9be206c0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c73f7988191f5fe0896157f4469f50a7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3a4c28fd6df755c5b58c6607fd38dcc4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0543063807255240a3b9deb55302f8cd": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_23cd560ec585576488a5322044e37300": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_68159fbd59c45ad3a0e485d777e125f0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a633bb11decc5231a8663a84e5d3106a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0889b9174e7c57f390047ac9f35edc67": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3c734ddc501858aabf47099a0504877e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_971af02f513e58a58797b710130732ab": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5c20b8600f8350c29c66c2fd7f9b68f0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_10d0f40cc4bf528bb7514763992d23d2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_84fbc4d869c15c2bbfee899d60a7d646": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_12fb70949b0e5379b519704c553b5116": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_421dff8f78335fe3b3bb0048376ab31c": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_006792cb19235ee4865a90e2cec17406": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f46e22bf88fd56b38d56f0cd65942248": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_31a80903cb5457d68c010d3235ee2e78": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f8a580a64ec256c593e6b98c17729f79": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6414027f651350b9a4c77157341e2e95": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_4d1b1588cd2d575c805b1e8b93e851c8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_7db49ce0360c5acda56056b3a19a96de": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5ce699a452af5bfc9778060d3cbee7e3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f45fcba6b0215a37866ab65ba5bbec2d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d0b0576259265feb92f33e2ac9f78835": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_33e1c7cd568a54f4a9755e12b06cb5b6": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_613bb84f4a8c52d48c46901a9eba8cb2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a4a9cc7957565fe7a90401903b9454a8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_7ad402d4bcec58c7aa4aee224ed325ac": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_cbfc34561bce5949ac0d41fca05e90c4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_29f8ce6ed8905c79b3cf548c29856da3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_9e3b242f82805a50bcbfa04e5b27c9e9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_bd339a55f3ca56bfaf079130829195a4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fa076c416dc35180baa11b685feb4f63": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_74ef3aeb11665bd6a0e9023f90df59e4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b06d97af36655d56834415839efe59e7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a1a7650d42c55339a4251bbec66629e7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e2905b004a2952488c2238d9949e1cc3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8af70ea61808565290df39a9a9317e8b": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8f5c06a209ad50b1a609011faafe39cf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_272db0e0ff62576b8a50887e4a35ab69": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_82945495958e57beb19a91a29da5483a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1017393ce7fa5c66a23c42ff0af4dfd0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b729ab541e055225937b933a91ab9827": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_04ece5164bb150628bd812d62c038337": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c06eb897a4e25847a163bb8ae58383db": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_05bc9e3d56e55dc7b4b3c2ca7e9b6c71": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f30034fcfeec5eec9e35d7390e8ff6c0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_919e34e1650951cea4695dfbee730ebb": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1bc4530378f25e2793826beb68d32a20": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_2a6a13bc98c756ef8a973729c5cdb5dd": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0d7e9e6a29455da48856dcc41a88978f": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d35081b916bd50c5a8d4cb8f80e29539": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_be0df22d1d9b5f639f58442d3937a0a9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fe7fb104781a5938be7e1009f1141504": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_9b5b20e7b607569aa552ba91ae0c2fab": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d39467a7839c5990b739b2791a694317": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c777f10d053c583aa8b2cb969f718ccf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6a18b0c8c42551e6be94ccb4d00f6f22": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b50afb1cb66c57858cc35a41d24865ca": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fc4c396c4010529dac8a489cb1727f83": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_35261f008aac506da593f1cffa809be5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6dac687c9de65c40a64cca8bf5b1f7df": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_bcbedde75a54503792497bc0266c9b5a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ff688af461a758178a8df03c4b46d6f0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_94eb8097482c5ef7aaa5d64b6fa2ecd4": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3f7ee918d2715d518b85fe144216f1fe": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8051bfd6b2065f69bd67a33759a1db6d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_034704304a7e505780c90c071a2ad5bc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0fb0970e2c1e5383acd87502163656ea": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b9b0b406da1b5694a95daa29da897715": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c8023f3ffc505ff39d447b603cddc14f": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_99a7953a33c552ada6fda61634ff0a59": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d1ebb497e879595fb59e308c846666e8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b054be8b1e535d408c22b41dfe66687a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_215cc484ff8850bbac4bb5e6f0afdabb": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a682d6ad7fcf534391234f6dc0b9d376": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_926548b6d09f5689aef0764660979941": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_bbf27eabc1f75ffeb63ac49884fc4599": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_07f7b311b0235a37bc5971e526928fb8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5b848012dd5158fcabc8ea1f798f7fc8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8eaf3d9506f95891966b2d00219d2d96": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_7ba0f4e698425ffdbb1b8eed63f84247": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3153f818b93857a0ac380c2065434b9a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_bde80b97918e56f2a85e67d4162ce550": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0f0b6a70d421572abafa392f24d4858d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_63d85c7262d759a987e54d2e101dc138": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_96fe93cf37975c8684b5c3f3c75d9c05": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3931e69899105cadbe3595c3a11d9af9": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f0df534907b958ea84700b3276bc4e0e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_47110b7f6a785bf68258917ded9f1ec7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ac078260e6bb5f79bbdf961ecba37c1b": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_28acfd1419bb5596acdb23adb0a9d691": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b0499f1212c15299b25bbf6d3a69f609": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_df3c39ac5fef5d128bf251c91ed73084": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_35b61c4f6fb456c08be8782f57b2af9e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0a6998929cdd57e8a0a8bfe25616f6bd": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e911232552145faf92e24647bc2a1e3f": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ab1438133516549b83becff68b93b0b0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_80c5987c5632591c95d1f639b6e03853": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c1e111c0c78b5874978f5cbcb672983a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_46a45f8ecaed5ab1b1dec16ddc39f577": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a2a91f6a06055f35949c2dbf75e4bdb2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_173b727d5d1f5ceeb851869e75f7e61e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_76619a3094065a07bb766748ac853499": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_58880ef83c76550ebf7cf710928cb961": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5d120d913da857549c687d58e3a4a72d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_2839f1e3e07d5f0597e249d5d4ea7c93": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3bf013eb9e895d68b1020d64da31f6e3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a74d9fd5b41c57d6af6b3b4e86eb1294": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_9520276708365d7aaf7343d11b00daaf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b00a5843ec955d9a80dcffead93f7723": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fd59dbf4630859a1a5c02a0ad8fa156a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_def7ff6f44f85d0cb5872c2b4715af15": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f8e97d48d03d54d98e333e431810d932": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_06c4b9e7be7e5daca43132a3f4ff197f": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b3069bfc7a025c5d9de125f494048b98": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_47322fc9a58058dba74cb3f5eb930e6f": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ddc20a341ce95074ad3497b01d4fbd46": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e0a13edc09c75156b0096f97f182b902": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_2d7de38b6e0054759851428afbec4a37": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fbadfce59dc65fa1a5c2cdb49a57bdca": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1fa79ba5df335b8ea32209ec8025c07a": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e92401580b3d5e5bb8f788828962ed87": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0f4b4556e0d85eeba55ff444f63c9f50": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_756bd731a063593a9ef35d66cdfc6a11": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ac44a448041d51b4b3f879f9738355f5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c272a0a3d3c056bb9b0599bd6f51068e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_0ba622ccf3655e82a92c88f9c79df5ff": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_9d1b7823195a5c6f8e8a8ab95fc084fc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_69d5ad3dd325520090cb35b6f9b77685": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d3455fa25db5518f9939c6693d3a9a71": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_98feb78d3d165a5eaad80c0eb8bec054": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5a947830f80e56c49f61fc18ba9d9fef": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_528f832c3bb5506899fe935832711d4c": {
+      "status": "positive",
+      "review_note": "Text reviewed 2026-11-16: explicit replacement of the identified document/scope. Continuation concerns other scopes or the separate MSA, not the replaced target document.",
+      "relations": [
+        {
+          "relation_id": "rel_1fc52b8af80558ee75504579",
+          "type": "SUPERSEDES",
+          "direction": "source_to_affected_target",
+          "target_reference": "ORL-LIC-2025-04",
+          "target_doc_id": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "target_is_external": false,
+          "scope": {
+            "kind": "clause",
+            "label": "Clause 4.1 (Revenue Share)"
+          },
+          "effective_date": "2026-01-01",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 653,
+              "text": "AMENDMENT No. 1\nto the Model License Agreement ORL-LIC-2025-04\n\nAmendment no.: ORL-LIC-2025-04-A1\nDate of signature: 2025-12-09\n\nbetween\n\nOrrery Labs (\"Licensor\")\nand\nRedwood Inference, Inc. (\"Licensee\")\n\n1. CHANGES\n1.1 With effect from 2026-01-01 the following terms apply:\n\n| Revenue share payable to Orrery Labs | 9% of net revenue (previously 12% of net revenue) |\n\n1.2 This Amendment No. 1 supersedes Clause 4.1 (Revenue Share).\n\n1.3 The term is not affected and ends on 2027-05-31.\n\n2. OTHER PROVISIONS\n2.1 All provisions of the Model License Agreement not expressly changed remain in force.\n2.2 In case of conflict, this Amendment No. 1 prevails."
+            }
+          ],
+          "target_evidence": [
+            {
+              "start": 47,
+              "end": 62,
+              "text": "ORL-LIC-2025-04"
+            }
+          ],
+          "scope_evidence": [
+            {
+              "start": 406,
+              "end": 432,
+              "text": "Clause 4.1 (Revenue Share)"
+            }
+          ],
+          "date_evidence": [
+            {
+              "start": 237,
+              "end": 247,
+              "text": "2026-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "wipro_695ebf3ebc4d506eb5b3a3b716591ce8": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_dbbc93e5a013500ea2694e262a9c31c3": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_dafad4234d0d5b29b07e4466f56f9c65": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3242a88c53e45cb4b9ac459420d75dd6": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5c8c450cd29f52e18748b592c6f6ffc8": {
+      "status": "positive",
+      "review_note": "Text reviewed 2026-11-16: explicit replacement of the identified document/scope. Continuation concerns other scopes or the separate MSA, not the replaced target document.",
+      "relations": [
+        {
+          "relation_id": "rel_183c7d64ba5a2d2d85f2b314",
+          "type": "SUPERSEDES",
+          "direction": "source_to_affected_target",
+          "target_reference": "ORL-LIC-2025-04",
+          "target_doc_id": "wipro_98feb78d3d165a5eaad80c0eb8bec054",
+          "target_is_external": false,
+          "scope": {
+            "kind": "clause",
+            "label": "Clause 2 (Territory)"
+          },
+          "effective_date": "2026-04-01",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 653,
+              "text": "AMENDMENT No. 2\nto the Model License Agreement ORL-LIC-2025-04\n\nAmendment no.: ORL-LIC-2025-04-A2\nDate of signature: 2026-03-17\n\nbetween\n\nOrrery Labs (\"Licensor\")\nand\nRedwood Inference, Inc. (\"Licensee\")\n\n1. CHANGES\n1.1 With effect from 2026-04-01 the following terms apply:\n\n| Licensed deployment regions | United States and European Union (previously United States only) |\n\n1.2 This Amendment No. 2 supersedes Clause 2 (Territory).\n\n1.3 The term is not affected and ends on 2027-05-31.\n\n2. OTHER PROVISIONS\n2.1 All provisions of the Model License Agreement not expressly changed remain in force.\n2.2 In case of conflict, this Amendment No. 2 prevails."
+            }
+          ],
+          "target_evidence": [
+            {
+              "start": 47,
+              "end": 62,
+              "text": "ORL-LIC-2025-04"
+            }
+          ],
+          "scope_evidence": [
+            {
+              "start": 412,
+              "end": 432,
+              "text": "Clause 2 (Territory)"
+            }
+          ],
+          "date_evidence": [
+            {
+              "start": 237,
+              "end": 247,
+              "text": "2026-04-01"
+            }
+          ]
+        }
+      ]
+    },
+    "wipro_dd74b7cc4b445e60857f082582f17838": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c04f0d4332fc5eb98b2eff3fb48a45ec": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d06f0cb5c45553b09d0660260dae42a0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_403c618e94e35a03b481c5d94c89d425": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_2a43ac909bc256b48506270b9d457920": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_053e90b10d8757efb59bde8c32dd2583": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_52459d3377ec5dd3b27182cfe83f6502": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_bf3bccc8939a513384aac7dc5e023573": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1bf155fd424652fc8d13a0f34c7a0138": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_c4b277497dca5425bea245d788b3df7d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_116ab33340d75183a64eace2229db983": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_12fa9b6524795da2af57929cbc589718": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_48d98320f36b5236978b23473548bdcc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_90b76851e4375530a7321857d7e58a3d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8eff2d66123d53018f232c2a46f9a7c5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_f8b7767c8b3153cb845ce25a909f6b25": {
+      "status": "positive",
+      "review_note": "Text reviewed 2026-11-16: explicit replacement of the identified document/scope. Continuation concerns other scopes or the separate MSA, not the replaced target document.",
+      "relations": [
+        {
+          "relation_id": "rel_1ca32018586849c043e1cc9b",
+          "type": "SUPERSEDES",
+          "direction": "source_to_affected_target",
+          "target_reference": "RWC-MSA-2025-0688",
+          "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d",
+          "target_is_external": false,
+          "scope": {
+            "kind": "annex",
+            "label": "Schedule 2 (Service Levels)"
+          },
+          "effective_date": "2026-02-01",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 785,
+              "text": "AMENDMENT No. 1\nto the Master Services Agreement RWC-MSA-2025-0688\n\nAmendment no.: RWC-MSA-2025-0688-SLA1\nVersion 1.0 \u2013 executed copy\nDate of signature: 2026-01-19\n\nbetween\n\nRedwood Inference, Inc. (\"Provider\")\nand\nMarigold Clinics (\"Customer\")\n\n1. CHANGES\n1.1 With effect from 2026-02-01 the following terms apply:\n\n| Monthly availability commitment | 99.95% (previously 99.9%) |\n| Service credit for a missed availability commitment | 15% of the monthly fee (previously 10% of the monthly fee) |\n\n1.2 This Amendment No. 1 supersedes Schedule 2 (Service Levels).\n\n1.3 The term is not affected and ends on 2027-07-31.\n\n2. OTHER PROVISIONS\n2.1 All provisions of the Master Services Agreement not expressly changed remain in force.\n2.2 In case of conflict, this Amendment No. 1 prevails."
+            }
+          ],
+          "target_evidence": [
+            {
+              "start": 49,
+              "end": 66,
+              "text": "RWC-MSA-2025-0688"
+            }
+          ],
+          "scope_evidence": [
+            {
+              "start": 535,
+              "end": 562,
+              "text": "Schedule 2 (Service Levels)"
+            }
+          ],
+          "date_evidence": [
+            {
+              "start": 278,
+              "end": 288,
+              "text": "2026-02-01"
+            }
+          ]
+        }
+      ]
+    },
+    "wipro_5f6f5518c6ff56f1aab2eff6c77ff608": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5410986d90f153d9a0905c1df959b0dc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_23ad0e2985eb58ceb88fb72b811f9ed0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_645b9f85d08e50c9a09ce559e967e059": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a12c83ff748a5ed1b686670d17e4251d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_32a3c32caa985111aeff3cb1b018040d": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_05c66ad3ad28542997735d262f6a27f2": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_cee7df243ea85eb5891b2752ba53cec0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_825f8682b3b55f36b93e79d01f7af8ac": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_01297963b80e5971b78938994b8c9329": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_18af2f4e0e555b128c688a44917938a7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_d8380a7a51895dc89b92b8e8d35ad898": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e22cd13dd11651809de3c8fb3f304e97": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_cbd984c07d5954a4a4964541047e8787": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_02777f536af7502b8f055b4edebb32c7": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_dce7433984085b8383bfc0708cc0d4cc": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e054bd682ec85e28aff75ede8b277638": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_7ab4a4a8cfdb53c6a28067677cece083": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_8dbc962514a85b678187891f39709f25": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_4e8bb700d8fa58eea495f7bf3e9f4384": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_1ff29d8a58005cbc8faa29522bc7a111": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_01f219d359d15c2ebf204335a4ccf954": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_9cb3f214f2a653a094d1ab45be1dd273": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6fe85fe588365fdd95bcbfe638856732": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e6a7de9ccd7f5216aaf2a9ec161ca5e5": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_ee9de93ec1535d0fb2df009869237481": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e91f9acfa30756f4b913ecddb66d7440": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_fd9e0ebd343651fbb5a7d09f9cb12ce0": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_05c35b82bdcf508998648b2781270e45": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_b00e53b6dfcc5363bc89da3062345615": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_5a9ce4ac45be5ab0a03c5e68c5bef294": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_a3bc14cbfe765fc3bf92a47fbaa4b8ba": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6c3bea15e17550ff9ab8b3ed28928e55": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_3fd6f06c0afa50578adf876fbf8c1d2e": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_6e9bc340880950438735c92b06395127": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_647dec253f165fb4a14d6e117c455acf": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    },
+    "wipro_e0a0501a955c5b1db6db029b30092531": {
+      "status": "unreviewed",
+      "review_note": "Legacy extraction/timeline gold is not a reviewed directed relation annotation; relation type, explicit target and scope require textual review.",
+      "relations": []
+    }
+  },
+  "baseline_commit": "caea9ccaf1d0bd9d4bfb7bff9d0c18eb57623a39"
+}

@@ -1,0 +1,18 @@
+Service Agreement
+Document identifier: RW-IBIS-BASE-2027
+Issue date: 2026-12-15
+
+Provider: Redwood Inference, Inc.
+Customer: Ibis Archive
+
+Subject: archive retrieval
+
+1. SERVICE AND PAYMENT
+Redwood Inference, Inc. shall provide archive retrieval to Ibis Archive. Clause 4 (retrieval latency): retrieval latency shall be 1200 milliseconds. Annex R: the Provider shall retain a service log and make it available to the Customer on request. The Customer shall pay USD 2400 per month, within 30 days of invoice.
+
+2. COMMENCEMENT
+This agreement takes effect on 2027-01-01. It is an initial agreement and does not replace an earlier contract.
+
+SIGNATURES — executed copy
+For Redwood Inference, Inc.: Odile Marchetti, authorised signatory, signed 2026-12-15
+For Ibis Archive: Mira Bell, authorised signatory, signed 2026-12-15

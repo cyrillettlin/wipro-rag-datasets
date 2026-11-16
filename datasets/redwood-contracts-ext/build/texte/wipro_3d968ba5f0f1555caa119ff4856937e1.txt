@@ -1,0 +1,10 @@
+Archive Index
+Document identifier: RW-VALE-INDEX
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Vale Observatory
+
+Subject: observatory telemetry
+
+Archive reference only: RW-VALE-BASE-2027, Clause 4 (telemetry retention) and Annex T. This index records the location of the executed observatory telemetry agreement in the joint contract register. It records no agreement to change or replace any obligation and is not a contractual instrument.
