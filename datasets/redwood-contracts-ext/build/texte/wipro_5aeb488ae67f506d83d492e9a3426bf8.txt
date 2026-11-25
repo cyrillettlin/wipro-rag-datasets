@@ -1,0 +1,11 @@
+Discussion Draft
+Document identifier: RW-MOSS-DRAFT
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Moss Waterworks
+
+Subject: sensor inspection
+
+UNSIGNED DISCUSSION DRAFT — NOT BINDING.
+For procurement discussion only: if approved, this proposal would amend Clause 4 (inspection interval) of RW-MOSS-BASE-2027 and supersede Annex I. Proposed effective date: 2027-02-01. Proposed commitment: six weeks; reporting: annual sensor audit. Neither party has accepted these terms. No amendment or replacement takes effect. Signature blocks are intentionally omitted.

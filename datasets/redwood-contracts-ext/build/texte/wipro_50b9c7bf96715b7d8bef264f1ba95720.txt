@@ -1,0 +1,18 @@
+Service Addendum
+Document identifier: RW-VALE-ADD-3
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Vale Observatory
+
+Subject: observatory telemetry
+
+1. OPERATIVE TERMS
+The parties agree on an additional reporting duty applicable to the entire document RW-VALE-BASE-2027 from 2027-04-01. The Provider shall submit the monthly telemetry report to the Customer; no existing term is displaced.
+
+2. IMPLEMENTATION
+The Provider shall maintain delivery records for the obligations recorded in this instrument and supply them to the Customer on request. This instrument becomes binding upon execution by both parties.
+
+SIGNATURES — executed copy
+For Redwood Inference, Inc.: Odile Marchetti, authorised signatory, signed 2027-01-15
+For Vale Observatory: Lea North, authorised signatory, signed 2027-01-15

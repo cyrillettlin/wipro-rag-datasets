@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "wipro_3f329c6d1eab5611959ccf4103032da3",
+  "text_sha256": "825275eb0a9387d25e0643853acd5ac59f995676993b348dabab829ce6f9e246",
+  "split": "test",
+  "gold_origin": "deterministic_template",
+  "fields": {
+    "document_title": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_type": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Service Agreement",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 17,
+              "text": "Service Agreement"
+            }
+          ]
+        }
+      ]
+    },
+    "document_identifier": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "RW-MOSS-BASE-2027",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 39,
+              "end": 56,
+              "text": "RW-MOSS-BASE-2027"
+            }
+          ]
+        }
+      ]
+    },
+    "document_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_status": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "issue_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "effective_date": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "2027-01-01",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 560,
+              "end": 570,
+              "text": "2027-01-01"
+            }
+          ],
+          "precision": "day"
+        }
+      ]
+    },
+    "expiration_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "target_effective_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "event_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "organization_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Redwood Inference, Inc.",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 91,
+              "end": 114,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 193,
+              "end": 216,
+              "text": "Redwood Inference, Inc."
+            },
+            {
+              "start": 673,
+              "end": 696,
+              "text": "Redwood Inference, Inc."
+            }
+          ]
+        },
+        {
+          "raw_value": "Moss Waterworks",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 125,
+              "end": 140,
+              "text": "Moss Waterworks"
+            },
+            {
+              "start": 252,
+              "end": 267,
+              "text": "Moss Waterworks"
+            },
+            {
+              "start": 759,
+              "end": 774,
+              "text": "Moss Waterworks"
+            }
+          ]
+        }
+      ]
+    },
+    "person_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "customer_name": {
+      "review_status": "present",
+      "values": [
+        {
+          "raw_value": "Moss Waterworks",
+          "subject": "wipro_3f329c6d1eab5611959ccf4103032da3",
+          "origin": "text",
+          "assertion_status": "stated",
+          "evidence": [
+            {
+              "start": 125,
+              "end": 140,
+              "text": "Moss Waterworks"
+            },
+            {
+              "start": 252,
+              "end": 267,
+              "text": "Moss Waterworks"
+            },
+            {
+              "start": 759,
+              "end": 774,
+              "text": "Moss Waterworks"
+            }
+          ]
+        }
+      ]
+    },
+    "supplier_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "service_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "project_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "contract_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "order_id": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "supersedes_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "amends_reference": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "references_document": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "applicability_scope": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "department_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "responsible_party": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "location_name": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "product_version": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "deadline_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "email_address": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "document_owner": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "last_modified_date": {
+      "review_status": "unreviewed",
+      "values": []
+    },
+    "referenced_record_identifier": {
+      "review_status": "unreviewed",
+      "values": []
+    }
+  }
+}

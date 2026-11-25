@@ -1,0 +1,18 @@
+Service Addendum
+Document identifier: RW-MOSS-ADD-2
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Moss Waterworks
+
+Subject: sensor inspection
+
+1. OPERATIVE TERMS
+Effective 2027-03-01, the parties add to Annex I of RW-MOSS-BASE-2027 an obligation for the Provider to deliver the annual sensor audit to the Customer. Existing obligations continue unchanged; this addendum does not replace them.
+
+2. IMPLEMENTATION
+The Provider shall maintain delivery records for the obligations recorded in this instrument and supply them to the Customer on request. This instrument becomes binding upon execution by both parties.
+
+SIGNATURES — executed copy
+For Redwood Inference, Inc.: Odile Marchetti, authorised signatory, signed 2027-01-15
+For Moss Waterworks: Jonas Reed, authorised signatory, signed 2027-01-15

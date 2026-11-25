@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wipro:redwood:relations:1.0.0",
+  "title": "Redwood relation document coverage 1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "annotation_version",
+    "source_doc_id",
+    "family",
+    "split",
+    "text_sha256",
+    "status",
+    "review_note",
+    "relations"
+  ],
+  "properties": {
+    "annotation_version": {
+      "const": "1.0.0"
+    },
+    "source_doc_id": {
+      "type": "string",
+      "pattern": "^wipro_[a-f0-9]{32}$"
+    },
+    "family": {
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "test"
+      ]
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "status": {
+      "enum": [
+        "positive",
+        "negative",
+        "unreviewed"
+      ]
+    },
+    "review_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "negative_class": {
+      "enum": [
+        "initial_agreement",
+        "nonbinding_draft",
+        "mere_reference"
+      ]
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relation_id",
+          "type",
+          "direction",
+          "target_reference",
+          "target_doc_id",
+          "target_is_external",
+          "scope",
+          "effective_date",
+          "evidence",
+          "target_evidence",
+          "scope_evidence",
+          "date_evidence"
+        ],
+        "properties": {
+          "relation_id": {
+            "type": "string",
+            "pattern": "^rel_[a-f0-9]{24}$"
+          },
+          "type": {
+            "enum": [
+              "AMENDS",
+              "SUPERSEDES"
+            ]
+          },
+          "direction": {
+            "const": "source_to_affected_target"
+          },
+          "target_reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_doc_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target_is_external": {
+            "type": "boolean"
+          },
+          "scope": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "label"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "clause",
+                  "annex",
+                  "document"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "effective_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "start",
+                "end",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "target_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "start",
+                "end",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "scope_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "start",
+                "end",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "date_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "start",
+                "end",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "target_is_external": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "target_doc_id": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "target_doc_id": {
+                  "type": "string",
+                  "pattern": "^wipro_[a-f0-9]{32}$"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "positive"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "relations": {
+            "minItems": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "relations": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ]
+}

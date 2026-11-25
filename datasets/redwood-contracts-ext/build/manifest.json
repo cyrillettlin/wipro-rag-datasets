@@ -1,9 +1,9 @@
 {
   "dataset": "redwood-contracts-ext",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "generator": "template",
   "doc_id_namespace": "6f1d3c52-9a57-4c55-9a3e-2b8f0e4d7a10",
-  "documents": 281,
+  "documents": 317,
   "questions": 296,
   "questions_per_class": {
     "Z1": 38,
@@ -20,6 +20,8 @@
         "FAM-GPU-KLD",
         "FAM-GPU-NFC",
         "FAM-MDL-ORR",
+        "FAM-REL-SABLE",
+        "FAM-REL-VALE",
         "FAM-SLA-MARI"
       ],
       "questions": 100,
@@ -41,6 +43,8 @@
         "FAM-CUS-TESS",
         "FAM-GPU-ARC",
         "FAM-LSE-ZRH",
+        "FAM-REL-IBIS",
+        "FAM-REL-MOSS",
         "FAM-VEN-NET"
       ],
       "questions": 196,
@@ -54,8 +58,71 @@
       }
     }
   },
+  "relations": {
+    "development": {
+      "documents": 117,
+      "coverage": {
+        "unreviewed": 95,
+        "positive": 16,
+        "negative": 6
+      },
+      "positive_relations": {
+        "SUPERSEDES": 10,
+        "AMENDS": 6
+      },
+      "positive_documents": {
+        "AMENDS": 6,
+        "SUPERSEDES": 10
+      },
+      "negative_classes": {
+        "initial_agreement": 2,
+        "nonbinding_draft": 2,
+        "mere_reference": 2
+      },
+      "external_relations": 0
+    },
+    "test": {
+      "documents": 200,
+      "coverage": {
+        "unreviewed": 182,
+        "negative": 6,
+        "positive": 12
+      },
+      "positive_relations": {
+        "AMENDS": 6,
+        "SUPERSEDES": 6
+      },
+      "positive_documents": {
+        "AMENDS": 6,
+        "SUPERSEDES": 6
+      },
+      "negative_classes": {
+        "initial_agreement": 2,
+        "nonbinding_draft": 2,
+        "mere_reference": 2
+      },
+      "external_relations": 1
+    }
+  },
+  "relation_annotation_version": "1.0.0",
+  "relation_only_families": [
+    "FAM-REL-IBIS",
+    "FAM-REL-MOSS",
+    "FAM-REL-SABLE",
+    "FAM-REL-VALE"
+  ],
+  "relation_input_sha256": {
+    "specs/relations/families/FAM-REL-IBIS.json": "f8aaa803c226e607ece7dbb4b34a4602677b3b7269341f4a7a775d6072719c95",
+    "specs/relations/families/FAM-REL-MOSS.json": "1303def6c7a700f126deb3a67d51a7a1d201ec829767f872ac3f6dc2458487a2",
+    "specs/relations/families/FAM-REL-SABLE.json": "3c957aff87ed3eed014bc2bd1303651d66c91ee95b3cc361b3dd8092ef1df89c",
+    "specs/relations/families/FAM-REL-VALE.json": "4007eba3b7814dc1bb475584e51944a7132a9fb2cb4120169fa115f5ffa3092f",
+    "specs/relations/legacy-coverage.json": "e693ee7d95807cc90b55428916c342b07aa57c5097b0e54a047d1e6bcf6f31a8",
+    "specs/relations/legacy-cross-family.json": "0159b46585d10c3990e5257cc351700d390ac6567bb9d8397c8da5375cee8343",
+    "specs/relations/schema.json": "7784ee1b55c1ffa39dbddb67f99935a540cef0ed665de1d95e81b0d416afa490"
+  },
   "sha256": {
-    "corpus.jsonl": "451ac736079bcd47c3cdb988a8145ba3c993be990e8b2170da5252babab10476",
-    "questions.jsonl": "8c8431a737f1d4c918829d9445af736264e5f5a1a53be4fc6a456ea927120a3f"
+    "corpus.jsonl": "e5237e409617838e6503d5a6bee92a92fa0995874af804fa89e9be1d71abf269",
+    "questions.jsonl": "8c8431a737f1d4c918829d9445af736264e5f5a1a53be4fc6a456ea927120a3f",
+    "relations.jsonl": "86b3c10a17bdbbef8d758f306642233b766b0777e30e8cff846feb4bcf4d9c50"
   }
 }

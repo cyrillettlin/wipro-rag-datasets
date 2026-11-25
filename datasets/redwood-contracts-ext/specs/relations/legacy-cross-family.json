@@ -1,0 +1,5252 @@
+[
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_08b678c856e05ce19c2ac9abe370b773"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_0fb97f326ebc5a9a86e6fdc0f6a82658"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_1fdc763b01e25b238b67fe63988d95fa"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_519f4cd4392556b6bd62e382df4c73f6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_78fccdd2948752dba583cc925fcf30ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_7ab8a50077e15ee59384590e290a3aa4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8264a3b8bc9a5f3bbb4865bd229a5df5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_83069a85d4c05fd2869588640aa9dddf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8a25702ea6975d9791f18dc0e1a4e5ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8a34b2489e8554b987b0140cf0436a93"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_91a4c838aad65b198bb17bd0204573af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_976cd876f06a574dba06b606d88125b9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a46f970ef99e5dde9b83b4c885345d95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a60c019737f059bc99403b4b7774eaf1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a8decb9abc385831afebfee1ebcaa35b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_b719bc3070875cd9b7ce9fe00df6b9c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c0f5ca2160fc5afbbb7b156deb4e35b7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c6a5f8af1acd517982530e8a3006db72"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c858ac57eb4f531b86f6fddae4fc770e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_cf53fc13f3545067acf3f668bf03619d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_d961a30e995155759f208fd21303f309"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_e23547a89c345c35a0418decb1b87d68"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f646a5f8adae57d0988eb75df0eab40d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-01",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f7a25dabafc5574786e3c4c17f5175ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_08b678c856e05ce19c2ac9abe370b773"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_0fb97f326ebc5a9a86e6fdc0f6a82658"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_1fdc763b01e25b238b67fe63988d95fa"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_519f4cd4392556b6bd62e382df4c73f6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_78fccdd2948752dba583cc925fcf30ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_7ab8a50077e15ee59384590e290a3aa4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8264a3b8bc9a5f3bbb4865bd229a5df5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_83069a85d4c05fd2869588640aa9dddf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8a25702ea6975d9791f18dc0e1a4e5ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8a34b2489e8554b987b0140cf0436a93"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_91a4c838aad65b198bb17bd0204573af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_976cd876f06a574dba06b606d88125b9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a46f970ef99e5dde9b83b4c885345d95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a60c019737f059bc99403b4b7774eaf1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a8decb9abc385831afebfee1ebcaa35b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_b719bc3070875cd9b7ce9fe00df6b9c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c0f5ca2160fc5afbbb7b156deb4e35b7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c858ac57eb4f531b86f6fddae4fc770e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_cf53fc13f3545067acf3f668bf03619d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_d961a30e995155759f208fd21303f309"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_e23547a89c345c35a0418decb1b87d68"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f646a5f8adae57d0988eb75df0eab40d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-02",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f7a25dabafc5574786e3c4c17f5175ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_08b678c856e05ce19c2ac9abe370b773"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_0fb97f326ebc5a9a86e6fdc0f6a82658"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_1fdc763b01e25b238b67fe63988d95fa"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_49b5a0d869b65db9bbae237c6369f6f8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_519f4cd4392556b6bd62e382df4c73f6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_56fd5f412d2e52abbab70c1fe57e9fdc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_632e822f434b51e085e75cfc633e9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_78fccdd2948752dba583cc925fcf30ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_7ab8a50077e15ee59384590e290a3aa4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8264a3b8bc9a5f3bbb4865bd229a5df5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_83069a85d4c05fd2869588640aa9dddf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_8a25702ea6975d9791f18dc0e1a4e5ba"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_91a4c838aad65b198bb17bd0204573af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_976cd876f06a574dba06b606d88125b9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a46f970ef99e5dde9b83b4c885345d95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a60c019737f059bc99403b4b7774eaf1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_a8decb9abc385831afebfee1ebcaa35b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_b719bc3070875cd9b7ce9fe00df6b9c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c0f5ca2160fc5afbbb7b156deb4e35b7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c54f8f7df3295e1483736dcc83f99408"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_c858ac57eb4f531b86f6fddae4fc770e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_cf53fc13f3545067acf3f668bf03619d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_d961a30e995155759f208fd21303f309"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_e23547a89c345c35a0418decb1b87d68"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f646a5f8adae57d0988eb75df0eab40d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f7a25dabafc5574786e3c4c17f5175ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-04",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_e23547a89c345c35a0418decb1b87d68"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-FJH-04",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-COL-PDX",
+    "target_doc_id": "wipro_f646a5f8adae57d0988eb75df0eab40d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-01",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_428868489d775ece9d21c481aaa7947a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-01",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_726cd5a13a445a0685ab361701e0aabd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-01",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c2c2785ab7005bae93f9be01065bb634"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-01",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c5f498ce10585afc9c2d4b470231f622"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-01",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_e2d708b6d7b15212b717415f046e9b7e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-02",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_428868489d775ece9d21c481aaa7947a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-02",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_726cd5a13a445a0685ab361701e0aabd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-02",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c2c2785ab7005bae93f9be01065bb634"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-02",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c5f498ce10585afc9c2d4b470231f622"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-02",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_e2d708b6d7b15212b717415f046e9b7e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-03",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_3cb89b9d2696563f807257910faec881"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-03",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_726cd5a13a445a0685ab361701e0aabd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-03",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c2c2785ab7005bae93f9be01065bb634"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-03",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c5f498ce10585afc9c2d4b470231f622"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-COL-PDX-04",
+    "source_family": "FAM-COL-PDX",
+    "target_family": "FAM-COL-FJH",
+    "target_doc_id": "wipro_c2c2785ab7005bae93f9be01065bb634"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_01297963b80e5971b78938994b8c9329"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_05c66ad3ad28542997735d262f6a27f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_18af2f4e0e555b128c688a44917938a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_23ad0e2985eb58ceb88fb72b811f9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_32a3c32caa985111aeff3cb1b018040d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_4f0399f0d5875d5595a4b2db1375fbdf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5830cc25b0d75cf2836f555cc47eb9df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_645b9f85d08e50c9a09ce559e967e059"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_825f8682b3b55f36b93e79d01f7af8ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_a12c83ff748a5ed1b686670d17e4251d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_cee7df243ea85eb5891b2752ba53cec0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_d8380a7a51895dc89b92b8e8d35ad898"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_e22cd13dd11651809de3c8fb3f304e97"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-01",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-02",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_0bc4e429ec4154cf8856246bd783a7f4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_3c734ddc501858aabf47099a0504877e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-BRIN-03",
+    "source_family": "FAM-CUS-BRIN",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_dac2465fd3e6572fb1039e5263e44a4b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_01297963b80e5971b78938994b8c9329"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_05c66ad3ad28542997735d262f6a27f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_18af2f4e0e555b128c688a44917938a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_23ad0e2985eb58ceb88fb72b811f9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_2780eac018905dfa8f35eb8c1043d7e1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_32a3c32caa985111aeff3cb1b018040d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_645b9f85d08e50c9a09ce559e967e059"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_825f8682b3b55f36b93e79d01f7af8ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_a12c83ff748a5ed1b686670d17e4251d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_cee7df243ea85eb5891b2752ba53cec0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_d8380a7a51895dc89b92b8e8d35ad898"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_e22cd13dd11651809de3c8fb3f304e97"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-01",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-02",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_01297963b80e5971b78938994b8c9329"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_05c66ad3ad28542997735d262f6a27f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_18af2f4e0e555b128c688a44917938a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_23ad0e2985eb58ceb88fb72b811f9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_2780eac018905dfa8f35eb8c1043d7e1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_32a3c32caa985111aeff3cb1b018040d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_645b9f85d08e50c9a09ce559e967e059"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_825f8682b3b55f36b93e79d01f7af8ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_a12c83ff748a5ed1b686670d17e4251d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_cee7df243ea85eb5891b2752ba53cec0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_d8380a7a51895dc89b92b8e8d35ad898"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_e22cd13dd11651809de3c8fb3f304e97"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-03",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-04",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_3c734ddc501858aabf47099a0504877e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_dac2465fd3e6572fb1039e5263e44a4b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-CORV-05",
+    "source_family": "FAM-CUS-CORV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_01297963b80e5971b78938994b8c9329"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_05c66ad3ad28542997735d262f6a27f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_18af2f4e0e555b128c688a44917938a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_23ad0e2985eb58ceb88fb72b811f9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_2780eac018905dfa8f35eb8c1043d7e1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_32a3c32caa985111aeff3cb1b018040d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_4f0399f0d5875d5595a4b2db1375fbdf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5830cc25b0d75cf2836f555cc47eb9df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_645b9f85d08e50c9a09ce559e967e059"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_825f8682b3b55f36b93e79d01f7af8ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_a12c83ff748a5ed1b686670d17e4251d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_cee7df243ea85eb5891b2752ba53cec0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_d8380a7a51895dc89b92b8e8d35ad898"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_e22cd13dd11651809de3c8fb3f304e97"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-01",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-02",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-03",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_0bc4e429ec4154cf8856246bd783a7f4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_3c734ddc501858aabf47099a0504877e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-HALV-04",
+    "source_family": "FAM-CUS-HALV",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_01297963b80e5971b78938994b8c9329"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_05c66ad3ad28542997735d262f6a27f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_18af2f4e0e555b128c688a44917938a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_23ad0e2985eb58ceb88fb72b811f9ed0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_2780eac018905dfa8f35eb8c1043d7e1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_32a3c32caa985111aeff3cb1b018040d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_4f0399f0d5875d5595a4b2db1375fbdf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5830cc25b0d75cf2836f555cc47eb9df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_645b9f85d08e50c9a09ce559e967e059"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_825f8682b3b55f36b93e79d01f7af8ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_a12c83ff748a5ed1b686670d17e4251d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_cee7df243ea85eb5891b2752ba53cec0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_d8380a7a51895dc89b92b8e8d35ad898"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_e22cd13dd11651809de3c8fb3f304e97"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-01",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-02",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_0bc4e429ec4154cf8856246bd783a7f4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_6782ec7e03a956a58c9eba0b7ae5c5f7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-SLA-MARI",
+    "target_doc_id": "wipro_90b76851e4375530a7321857d7e58a3d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_dac2465fd3e6572fb1039e5263e44a4b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-CUS-TESS-03",
+    "source_family": "FAM-CUS-TESS",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-KLD-01",
+    "source_family": "FAM-GPU-KLD",
+    "target_family": "FAM-GPU-NFC",
+    "target_doc_id": "wipro_215cc484ff8850bbac4bb5e6f0afdabb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-KLD-01",
+    "source_family": "FAM-GPU-KLD",
+    "target_family": "FAM-GPU-NFC",
+    "target_doc_id": "wipro_8eaf3d9506f95891966b2d00219d2d96"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-KLD-01",
+    "source_family": "FAM-GPU-KLD",
+    "target_family": "FAM-GPU-NFC",
+    "target_doc_id": "wipro_926548b6d09f5689aef0764660979941"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-KLD-01",
+    "source_family": "FAM-GPU-KLD",
+    "target_family": "FAM-GPU-NFC",
+    "target_doc_id": "wipro_99a7953a33c552ada6fda61634ff0a59"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_034704304a7e505780c90c071a2ad5bc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_0fb0970e2c1e5383acd87502163656ea"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_35261f008aac506da593f1cffa809be5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_3f7ee918d2715d518b85fe144216f1fe"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_6dac687c9de65c40a64cca8bf5b1f7df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_8051bfd6b2065f69bd67a33759a1db6d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_94eb8097482c5ef7aaa5d64b6fa2ecd4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_b9b0b406da1b5694a95daa29da897715"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_bcbedde75a54503792497bc0266c9b5a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_be0df22d1d9b5f639f58442d3937a0a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_c8023f3ffc505ff39d447b603cddc14f"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_fc4c396c4010529dac8a489cb1727f83"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_fe7fb104781a5938be7e1009f1141504"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-01",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_ff688af461a758178a8df03c4b46d6f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_034704304a7e505780c90c071a2ad5bc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_0fb0970e2c1e5383acd87502163656ea"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_35261f008aac506da593f1cffa809be5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_3f7ee918d2715d518b85fe144216f1fe"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_6dac687c9de65c40a64cca8bf5b1f7df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_8051bfd6b2065f69bd67a33759a1db6d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_94eb8097482c5ef7aaa5d64b6fa2ecd4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_9b5b20e7b607569aa552ba91ae0c2fab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_b9b0b406da1b5694a95daa29da897715"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_bcbedde75a54503792497bc0266c9b5a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_be0df22d1d9b5f639f58442d3937a0a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_c777f10d053c583aa8b2cb969f718ccf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_c8023f3ffc505ff39d447b603cddc14f"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_fc4c396c4010529dac8a489cb1727f83"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_fe7fb104781a5938be7e1009f1141504"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-02",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_ff688af461a758178a8df03c4b46d6f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-03",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_6a18b0c8c42551e6be94ccb4d00f6f22"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-03",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_b50afb1cb66c57858cc35a41d24865ca"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-03",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-GPU-NFC-03",
+    "source_family": "FAM-GPU-NFC",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_fe7fb104781a5938be7e1009f1141504"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_001fc9bc9e9f5eb1a686ecd10b7c2bc5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_006792cb19235ee4865a90e2cec17406"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_044975c9f93055e88cfceeda215717ae"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0543063807255240a3b9deb55302f8cd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_06d4c42962715791be94b9d90b784c38"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_0889b9174e7c57f390047ac9f35edc67"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_12fb70949b0e5379b519704c553b5116"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_18e465b248e45470844170fa719d29ad"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_23cd560ec585576488a5322044e37300"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_2780eac018905dfa8f35eb8c1043d7e1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_31a80903cb5457d68c010d3235ee2e78"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_33e1c7cd568a54f4a9755e12b06cb5b6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_34a985e8d6d955b0b27df275b4903a45"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3a4c28fd6df755c5b58c6607fd38dcc4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_3e25bab4b2b25761bc26760763790a50"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_3eaafbfdc2c450dd8b9f5b3a0ad137af"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_3ff86f0f77ef558dbe013ed0e98d80cb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_421dff8f78335fe3b3bb0048376ab31c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_454b88aed11550adb886796a1652302b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_48d8a948689d56f6b16915c0ba72a4f2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_490bac7a5e16548f854748fb5673ec56"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_490ec5b59f4158ca9845318469b35493"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4a01cfaa7bc1531d98517f5f97edb2d3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_4d1b1588cd2d575c805b1e8b93e851c8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_4f0399f0d5875d5595a4b2db1375fbdf"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_4fcddd50ad7d56508c471aed87202f9d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5093e47a1feb5b3d924086e2102c3177"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_57e31979a9a459f4b47aa1db355406c1"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5830cc25b0d75cf2836f555cc47eb9df"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5baa8095949950ad869e6a5d17479e11"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_5ce699a452af5bfc9778060d3cbee7e3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_5ef379f5d4a451378aa7afbb69084ef3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_613bb84f4a8c52d48c46901a9eba8cb2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_62d19b889b9c51cc8e788af4a25d512a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_6414027f651350b9a4c77157341e2e95"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_65b4edc24e905db2b7872b846f7946eb"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_68159fbd59c45ad3a0e485d777e125f0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_6df7b916889859fc8ed95e28d1f61ce7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6e0193cd19375d80a1d5140f2747ef3c"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_6f485f7e95ae5772a6c25c21730a18bd"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_792413d37b5659399285e7b5a7d58ac7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7ad402d4bcec58c7aa4aee224ed325ac"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_7db49ce0360c5acda56056b3a19a96de"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8c03cf7f42fe5e5ab7dfca2ca863f6a6"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8da2d1c135b5568b8bc4e7a7b86e3ae9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_8f6f507ec0385c4ba6706ca8a18595a4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_8fbdab88bd2d5ff48f8bfe3d65467196"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_927023ff09c5574b9051ab1a27f52a42"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_93c47dfa6099533ca3ce7b5db4c22c6a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_971af02f513e58a58797b710130732ab"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_97d77735d8e45c7bb6439314e64bbc28"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_98b4358493f751e4b1b345415f202dfc"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a3fafdbd3b525f218fc1c0e056b4c4b0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_a4a9cc7957565fe7a90401903b9454a8"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_a633bb11decc5231a8663a84e5d3106a"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_b2aa661a05fa5bc3948993871efb9cb9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_b65cf9a8cb695b819cd6a0bee1fd52d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_b93d359bb97358d7855fc9bff2c566c4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_c73f7988191f5fe0896157f4469f50a7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_ca87b82655345232b607fc1373664718"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_d0b0576259265feb92f33e2ac9f78835"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_d4b2fca4dfda51379548b0c53c1f1320"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_db38e111d5fa568a82a0d8b238f068a9"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_e4a7ac31c5f45eec8cbd6de00891adb3"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_ece84383e50b5a81994a210b9be206c0"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f45fcba6b0215a37866ab65ba5bbec2d"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f46e22bf88fd56b38d56f0cd65942248"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_f7ab2f7d11725099aa918c8305a1a7f5"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-01",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_f8a580a64ec256c593e6b98c17729f79"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-CORV",
+    "target_doc_id": "wipro_0bc4e429ec4154cf8856246bd783a7f4"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_10d0f40cc4bf528bb7514763992d23d2"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-TESS",
+    "target_doc_id": "wipro_3c734ddc501858aabf47099a0504877e"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_5eb88395278f55769c5cb5fcf80d5644"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_d205f34887c15cb08c0cefabaf7387d7"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-HALV",
+    "target_doc_id": "wipro_dac2465fd3e6572fb1039e5263e44a4b"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "F-SLA-MARI-02",
+    "source_family": "FAM-SLA-MARI",
+    "target_family": "FAM-CUS-BRIN",
+    "target_doc_id": "wipro_f3ee13d034a35617b0ea8ca198a68f29"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "Z1-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_6a18b0c8c42551e6be94ccb4d00f6f22"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "Z1-COL-FJH-03",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "Z2-COL-FJH-10",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_6a18b0c8c42551e6be94ccb4d00f6f22"
+  },
+  {
+    "kind": "legacy_question_reference",
+    "query_id": "Z2-COL-FJH-10",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  },
+  {
+    "kind": "legacy_extraction_reference",
+    "source_doc_id": "wipro_c2c2785ab7005bae93f9be01065bb634",
+    "source_family": "FAM-COL-FJH",
+    "target_family": "FAM-GPU-KLD",
+    "target_doc_id": "wipro_d35081b916bd50c5a8d4cb8f80e29539"
+  }
+]

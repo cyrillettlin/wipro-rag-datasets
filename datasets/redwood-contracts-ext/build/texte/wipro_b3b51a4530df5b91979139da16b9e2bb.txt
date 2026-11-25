@@ -1,0 +1,18 @@
+Replacement Agreement
+Document identifier: RW-VALE-REPLACE-1
+Issue date: 2027-01-15
+
+Provider: Redwood Inference, Inc.
+Customer: Vale Observatory
+
+Subject: observatory telemetry
+
+1. OPERATIVE TERMS
+From 2027-05-01, Clause 4 (telemetry retention) of RW-VALE-BASE-2027 is deleted and replaced in full: telemetry retention shall be 12 months. All provisions outside Clause 4 (telemetry retention) remain in force.
+
+2. IMPLEMENTATION
+The Provider shall maintain delivery records for the obligations recorded in this instrument and supply them to the Customer on request. This instrument becomes binding upon execution by both parties.
+
+SIGNATURES — executed copy
+For Redwood Inference, Inc.: Odile Marchetti, authorised signatory, signed 2027-01-15
+For Vale Observatory: Lea North, authorised signatory, signed 2027-01-15

@@ -1,0 +1,68 @@
+Datum: 2026-11-16
+Branch: feat/redwood-relations-gold
+
+Befehl:
+python3 -m unittest discover -s datasets/redwood-contracts-ext/scripts -p 'test_*.py' -v
+
+test_coverage (test_relations.RelationsTest.test_coverage) ... ok
+test_direction (test_relations.RelationsTest.test_direction) ... ok
+test_external_invented_id (test_relations.RelationsTest.test_external_invented_id) ... ok
+test_family_minimums (test_relations.RelationsTest.test_family_minimums) ... ok
+test_fixture_attribute_gold_has_no_false_absence (test_relations.RelationsTest.test_fixture_attribute_gold_has_no_false_absence) ... ok
+test_full_replacement_is_self_contained (test_relations.RelationsTest.test_full_replacement_is_self_contained) ... ok
+test_head_regression (test_relations.RelationsTest.test_head_regression) ... ok
+test_incomplete_positive (test_relations.RelationsTest.test_incomplete_positive) ... ok
+test_internal_mislabeled_external (test_relations.RelationsTest.test_internal_mislabeled_external) ... ok
+test_missing_date (test_relations.RelationsTest.test_missing_date) ... ok
+test_missing_scope (test_relations.RelationsTest.test_missing_scope) ... ok
+test_mutated_customer_attribute_gold (test_relations.RelationsTest.test_mutated_customer_attribute_gold) ... ok
+test_mutually_exclusive_types (test_relations.RelationsTest.test_mutually_exclusive_types) ... ok
+test_renderer_rejects_inconsistent_inputs (test_relations.RelationsTest.test_renderer_rejects_inconsistent_inputs) ... ok
+test_scenario_changes_flow_to_text_and_gold (test_relations.RelationsTest.test_scenario_changes_flow_to_text_and_gold) ... ok
+test_split (test_relations.RelationsTest.test_split) ... ok
+test_structured_inputs (test_relations.RelationsTest.test_structured_inputs) ... ok
+test_target_reference (test_relations.RelationsTest.test_target_reference) ... ok
+test_two_builds_deterministic (test_relations.RelationsTest.test_two_builds_deterministic) ... ok
+test_unreviewed_cannot_be_positive (test_relations.RelationsTest.test_unreviewed_cannot_be_positive) ... ok
+test_valid (test_relations.RelationsTest.test_valid) ... ok
+test_wrong_family_target (test_relations.RelationsTest.test_wrong_family_target) ... ok
+test_wrong_offsets (test_relations.RelationsTest.test_wrong_offsets) ... ok
+test_wrong_target_id (test_relations.RelationsTest.test_wrong_target_id) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 18.322s
+
+OK
+
+Die Suite führt build.py vor den Prüfungen und erneut zum Determinismusvergleich aus.
+24 Tests, keine übersprungenen Tests.
+Regression: 281 Corpus-Zeilen, alte Texte/Extraktionen/Fragen/Fragekataloge/Literale und alte Familienspezifikationen byte-identisch zur festen Baseline.
+Alle Build-Dateipfade und SHA-256-Hashes über zwei Builds identisch.
+317 Dokumente, 296 Fragen, 28 positive Kanten, 12 Negative, 277 unreviewed.
+36 neue Extraktionen: kein not_stated, beide Parteien present; übrige ungeprüfte Attribute unreviewed.
+
+Zusatzprüfung: git diff --check — erfolgreich.
+Kein Commit, Push oder Remote-PR. Keine Subagents.
+
+Erste Stichprobenprüfung 2026-11-16 (historischer Stand vor der Erweiterung auf 36):
+10 gezielt ausgewählte Fälle, 10/10 ohne Befund; Text und verschachtelte Belege,
+Typ/Scope/Datum, interne/externe Zielauflösung und partielles Attributgold geprüft.
+Details, IDs und Text-/Build-Hashes: review-2026-11-16.md.
+Reviewstatus der Erweiterung: reviewed (Agentenprüfung anhand von zehn Stichproben).
+Keine menschliche Freigabe, keine vollständige Einzelannotation aller Dokumente.
+Goldstatus unverändert; ungeprüfte Attribute/Legacy-Relationszeilen bleiben unreviewed.
+Die bestehende 24-Test-Ausführung oben wurde für diese reine Dokumentationsänderung
+nicht wiederholt; sämtliche Builddateien wurden vorher/nachher per SHA-256 verglichen.
+
+Ergänzende Agenten-Einzelprüfung 2026-11-16:
+Die übrigen 26 Volltexte gelesen und gegen exportiertes Gold abgeglichen:
+26/26 ohne Befund; zusammen 36/36 neue Relationsdokumente geprüft.
+Prüfumfang: Bindungswirkung, Typ/Richtung, Zielkennung/-ID, Scope, Wirksamkeit,
+Ausführungs-/Zielbeginn und Belegspannen; bereits annotierte Attribute samt Belegen.
+Relationsvalidator für sämtliche 317 Abdeckungszeilen: keine Fehler.
+Einzelentscheide, Dokument-IDs und Text-SHA-256 im Prüfprotokoll festgehalten.
+Reviewstatus: reviewed (Agenten-Einzelprüfung aller 36 neuen Relationsdokumente).
+Keine menschliche Freigabe oder vollständige Attributannotation.
+Ungeprüfte Attribute und 277 ungeprüfte Legacy-Relationszeilen bleiben unreviewed.
+Alle Builddateien vor/nach der Dokumentationsänderung per SHA-256 unverändert.
+Bestehende 24-Test-Ausführung nicht wiederholt; kein Implementierungs-/Gold-Change.
