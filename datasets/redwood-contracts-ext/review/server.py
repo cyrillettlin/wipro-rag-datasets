@@ -8,7 +8,7 @@ aggregiertes JSON-Dokument sowie die statische Prüfoberfläche bereit.
 - Bestehende Daten/Generator werden nicht verändert; alles wird nur gelesen.
 
 Start:
-    python3 review/server.py
+    python review/server.py
     # dann http://127.0.0.1:8765 im Browser oeffnen
 
 Optionen:
@@ -226,6 +226,12 @@ def build_payload() -> dict:
             "families": len(families),
             "extractions": len(extraction),
             "questions_per_class": manifest.get("questions_per_class", {}),
+            # Ab v0.6.0: Familien nur fuer das Relationsgold (specs/relations/). Sie haben
+            # keine Fragen und keine Zeitachse im Sinne dieser Pruefung und werden hier
+            # nur gezaehlt; ihre Pruefung ist in specs/relations/README.md beschrieben.
+            "relation_only_families": manifest.get("relation_only_families", []),
+            "relation_only_documents": sum(
+                1 for d in docs.values() if d.get("family") in set(manifest.get("relation_only_families", []))),
             "sha256": manifest.get("sha256", {}),
         },
         "families": families,
@@ -299,9 +305,11 @@ def verify(payload: dict) -> tuple[bool, list[str]]:
         if q["family"] and q["family"] not in known_families:
             problems.append(f"{q['query_id']}: Geschäftsszenario {q['family']} hat keine Zeitachse")
 
-    # Jedes Dokument sollte einer bekannten Familie angehoeren
+    # Jedes Dokument sollte einer bekannten Familie angehoeren (Zeitachse oder,
+    # ab v0.6.0, Relationsfamilie aus manifest.json)
+    relation_only = set(payload["meta"].get("relation_only_families") or [])
     for did, doc in docs.items():
-        if doc.get("family") not in known_families:
+        if doc.get("family") not in known_families | relation_only:
             problems.append(f"Dokument {did}: unbekanntes Geschäftsszenario {doc.get('family')}")
 
     extractions = payload.get("extraction") or {}
@@ -470,12 +478,17 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--check", action="store_true", help="Nur Datenverknuepfung pruefen")
     args = parser.parse_args()
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
 
     try:
         payload = build_payload()
     except FileNotFoundError as exc:
         print(f"Fehler: Datei nicht gefunden: {exc}", file=sys.stderr)
-        print("Wurde 'python3 scripts/build.py' schon ausgefuehrt?", file=sys.stderr)
+        print("Wurde 'python scripts/build.py' schon ausgefuehrt?", file=sys.stderr)
         return 2
 
     ok, problems = verify(payload)
@@ -484,6 +497,11 @@ def main() -> int:
         f"Daten geladen: {m['families']} Geschäftsszenarien, {m['documents']} Dokumente, "
         f"{m['questions']} Fragen, {m.get('extractions', 0)} Extraktionen."
     )
+    if m.get("relation_only_families"):
+        print(
+            f"Davon {m['relation_only_documents']} Dokumente aus {len(m['relation_only_families'])} "
+            "Relationsfamilien (nur Relationsgold, nicht Teil dieser Pruefung)."
+        )
     if ok:
         print("Verknuepfungspruefung: OK (alle Referenzen aufloesbar).")
     else:

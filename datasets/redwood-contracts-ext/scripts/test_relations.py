@@ -1,9 +1,10 @@
-"""Run with python3 -m unittest discover -s datasets/redwood-contracts-ext/scripts -p 'test_*.py'."""
+"""Run from the repository root with python -m unittest discover -s datasets/redwood-contracts-ext/scripts -p 'test_*.py'."""
 import copy
 import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 import unittest
 from relations import ROOT, validate, render, fixture_extraction
 from build import Doc, extraction, did_for
@@ -11,11 +12,11 @@ from build import Doc, extraction, did_for
 REPO = ROOT.parents[1]
 PREFIX = ROOT.relative_to(REPO).as_posix()
 # Pin the original task HEAD so regression remains meaningful after future commits.
-BASELINE = json.loads((ROOT/"specs/relations/legacy-coverage.json").read_text())["baseline_commit"]
+BASELINE = json.loads((ROOT/"specs/relations/legacy-coverage.json").read_text(encoding='utf-8'))["baseline_commit"]
 
 
 def rows(path):
-    return [json.loads(l) for l in path.read_text().splitlines()]
+    return [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines()]
 
 
 def head(path):
@@ -25,10 +26,10 @@ def head(path):
 class RelationsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        subprocess.run(['python3', str(ROOT/'scripts/build.py')], check=True, stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable, str(ROOT/'scripts/build.py')], check=True, stdout=subprocess.DEVNULL)
         cls.corpus = rows(ROOT/'build/corpus.jsonl')
         cls.gold = rows(ROOT/'build/relations.jsonl')
-        manifest = json.loads((ROOT/'build/manifest.json').read_text())
+        manifest = json.loads((ROOT/'build/manifest.json').read_text(encoding='utf-8'))
         cls.splits = {f: s for s, x in manifest['splits'].items() for f in x['families']}
 
     def mutated(self, mutation, external=False):
@@ -112,7 +113,7 @@ class RelationsTest(unittest.TestCase):
         self.assertEqual(len(rows(ROOT/'build/questions.jsonl')),296)
 
     def scenarios(self):
-        return [json.loads(p.read_text()) for p in sorted((ROOT/'specs/relations/families').glob('*.json'))]
+        return [json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'specs/relations/families').glob('*.json'))]
 
     def test_structured_inputs(self):
         forbidden = {'text', 'evidence_text', 'target_evidence_text', 'scope_evidence_text', 'date_evidence_text', 'relations'}
@@ -170,7 +171,7 @@ class RelationsTest(unittest.TestCase):
             ids = {d['key']:did_for(spec['family'], d['key']) for d in spec['documents']}
             for item in spec['documents']:
                 did = ids[item['key']]
-                gold = json.loads((ROOT/'build/extraktion'/f'{did}.json').read_text())
+                gold = json.loads((ROOT/'build/extraktion'/f'{did}.json').read_text(encoding='utf-8'))
                 fields = gold['fields']
                 self.assertFalse(any(f['review_status']=='not_stated' for f in fields.values()))
                 self.assertEqual(fields['document_type']['review_status'], 'present')
@@ -233,9 +234,9 @@ class RelationsTest(unittest.TestCase):
 
     def test_two_builds_deterministic(self):
         def digest():
-            return {str(p.relative_to(ROOT/'build')):hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'build').rglob('*') if p.is_file()}
+            return {p.relative_to(ROOT/'build').as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'build').rglob('*') if p.is_file()}
         first=digest()
-        subprocess.run(['python3',str(ROOT/'scripts/build.py')],check=True,stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable,str(ROOT/'scripts/build.py')],check=True,stdout=subprocess.DEVNULL)
         self.assertEqual(first,digest())
 
 

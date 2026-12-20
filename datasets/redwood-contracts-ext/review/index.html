@@ -2677,7 +2677,9 @@ function renderDrawer(docId, ctx) {
 
   const metaDl = el("dl", { class: "meta" });
   const add = (k,v) => { if (v) metaDl.append(el("dt",{text:k}), el("dd",{html:v})); };
-  add("Geschäftsszenario", doc.family ? `<button class="jump-link" data-fam="${esc(doc.family)}">${esc(doc.family)}</button>` : "");
+  const famKnown = doc.family && DATA.families.some(f => f.family === doc.family);
+  add("Geschäftsszenario", famKnown ? `<button class="jump-link" data-fam="${esc(doc.family)}">${esc(doc.family)}</button>`
+                                    : (doc.family ? `${esc(doc.family)} (nur Relationsgold)` : ""));
   add("Ereignis", esc(doc.event_key));
   add("Art", esc(doc.kind));
   add("Ausgestellt", esc(doc.issue_date));

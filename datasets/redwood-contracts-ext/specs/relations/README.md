@@ -1,9 +1,17 @@
 # Relationsgold 1.0.0 / Dataset 0.6.0
 
-Datengrundlage für den Vergleich Gemma 4 e4b gegen GLiNER 2.5 bei gerichteten
-`AMENDS`/`SUPERSEDES`-Beziehungen. Keine Modellläufe, Modellkonfiguration oder DB-Implementierung.
+Gold für gerichtete `AMENDS`/`SUPERSEDES`-Beziehungen. Ursprünglich als Datengrundlage für den
+Vergleich Gemma 4 e4b gegen GLiNER 2.5 angelegt; diese Modellwahl ist in WIPRO-PolyRAG mit E37
+zugunsten des SLM entschieden. Verwendet wird das Gold dort für die Messung der Versionskanten
+im Graph (E44, E48; `docs/extraktion-versionskanten.md`), separat vom Suchkorpus `wipro_v3`.
+Dieses Repo enthält keine Modellläufe, Modellkonfiguration oder DB-Implementierung.
 
-**Reviewstatus der neuen Relations-Erweiterung: `reviewed` — Agenten-Einzelprüfung aller 36 neuen Relationsdokumente (2026-11-16; zuerst 10, danach die übrigen 26).**
+**Reviewstatus der neuen Relations-Erweiterung: `agent_reviewed` — Einzelprüfung aller 36 neuen Relationsdokumente durch einen KI-Agenten (2026-11-16; zuerst 10, danach die übrigen 26). Keine menschliche Prüfung.**
+
+Das Protokoll und `validation-2026-11-16.txt` verwenden noch die frühere Bezeichnung `reviewed`;
+sie bleiben als Momentaufnahme unverändert. Gemeint ist dieselbe Agentenprüfung. In
+`build/relations.jsonl` gibt es kein Statusfeld dafür: Zeilen sind `positive`, `negative`
+oder `unreviewed`.
 
 Dieser Status gilt für die Relationsprüfung aller 36 neuen Dokumente und die Kontrolle ihres bereits als `present` annotierten partiellen Attributgolds. Er ist keine vollständige Attributannotation und keine Prüfung aller 317 Dokumente. Keine menschliche Freigabe oder unabhängige Zweitprüfung. Übrige Attributfelder und 277 ungeprüfte Legacy-Relationszeilen bleiben `unreviewed`; bestehendes Gold wird nicht umklassifiziert.
 
@@ -16,9 +24,9 @@ Read-only geprüft am 2026-11-16 im Nachbarrepo `wipro-polyrag`:
 Pflichtangaben“, `docs/extraktion-gliner-massnahmen.md`, `src/wipro/extraction_schema.py`,
 `src/wipro/schemas/extraction-v1.json` und `database/schema.sql` (Suche nach Relationstypen).
 E20/ingestion ist die semantische Quelle; das Extraktionsschema definiert Felder,
-keine fertig bestätigten gerichteten Kanten. Die vom Nutzer genannten **5 AMENDS /
-10 SUPERSEDES** waren in diesen Quellen und der gezielten Suche in docs/src/database
-nicht als nachprüfbare V3-Goldzählung auffindbar. Sie werden nicht als Bestand übernommen.
+keine fertig bestätigten gerichteten Kanten. Eine im Projekt genannte Zählung von
+**5 AMENDS / 10 SUPERSEDES** war in diesen Quellen und der gezielten Suche in docs/src/database
+nicht als nachprüfbare V3-Goldzählung auffindbar. Sie wird nicht als Bestand übernommen.
 Im unveränderten Redwood-Extraktionsgold stehen 12 development/19 test Werte für
 `supersedes_reference`; `amends_reference` ist unreviewed. Diese Werte sind kein Relationsgold.
 
@@ -132,11 +140,13 @@ Integritäts-/Goldprüfung ist keine Modellabstimmung. Es wurden hier keine Mode
 ## Regression und Prüfung
 
 ```sh
-python3 datasets/redwood-contracts-ext/scripts/build.py
-python3 -m unittest discover -s datasets/redwood-contracts-ext/scripts -p 'test_*.py' -v
+python scripts/build.py
+python -m unittest discover -s scripts -p "test_*.py" -v
 ```
 
-Ausführen vom Repo-Root. `scripts/relations.py::validate` prüft Abdeckung, eindeutige
+Ausführen im Ordner `datasets/redwood-contracts-ext` (vom Repo-Root mit
+`-s datasets/redwood-contracts-ext/scripts`). Der Build und die Tests laufen auf Linux, macOS
+und Windows mit identischem Ergebnis. `scripts/relations.py::validate` prüft Abdeckung, eindeutige
 Zielauflösung/Identität, Richtung, Split/Familie, IDs, Datum, Offsets, Scope und
 Typausschluss vor dem Schreiben des Builds. Die Tests injizieren falsche Ziel-ID,
 Familie, Referenz, Richtung, Offsets, Scope, Datum, Split, erfundene externe ID,

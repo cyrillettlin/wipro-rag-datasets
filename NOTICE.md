@@ -4,8 +4,16 @@
 
 `datasets/redwood-contracts-ext/` (Spezifikationen, Generator, erzeugte Daten) und alle READMEs:
 MIT, Copyright (c) 2026 Cyrill Ettlin, Bruno Ricardo Milagre, siehe [LICENSE](LICENSE).
-Spezifikationen und Skripte wurden mit Unterstützung eines Sprachmodells (Claude) geschrieben.
-Die Dokumente selbst werden deterministisch aus Vorlagen erzeugt.
+Spezifikationen, Skripte und Prüfoberfläche wurden mit Unterstützung eines Sprachmodells (Claude)
+geschrieben. Die Dokumente selbst werden deterministisch aus Vorlagen erzeugt; kein Dokumenttext
+stammt direkt aus einem Sprachmodell. Beim Relationsgold (v0.6.0) hat ein KI-Agent die
+36 neuen Dokumente einzeln geprüft und die vier positiven Altdokumente in
+`specs/relations/legacy-coverage.json` am Text annotiert (Status `agent_reviewed`); eine
+menschliche Prüfung ist nicht vorgesehen
+(siehe [specs/relations/README.md](datasets/redwood-contracts-ext/specs/relations/README.md)).
+
+Die Prüfoberfläche lädt die Schriften Public Sans und Azeret Mono zur Laufzeit von Google Fonts
+(SIL Open Font License 1.1); sie sind nicht Teil des Repositorys.
 
 ## EnterpriseRAG-Bench
 

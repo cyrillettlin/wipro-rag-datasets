@@ -167,7 +167,7 @@ def fixture_extraction(did, d, ids, extraction, spec):
 
 
 def extend(corpus, texte, extr, extraction, Doc, did_for, split_of):
-    coverage = json.loads((ROOT / 'specs/relations/legacy-coverage.json').read_text())['documents']
+    coverage = json.loads((ROOT / 'specs/relations/legacy-coverage.json').read_text(encoding='utf-8'))['documents']
     assert set(coverage) == {d['doc_id'] for d in corpus}, 'Legacy coverage must be exhaustive'
     rows = []
     for d in corpus:
@@ -178,7 +178,7 @@ def extend(corpus, texte, extr, extraction, Doc, did_for, split_of):
                          **coverage[d['doc_id']]))
     families = []
     for path in sorted((ROOT / 'specs/relations/families').glob('*.json')):
-        spec = json.loads(path.read_text())
+        spec = json.loads(path.read_text(encoding='utf-8'))
         family = spec['family']
         assert family not in split_of, 'Relation-only family collides with legacy family'
         split_of[family] = spec['split']
